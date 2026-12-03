@@ -95,7 +95,8 @@ jobs:
 
           # Carry the matching Data/ archive information from the upstream release notes.
           # Upstream writes it as "## Compatible game data" with a data-* release link.
-          $releaseBody = gh api "repos/${env:UPSTREAM_REPO}/releases/tags/$upstream" --jq '.body // ""'
+          # gh --jq emits one string per line; join so -match populates $Matches.
+          $releaseBody = (gh api "repos/${env:UPSTREAM_REPO}/releases/tags/$upstream" --jq '.body // ""') -join "`n"
           if ($LASTEXITCODE -ne 0) {
             throw "Failed to read the upstream $upstream release body."
           }
