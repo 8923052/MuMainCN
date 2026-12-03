@@ -1,0 +1,121 @@
+{
+  "_key": {
+    "items": "number"
+  },
+  "items": [
+    {
+      "number": 0,
+      "name": {
+        "zh-CN": "石槌"
+      }
+    },
+    {
+      "number": 1,
+      "name": {
+        "zh-CN": "流星槌"
+      }
+    },
+    {
+      "number": 2,
+      "name": {
+        "zh-CN": "破坏之槌"
+      }
+    },
+    {
+      "number": 3,
+      "name": {
+        "zh-CN": "白金之槌"
+      }
+    },
+    {
+      "number": 4,
+      "name": {
+        "zh-CN": "水晶流星"
+      }
+    },
+    {
+      "number": 5,
+      "name": {
+        "zh-CN": "玄冰剑"
+      }
+    },
+    {
+      "number": 6,
+      "name": {
+        "zh-CN": "玛雅龙斧"
+      }
+    },
+    {
+      "number": 7,
+      "name": {
+        "zh-CN": "精灵之槌"
+      }
+    },
+    {
+      "number": 8,
+      "name": {
+        "zh-CN": "战斗权杖"
+      }
+    },
+    {
+      "number": 9,
+      "name": {
+        "zh-CN": "征服权杖"
+      }
+    },
+    {
+      "number": 10,
+      "name": {
+        "zh-CN": "圣剑权杖"
+      }
+    },
+    {
+      "number": 11,
+      "name": {
+        "zh-CN": "王者权杖"
+      }
+    },
+    {
+      "number": 12,
+      "name": {
+        "zh-CN": "至尊权杖"
+      }
+    },
+    {
+      "number": 13,
+      "name": {
+        "zh-CN": "大天使绝对权杖"
+      }
+    },
+    {
+      "number": 14,
+      "name": {
+        "zh-CN": "圣尊天使权杖"
+      }
+    },
+    {
+      "number": 15,
+      "name": {
+        "zh-CN": "圣光权杖"
+      }
+    },
+    {
+      "number": 16,
+      "name": {
+        "zh-CN": "巨毒之刺"
+      }
+    },
+    {
+      "number": 17,
+      "name": {
+        "zh-CN": "独裁权杖"
+      }
+    },
+    {
+      "number": 18,
+      "name": {
+        "zh-CN": "弹奏权杖"
+      }
+    }
+  ]
+}

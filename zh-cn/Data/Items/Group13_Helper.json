@@ -1,0 +1,1061 @@
+{
+  "_key": {
+    "items": "number"
+  },
+  "items": [
+    {
+      "number": 0,
+      "name": {
+        "zh-CN": "守护天使"
+      },
+      "_paths": {
+        "description[1].text": "最大生命值 +50"
+      }
+    },
+    {
+      "number": 1,
+      "name": {
+        "zh-CN": "小恶魔"
+      },
+      "_paths": {
+        "description[0].text": "物理与魔法伤害提升 30%"
+      }
+    },
+    {
+      "number": 2,
+      "name": {
+        "zh-CN": "兽角"
+      }
+    },
+    {
+      "number": 3,
+      "name": {
+        "zh-CN": "彩云兽"
+      }
+    },
+    {
+      "number": 4,
+      "name": {
+        "zh-CN": "黑王马之角"
+      }
+    },
+    {
+      "number": 5,
+      "name": {
+        "zh-CN": "天鹰之爪"
+      }
+    },
+    {
+      "number": 7,
+      "name": {
+        "zh-CN": "召唤佣兵"
+      }
+    },
+    {
+      "number": 8,
+      "name": {
+        "zh-CN": "冰之指环"
+      }
+    },
+    {
+      "number": 9,
+      "name": {
+        "zh-CN": "毒之指环"
+      }
+    },
+    {
+      "number": 10,
+      "name": {
+        "zh-CN": "变身戒指"
+      },
+      "_paths": {
+        "description[0].text": "耐久度：[{durability}]",
+        "nameLines[0].text": "{monster} 变身戒指",
+        "nameLines[1].text": "{monster} 变身戒指",
+        "nameLines[2].text": "{monster} 变身戒指",
+        "nameLines[3].text": "{monster} 变身戒指",
+        "nameLines[4].text": "{monster} 变身戒指",
+        "nameLines[5].text": "{monster} 变身戒指"
+      }
+    },
+    {
+      "number": 11,
+      "name": {
+        "zh-CN": "复活石"
+      }
+    },
+    {
+      "number": 12,
+      "name": {
+        "zh-CN": "雷之项链"
+      }
+    },
+    {
+      "number": 13,
+      "name": {
+        "zh-CN": "火之项链"
+      }
+    },
+    {
+      "number": 14,
+      "name": {
+        "zh-CN": "洛克之羽"
+      },
+      "_paths": {
+        "description[0].text": "用于升级翅膀",
+        "description[1].text": "用于合成领主披风与战士斗篷",
+        "nameLines[1].text": "君主徽章"
+      }
+    },
+    {
+      "number": 15,
+      "name": {
+        "zh-CN": "果实"
+      }
+    },
+    {
+      "number": 16,
+      "name": {
+        "zh-CN": "血灵之书"
+      }
+    },
+    {
+      "number": 17,
+      "name": {
+        "zh-CN": "血灵之骷"
+      }
+    },
+    {
+      "number": 18,
+      "name": {
+        "zh-CN": "透明披风"
+      },
+      "_paths": {
+        "description[0].text": "进入血城堡时使用"
+      }
+    },
+    {
+      "number": 19,
+      "name": {
+        "zh-CN": "大天使之武器"
+      },
+      "_paths": {
+        "description[1].text": "返回大天使时获得的奖励",
+        "description[3].text": "魔法伤害：107 ~ 110",
+        "description[4].text": "单手伤害：110 ~ 120",
+        "description[5].text": "双手伤害：120 ~ 140",
+        "description[6].text": "攻击速度：20",
+        "description[7].text": "攻击速度：35",
+        "description[8].text": "攻击速度：35",
+        "description[9].text": "力量要求：132",
+        "description[10].text": "力量要求：381",
+        "description[11].text": "力量要求：140",
+        "description[12].text": "敏捷要求：32",
+        "description[13].text": "敏捷要求：149",
+        "description[14].text": "敏捷要求：350",
+        "description[16].text": "幸运（灵魂宝石成功率 +25%）",
+        "description[17].text": "幸运（暴击伤害率 +5%）",
+        "description[18].text": "魔法伤害提升 53%",
+        "description[19].text": "魔法伤害 +等级/20",
+        "description[20].text": "魔法伤害 +2%",
+        "description[21].text": "旋风斩技能（魔力：{mana}）",
+        "description[23].text": "伤害 +2%",
+        "description[24].text": "三连射技能（魔力：{mana}）",
+        "description[26].text": "伤害 +2%",
+        "description[27].text": "卓越伤害率 +10%",
+        "description[28].text": "攻击（魔法）速度 +7",
+        "description[29].text": "猎杀怪物后生命获取率 +life/8",
+        "nameLines[0].text": "大天使绝对权杖",
+        "nameLines[1].text": "大天使绝对之剑",
+        "nameLines[2].text": "大天使绝对弩"
+      }
+    },
+    {
+      "number": 20,
+      "name": {
+        "zh-CN": "魔法戒指"
+      },
+      "_paths": {
+        "description[1].text": "40 级后可掉落",
+        "description[2].text": "80 级后可掉落",
+        "nameLines[1].text": "战士之戒",
+        "nameLines[2].text": "荣耀之戒"
+      }
+    },
+    {
+      "number": 21,
+      "name": {
+        "zh-CN": "火之指环"
+      }
+    },
+    {
+      "number": 22,
+      "name": {
+        "zh-CN": "地之指环"
+      }
+    },
+    {
+      "number": 23,
+      "name": {
+        "zh-CN": "风之指环"
+      }
+    },
+    {
+      "number": 24,
+      "name": {
+        "zh-CN": "魔之指环"
+      }
+    },
+    {
+      "number": 25,
+      "name": {
+        "zh-CN": "冰之项链"
+      }
+    },
+    {
+      "number": 26,
+      "name": {
+        "zh-CN": "风之项链"
+      }
+    },
+    {
+      "number": 27,
+      "name": {
+        "zh-CN": "水之项链"
+      }
+    },
+    {
+      "number": 28,
+      "name": {
+        "zh-CN": "紫晶项链"
+      }
+    },
+    {
+      "number": 29,
+      "name": {
+        "zh-CN": "卫兵铠甲"
+      }
+    },
+    {
+      "number": 30,
+      "name": {
+        "zh-CN": "王者披风"
+      }
+    },
+    {
+      "number": 31,
+      "name": {
+        "zh-CN": "兽之灵魂"
+      },
+      "_paths": {
+        "description[0].text": "用于复活黑马",
+        "description[1].text": "用于复活黑渡鸦",
+        "nameLines[0].text": "黑马之 {name}",
+        "nameLines[1].text": "黑渡鸦之 {name}"
+      }
+    },
+    {
+      "number": 32,
+      "name": {
+        "zh-CN": "破烂的铠甲片"
+      },
+      "_paths": {
+        "description[1].text": "可用女神的神圣庇护与盔甲碎片制作角碎片。"
+      }
+    },
+    {
+      "number": 33,
+      "name": {
+        "zh-CN": "女神的灵智"
+      },
+      "_paths": {
+        "description[1].text": "可用女神的神圣庇护与盔甲碎片制作角碎片。"
+      }
+    },
+    {
+      "number": 34,
+      "name": {
+        "zh-CN": "猛兽的脚甲"
+      },
+      "_paths": {
+        "description[0].text": "{durability} / 10"
+      }
+    },
+    {
+      "number": 35,
+      "name": {
+        "zh-CN": "碎角片"
+      }
+    },
+    {
+      "number": 36,
+      "name": {
+        "zh-CN": "折断的角"
+      },
+      "_paths": {
+        "description[0].text": "芬里尔之角可通过物品组合制作。"
+      }
+    },
+    {
+      "number": 37,
+      "name": {
+        "zh-CN": "炎狼兽之角"
+      },
+      "_paths": {
+        "nameLines[0].text": "{name} +破坏",
+        "nameLines[1].text": "{name} +保护",
+        "nameLines[2].text": "{name} +幻象"
+      }
+    },
+    {
+      "number": 38,
+      "name": {
+        "zh-CN": "悬石"
+      }
+    },
+    {
+      "number": 39,
+      "name": {
+        "zh-CN": "骷髅战士变身指环"
+      },
+      "_paths": {
+        "description[0].text": "防御技能 +10%",
+        "description[1].text": "体力 +{heroLevel}"
+      }
+    },
+    {
+      "number": 40,
+      "name": {
+        "zh-CN": "南瓜灯变身指环"
+      }
+    },
+    {
+      "number": 41,
+      "name": {
+        "zh-CN": "圣诞变身指环"
+      },
+      "_paths": {
+        "description[0].text": "附加伤害 +20",
+        "description[1].text": "附加魔法伤害 +20",
+        "description[3].text": "圣诞快乐。"
+      }
+    },
+    {
+      "number": 42,
+      "name": {
+        "zh-CN": "GM变身指环"
+      },
+      "_paths": {
+        "description[0].text": "冰属性技能伤害 +255",
+        "description[1].text": "毒属性技能伤害 +255",
+        "description[2].text": "雷属性技能伤害 +255",
+        "description[3].text": "火属性技能伤害 +255",
+        "description[4].text": "地属性技能伤害 +255",
+        "description[5].text": "风属性技能伤害 +255",
+        "description[6].text": "水属性技能伤害 +255"
+      }
+    },
+    {
+      "number": 43,
+      "name": {
+        "zh-CN": "经验印章"
+      }
+    },
+    {
+      "number": 44,
+      "name": {
+        "zh-CN": "神圣印章"
+      }
+    },
+    {
+      "number": 45,
+      "name": {
+        "zh-CN": "贡献印章"
+      },
+      "_paths": {
+        "description[0].text": "阻止获得经验值。"
+      }
+    },
+    {
+      "number": 46,
+      "name": {
+        "zh-CN": "恶魔广场自由入场券"
+      },
+      "_paths": {
+        "description[0].text": "可进入恶魔广场。"
+      }
+    },
+    {
+      "number": 47,
+      "name": {
+        "zh-CN": "血色城堡自由入场券"
+      },
+      "_paths": {
+        "description[0].text": "可进入血城堡。"
+      }
+    },
+    {
+      "number": 48,
+      "name": {
+        "zh-CN": "卡利玛自由入场券"
+      },
+      "_paths": {
+        "description[0].text": "可进入卡利玛。"
+      }
+    },
+    {
+      "number": 49,
+      "name": {
+        "zh-CN": "旧卷纸"
+      },
+      "_paths": {
+        "description[0].text": "用幻象术的契约与血之卷轴合成。"
+      }
+    },
+    {
+      "number": 50,
+      "name": {
+        "zh-CN": "幻影教药水"
+      },
+      "_paths": {
+        "description[0].text": "用旧卷轴与血之卷轴合成。"
+      }
+    },
+    {
+      "number": 51,
+      "name": {
+        "zh-CN": "血的卷纸"
+      },
+      "_paths": {
+        "description[0].text": "这是幻象术的印记，进入神殿所必需。"
+      }
+    },
+    {
+      "number": 52,
+      "name": {
+        "zh-CN": "神鹰火种"
+      }
+    },
+    {
+      "number": 53,
+      "name": {
+        "zh-CN": "神鹰之羽"
+      }
+    },
+    {
+      "number": 54,
+      "name": {
+        "zh-CN": "力量洗点果实"
+      }
+    },
+    {
+      "number": 55,
+      "name": {
+        "zh-CN": "敏捷洗点果实"
+      }
+    },
+    {
+      "number": 56,
+      "name": {
+        "zh-CN": "体力洗点果实"
+      }
+    },
+    {
+      "number": 57,
+      "name": {
+        "zh-CN": "智力洗点果实"
+      }
+    },
+    {
+      "number": 58,
+      "name": {
+        "zh-CN": "统率洗点果实"
+      }
+    },
+    {
+      "number": 59,
+      "name": {
+        "zh-CN": "移动印章"
+      },
+      "_paths": {
+        "description[0].text": "你可以自由继续前进。"
+      }
+    },
+    {
+      "number": 60,
+      "name": {
+        "zh-CN": "免罪符"
+      },
+      "_paths": {
+        "description[0].text": "降低被击杀率。"
+      }
+    },
+    {
+      "number": 61,
+      "name": {
+        "zh-CN": "幻影寺院自由入场券"
+      },
+      "_paths": {
+        "description[0].text": "可进入幻象神殿。"
+      }
+    },
+    {
+      "number": 62,
+      "name": {
+        "zh-CN": "大师经验印章"
+      },
+      "_paths": {
+        "description[0].text": "经验值获取率提升 {addOptionValue1}%",
+        "description[1].text": "生命自动恢复提升 {addOptionValue2}%",
+        "description[2].text": "经验获取与生命自动恢复率提升。"
+      }
+    },
+    {
+      "number": 63,
+      "name": {
+        "zh-CN": "大师神圣印章"
+      },
+      "_paths": {
+        "description[0].text": "物品掉落率提升 {addOptionValue1}%",
+        "description[1].text": "魔力自动恢复提升 {addOptionValue2}%",
+        "description[2].text": "物品获取与魔力自动恢复率提升。"
+      }
+    },
+    {
+      "number": 64,
+      "name": {
+        "zh-CN": "强化恶魔"
+      },
+      "_paths": {
+        "description[0].text": "攻击力与魔法提升 40%"
+      }
+    },
+    {
+      "number": 65,
+      "name": {
+        "zh-CN": "强化天使"
+      },
+      "_paths": {
+        "description[0].text": "减少怪物伤害 30%",
+        "description[1].text": "最大生命值 +50"
+      }
+    },
+    {
+      "number": 66,
+      "name": {
+        "zh-CN": "圣诞之地入场券"
+      },
+      "_paths": {
+        "description[1].text": "右键移动至圣诞村。"
+      }
+    },
+    {
+      "number": 67,
+      "name": {
+        "zh-CN": "鲁道夫"
+      }
+    },
+    {
+      "number": 68,
+      "name": {
+        "zh-CN": "雪人变身指环"
+      }
+    },
+    {
+      "number": 69,
+      "name": {
+        "zh-CN": "复活符咒"
+      }
+    },
+    {
+      "number": 70,
+      "name": {
+        "zh-CN": "移动符咒"
+      },
+      "_paths": {
+        "description[0].text": "保存当前位置。",
+        "description[1].text": "右键保存位置。",
+        "description[2].text": "点击后返回保存的位置。"
+      }
+    },
+    {
+      "number": 71,
+      "name": {
+        "zh-CN": "剑/斧/枪"
+      }
+    },
+    {
+      "number": 72,
+      "name": {
+        "zh-CN": "杖(魔法师)"
+      }
+    },
+    {
+      "number": 73,
+      "name": {
+        "zh-CN": "弓/石弩"
+      }
+    },
+    {
+      "number": 74,
+      "name": {
+        "zh-CN": "权杖"
+      }
+    },
+    {
+      "number": 75,
+      "name": {
+        "zh-CN": "杖(召唤术师)"
+      }
+    },
+    {
+      "number": 76,
+      "name": {
+        "zh-CN": "熊猫变身指环"
+      },
+      "_paths": {
+        "description[0].text": "变身为熊猫。",
+        "description[1].text": "金币增加 50%",
+        "description[2].text": "伤害/魔法/诅咒 +30"
+      }
+    },
+    {
+      "number": 80,
+      "name": {
+        "zh-CN": "熊猫"
+      },
+      "_paths": {
+        "description[1].text": "经验值获得率提升 50%"
+      }
+    },
+    {
+      "number": 81,
+      "name": {
+        "zh-CN": "守护符咒"
+      },
+      "_paths": {
+        "description[0].text": "角色死亡时经验与物品不会损失。",
+        "description[1].text": "死亡无惩罚。",
+        "description[2].text": "右键使用。"
+      }
+    },
+    {
+      "number": 82,
+      "name": {
+        "zh-CN": "装备保护符咒"
+      },
+      "_paths": {
+        "description[0].text": "一定时间内物品耐久度不会下降。",
+        "description[1].text": "保持物品耐久",
+        "description[2].text": "除宠物外仅适用于可骑乘物品。"
+      }
+    },
+    {
+      "number": 83,
+      "name": {
+        "zh-CN": "恶魔之翼合成符咒"
+      }
+    },
+    {
+      "number": 84,
+      "name": {
+        "zh-CN": "天使之翼合成符咒"
+      }
+    },
+    {
+      "number": 85,
+      "name": {
+        "zh-CN": "精灵之翼合成符咒"
+      }
+    },
+    {
+      "number": 86,
+      "name": {
+        "zh-CN": "灾难之翼合成符咒"
+      }
+    },
+    {
+      "number": 87,
+      "name": {
+        "zh-CN": "王者披风合成符咒"
+      }
+    },
+    {
+      "number": 88,
+      "name": {
+        "zh-CN": "飞龙之翼合成符咒"
+      }
+    },
+    {
+      "number": 89,
+      "name": {
+        "zh-CN": "魔魂之翼合成符咒"
+      }
+    },
+    {
+      "number": 90,
+      "name": {
+        "zh-CN": "圣灵之翼合成符咒"
+      }
+    },
+    {
+      "number": 91,
+      "name": {
+        "zh-CN": "绝望之翼合成符咒"
+      }
+    },
+    {
+      "number": 92,
+      "name": {
+        "zh-CN": "暗黑之翼合成符咒"
+      }
+    },
+    {
+      "number": 93,
+      "name": {
+        "zh-CN": "大师等级经验印章"
+      }
+    },
+    {
+      "number": 94,
+      "name": {
+        "zh-CN": "大师等级神圣印章"
+      }
+    },
+    {
+      "number": 95,
+      "name": {
+        "zh-CN": "角斗士的荣誉"
+      }
+    },
+    {
+      "number": 103,
+      "name": {
+        "zh-CN": "组队经验值符咒"
+      },
+      "_paths": {
+        "description[0].text": "根据队伍人数，最多提升 170% 经验获取。"
+      }
+    },
+    {
+      "number": 104,
+      "name": {
+        "zh-CN": "最大AG提升光环"
+      },
+      "_paths": {
+        "description[0].text": "最大 AG +等级"
+      }
+    },
+    {
+      "number": 105,
+      "name": {
+        "zh-CN": "最大SD提升光环"
+      },
+      "_paths": {
+        "description[0].text": "最大 SD +等级x10"
+      }
+    },
+    {
+      "number": 106,
+      "name": {
+        "zh-CN": "独角兽"
+      },
+      "_paths": {
+        "description[1].text": "金币增加 50%"
+      }
+    },
+    {
+      "number": 107,
+      "name": {
+        "zh-CN": "致命魔法指环"
+      }
+    },
+    {
+      "number": 109,
+      "name": {
+        "zh-CN": "蓝宝石戒指"
+      },
+      "_paths": {
+        "description[1].text": "最大魔力 +4%"
+      }
+    },
+    {
+      "number": 110,
+      "name": {
+        "zh-CN": "红宝石戒指"
+      },
+      "_paths": {
+        "description[1].text": "最大生命 +4%"
+      }
+    },
+    {
+      "number": 111,
+      "name": {
+        "zh-CN": "黄宝石戒指"
+      },
+      "_paths": {
+        "description[1].text": "猎杀怪物后金币获取率 +30%"
+      }
+    },
+    {
+      "number": 112,
+      "name": {
+        "zh-CN": "紫水晶戒指"
+      },
+      "_paths": {
+        "description[1].text": "伤害减免 +4%"
+      }
+    },
+    {
+      "number": 113,
+      "name": {
+        "zh-CN": "红宝石项链"
+      },
+      "_paths": {
+        "description[1].text": "卓越伤害率 +10%"
+      }
+    },
+    {
+      "number": 114,
+      "name": {
+        "zh-CN": "绿宝石项链"
+      },
+      "_paths": {
+        "description[1].text": "攻击速度 +7"
+      }
+    },
+    {
+      "number": 115,
+      "name": {
+        "zh-CN": "蓝宝石项链"
+      }
+    },
+    {
+      "number": 116,
+      "name": {
+        "zh-CN": "富饶的印章"
+      },
+      "_paths": {
+        "description[0].text": "提升物品掉落率。"
+      }
+    },
+    {
+      "number": 122,
+      "name": {
+        "zh-CN": "骷髅变身戒指"
+      },
+      "_paths": {
+        "description[0].text": "装备后变身为骷髅战士。",
+        "description[1].text": "伤害/魔法/诅咒 +40",
+        "description[3].text": "与宠物骷髅同时装备时",
+        "description[4].text": "经验值提升 30%。"
+      }
+    },
+    {
+      "number": 123,
+      "name": {
+        "zh-CN": "幼龙骨架"
+      },
+      "_paths": {
+        "description[1].text": "伤害、魔法与诅咒提升 20%",
+        "description[3].text": "经验值提升 30%。",
+        "description[5].text": "与骷髅变身戒指同时装备时",
+        "description[6].text": "经验值提升 30%。"
+      }
+    },
+    {
+      "number": 125,
+      "name": {
+        "zh-CN": "生魂广场自由入场券"
+      },
+      "_paths": {
+        "description[0].text": "可进入幻影地图。"
+      }
+    },
+    {
+      "number": 126,
+      "name": {
+        "zh-CN": "巴尔卡自由入场券"
+      },
+      "_paths": {
+        "description[0].text": "可进入瓦尔卡。",
+        "description[3].text": "可进入周一至周六地图。"
+      }
+    },
+    {
+      "number": 127,
+      "name": {
+        "zh-CN": "巴尔卡7自由入场券"
+      },
+      "_paths": {
+        "description[0].text": "可进入瓦尔卡地图 7。",
+        "description[3].text": "可进入周日地图。"
+      }
+    },
+    {
+      "number": 128,
+      "name": {
+        "zh-CN": "神鹰雕像"
+      }
+    },
+    {
+      "number": 129,
+      "name": {
+        "zh-CN": "山羊雕像"
+      }
+    },
+    {
+      "number": 130,
+      "name": {
+        "zh-CN": "兽人符文"
+      }
+    },
+    {
+      "number": 131,
+      "name": {
+        "zh-CN": "枫叶符文"
+      }
+    },
+    {
+      "number": 132,
+      "name": {
+        "zh-CN": "黄金兽人符文"
+      }
+    },
+    {
+      "number": 133,
+      "name": {
+        "zh-CN": "黄金枫叶符文"
+      }
+    },
+    {
+      "number": 134,
+      "name": {
+        "zh-CN": "破旧铁蹄"
+      }
+    },
+    {
+      "number": 135,
+      "name": {
+        "zh-CN": "幸运盔甲一级兑换券"
+      }
+    },
+    {
+      "number": 136,
+      "name": {
+        "zh-CN": "幸运裤子一级兑换券"
+      }
+    },
+    {
+      "number": 137,
+      "name": {
+        "zh-CN": "幸运头盔一级兑换券"
+      }
+    },
+    {
+      "number": 138,
+      "name": {
+        "zh-CN": "幸运手套一级兑换券"
+      }
+    },
+    {
+      "number": 139,
+      "name": {
+        "zh-CN": "幸运鞋子一级兑换券"
+      }
+    },
+    {
+      "number": 140,
+      "name": {
+        "zh-CN": "幸运盔甲二级兑换券"
+      }
+    },
+    {
+      "number": 141,
+      "name": {
+        "zh-CN": "幸运裤子二级兑换券"
+      }
+    },
+    {
+      "number": 142,
+      "name": {
+        "zh-CN": "幸运头盔二级兑换券"
+      }
+    },
+    {
+      "number": 143,
+      "name": {
+        "zh-CN": "幸运手套二级兑换券"
+      }
+    },
+    {
+      "number": 144,
+      "name": {
+        "zh-CN": "幸运鞋子二级兑换券"
+      }
+    },
+    {
+      "number": 96,
+      "_paths": {
+        "name": "力量之印"
+      }
+    },
+    {
+      "number": 97,
+      "_paths": {
+        "name": "魔剑士角色卡"
+      }
+    },
+    {
+      "number": 98,
+      "_paths": {
+        "name": "黑暗领主角色卡"
+      }
+    },
+    {
+      "number": 99,
+      "_paths": {
+        "name": "角色栏位钥匙"
+      }
+    },
+    {
+      "number": 117,
+      "_paths": {
+        "name": "最低生命药剂"
+      }
+    },
+    {
+      "number": 118,
+      "_paths": {
+        "name": "低级生命药剂"
+      }
+    },
+    {
+      "number": 119,
+      "_paths": {
+        "name": "中级生命药剂"
+      }
+    },
+    {
+      "number": 120,
+      "_paths": {
+        "name": "高级生命药剂"
+      }
+    },
+    {
+      "number": 121,
+      "_paths": {
+        "name": "混沌城堡入场券",
+        "description[0].text": "可进入混沌城堡。"
+      }
+    },
+    {
+      "number": 124,
+      "_paths": {
+        "name": "付费频道入场券",
+        "description[0].text": "可进入黄金频道。",
+        "description[1].text": "7 天后到期"
+      }
+    }
+  ]
+}

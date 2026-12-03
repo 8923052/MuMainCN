@@ -1,0 +1,79 @@
+{
+  "_key": {
+    "items": "number"
+  },
+  "items": [
+    {
+      "number": 0,
+      "name": {
+        "zh-CN": "黑武士"
+      }
+    },
+    {
+      "number": 1,
+      "name": {
+        "zh-CN": "鹤嘴矛"
+      }
+    },
+    {
+      "number": 2,
+      "name": {
+        "zh-CN": "战矛"
+      }
+    },
+    {
+      "number": 3,
+      "name": {
+        "zh-CN": "双鹤矛"
+      }
+    },
+    {
+      "number": 4,
+      "name": {
+        "zh-CN": "巨蛇镰刀"
+      }
+    },
+    {
+      "number": 5,
+      "name": {
+        "zh-CN": "双刃矛"
+      }
+    },
+    {
+      "number": 6,
+      "name": {
+        "zh-CN": "斧刃矛"
+      }
+    },
+    {
+      "number": 7,
+      "name": {
+        "zh-CN": "巴迪之矛"
+      }
+    },
+    {
+      "number": 8,
+      "name": {
+        "zh-CN": "帝王镰刀"
+      }
+    },
+    {
+      "number": 9,
+      "name": {
+        "zh-CN": "死神镰刀"
+      }
+    },
+    {
+      "number": 10,
+      "name": {
+        "zh-CN": "青龙刀"
+      }
+    },
+    {
+      "number": 11,
+      "name": {
+        "zh-CN": "铰刀"
+      }
+    }
+  ]
+}

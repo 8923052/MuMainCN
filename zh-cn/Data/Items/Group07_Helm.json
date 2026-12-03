@@ -1,0 +1,367 @@
+{
+  "_key": {
+    "items": "number"
+  },
+  "items": [
+    {
+      "number": 0,
+      "name": {
+        "zh-CN": "青铜盔"
+      }
+    },
+    {
+      "number": 1,
+      "name": {
+        "zh-CN": "龙王之盔"
+      }
+    },
+    {
+      "number": 2,
+      "name": {
+        "zh-CN": "革盔"
+      }
+    },
+    {
+      "number": 3,
+      "name": {
+        "zh-CN": "传说之盔"
+      }
+    },
+    {
+      "number": 4,
+      "name": {
+        "zh-CN": "骷髅头盔"
+      }
+    },
+    {
+      "number": 5,
+      "name": {
+        "zh-CN": "皮盔"
+      }
+    },
+    {
+      "number": 6,
+      "name": {
+        "zh-CN": "翡翠盔"
+      }
+    },
+    {
+      "number": 7,
+      "name": {
+        "zh-CN": "魔王之盔"
+      }
+    },
+    {
+      "number": 8,
+      "name": {
+        "zh-CN": "黄金盔"
+      }
+    },
+    {
+      "number": 9,
+      "name": {
+        "zh-CN": "白金盔"
+      }
+    },
+    {
+      "number": 10,
+      "name": {
+        "zh-CN": "藤盔"
+      }
+    },
+    {
+      "number": 11,
+      "name": {
+        "zh-CN": "天蚕之盔"
+      }
+    },
+    {
+      "number": 12,
+      "name": {
+        "zh-CN": "风之盔"
+      }
+    },
+    {
+      "number": 13,
+      "name": {
+        "zh-CN": "精灵之盔"
+      }
+    },
+    {
+      "number": 14,
+      "name": {
+        "zh-CN": "女神之盔"
+      }
+    },
+    {
+      "number": 16,
+      "name": {
+        "zh-CN": "黑龙王之盔"
+      }
+    },
+    {
+      "number": 17,
+      "name": {
+        "zh-CN": "黑凤凰之盔"
+      }
+    },
+    {
+      "number": 18,
+      "name": {
+        "zh-CN": "火麒麟之盔"
+      }
+    },
+    {
+      "number": 19,
+      "name": {
+        "zh-CN": "圣灵之盔"
+      }
+    },
+    {
+      "number": 21,
+      "name": {
+        "zh-CN": "龙炎之盔"
+      }
+    },
+    {
+      "number": 22,
+      "name": {
+        "zh-CN": "黑炎之盔"
+      }
+    },
+    {
+      "number": 24,
+      "name": {
+        "zh-CN": "红羽之盔"
+      }
+    },
+    {
+      "number": 25,
+      "name": {
+        "zh-CN": "圣元之盔"
+      }
+    },
+    {
+      "number": 26,
+      "name": {
+        "zh-CN": "圣魂之盔"
+      }
+    },
+    {
+      "number": 27,
+      "name": {
+        "zh-CN": "神圣之盔"
+      }
+    },
+    {
+      "number": 28,
+      "name": {
+        "zh-CN": "至尊之盔"
+      }
+    },
+    {
+      "number": 29,
+      "name": {
+        "zh-CN": "暗黑斗神之盔"
+      }
+    },
+    {
+      "number": 30,
+      "name": {
+        "zh-CN": "法魂玄灵之盔"
+      }
+    },
+    {
+      "number": 31,
+      "name": {
+        "zh-CN": "紫灵之盔"
+      }
+    },
+    {
+      "number": 33,
+      "name": {
+        "zh-CN": "宙斯之盔"
+      }
+    },
+    {
+      "number": 34,
+      "name": {
+        "zh-CN": "暴风之盔"
+      }
+    },
+    {
+      "number": 35,
+      "name": {
+        "zh-CN": "幻月之盔"
+      }
+    },
+    {
+      "number": 36,
+      "name": {
+        "zh-CN": "碧影之盔"
+      }
+    },
+    {
+      "number": 38,
+      "name": {
+        "zh-CN": "圣光之盔"
+      }
+    },
+    {
+      "number": 39,
+      "name": {
+        "zh-CN": "飓风之盔"
+      }
+    },
+    {
+      "number": 40,
+      "name": {
+        "zh-CN": "红翼之盔"
+      }
+    },
+    {
+      "number": 41,
+      "name": {
+        "zh-CN": "远古之盔"
+      }
+    },
+    {
+      "number": 42,
+      "name": {
+        "zh-CN": "魔灵之盔"
+      }
+    },
+    {
+      "number": 43,
+      "name": {
+        "zh-CN": "风影之盔"
+      }
+    },
+    {
+      "number": 44,
+      "name": {
+        "zh-CN": "恒翼之盔"
+      }
+    },
+    {
+      "number": 45,
+      "name": {
+        "zh-CN": "泰坦之盔"
+      }
+    },
+    {
+      "number": 46,
+      "name": {
+        "zh-CN": "勇气之盔"
+      }
+    },
+    {
+      "number": 49,
+      "name": {
+        "zh-CN": "恐惧之盔"
+      }
+    },
+    {
+      "number": 50,
+      "name": {
+        "zh-CN": "灵光之盔"
+      }
+    },
+    {
+      "number": 51,
+      "name": {
+        "zh-CN": "霸王之盔"
+      }
+    },
+    {
+      "number": 52,
+      "name": {
+        "zh-CN": "冥王之盔"
+      }
+    },
+    {
+      "number": 59,
+      "name": {
+        "zh-CN": "神圣火焰之盔"
+      }
+    },
+    {
+      "number": 60,
+      "name": {
+        "zh-CN": "暴风毁灭之盔"
+      }
+    },
+    {
+      "number": 61,
+      "name": {
+        "zh-CN": "刀锋之盔"
+      }
+    },
+    {
+      "number": 62,
+      "name": {
+        "zh-CN": "翡翠盔"
+      }
+    },
+    {
+      "number": 63,
+      "name": {
+        "zh-CN": "天蚕之盔"
+      }
+    },
+    {
+      "number": 64,
+      "name": {
+        "zh-CN": "魔王之盔"
+      }
+    },
+    {
+      "number": 65,
+      "name": {
+        "zh-CN": "飓风之盔"
+      }
+    },
+    {
+      "number": 66,
+      "name": {
+        "zh-CN": "圣魂之盔"
+      }
+    },
+    {
+      "number": 67,
+      "name": {
+        "zh-CN": "龙王之盔"
+      }
+    },
+    {
+      "number": 68,
+      "name": {
+        "zh-CN": "女神之盔"
+      }
+    },
+    {
+      "number": 69,
+      "name": {
+        "zh-CN": "传说之盔"
+      }
+    },
+    {
+      "number": 70,
+      "name": {
+        "zh-CN": "红翼之盔"
+      }
+    },
+    {
+      "number": 72,
+      "name": {
+        "zh-CN": "暴风毁灭之盔"
+      }
+    },
+    {
+      "number": 73,
+      "name": {
+        "zh-CN": "凤魂之盔"
+      }
+    }
+  ]
+}

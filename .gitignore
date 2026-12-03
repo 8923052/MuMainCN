@@ -1,0 +1,7 @@
+# Temporary upstream checkout and build output
+_upstream/
+out/
+zhcn-stage/
+.nuget/
+.dotnet_temp/
+*.tar.gz

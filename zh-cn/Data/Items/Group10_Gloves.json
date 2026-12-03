@@ -1,0 +1,385 @@
+{
+  "_key": {
+    "items": "number"
+  },
+  "items": [
+    {
+      "number": 0,
+      "name": {
+        "zh-CN": "青铜护手"
+      }
+    },
+    {
+      "number": 1,
+      "name": {
+        "zh-CN": "龙王护手"
+      }
+    },
+    {
+      "number": 2,
+      "name": {
+        "zh-CN": "革护手"
+      }
+    },
+    {
+      "number": 3,
+      "name": {
+        "zh-CN": "传说之护手"
+      }
+    },
+    {
+      "number": 4,
+      "name": {
+        "zh-CN": "骷髅护手"
+      }
+    },
+    {
+      "number": 5,
+      "name": {
+        "zh-CN": "皮护手"
+      }
+    },
+    {
+      "number": 6,
+      "name": {
+        "zh-CN": "翡翠护手"
+      }
+    },
+    {
+      "number": 7,
+      "name": {
+        "zh-CN": "魔王之护手"
+      }
+    },
+    {
+      "number": 8,
+      "name": {
+        "zh-CN": "黄金护手"
+      }
+    },
+    {
+      "number": 9,
+      "name": {
+        "zh-CN": "白金护手"
+      }
+    },
+    {
+      "number": 10,
+      "name": {
+        "zh-CN": "藤护手"
+      }
+    },
+    {
+      "number": 11,
+      "name": {
+        "zh-CN": "天蚕之护手"
+      }
+    },
+    {
+      "number": 12,
+      "name": {
+        "zh-CN": "风之护手"
+      }
+    },
+    {
+      "number": 13,
+      "name": {
+        "zh-CN": "精灵之护手"
+      }
+    },
+    {
+      "number": 14,
+      "name": {
+        "zh-CN": "女神之护手"
+      }
+    },
+    {
+      "number": 15,
+      "name": {
+        "zh-CN": "亚特兰蒂斯之护手"
+      }
+    },
+    {
+      "number": 16,
+      "name": {
+        "zh-CN": "黑龙王护手"
+      }
+    },
+    {
+      "number": 17,
+      "name": {
+        "zh-CN": "黑凤凰护手"
+      }
+    },
+    {
+      "number": 18,
+      "name": {
+        "zh-CN": "火麒麟护手"
+      }
+    },
+    {
+      "number": 19,
+      "name": {
+        "zh-CN": "圣灵护手"
+      }
+    },
+    {
+      "number": 20,
+      "name": {
+        "zh-CN": "奔雷护手"
+      }
+    },
+    {
+      "number": 21,
+      "name": {
+        "zh-CN": "龙炎护手"
+      }
+    },
+    {
+      "number": 22,
+      "name": {
+        "zh-CN": "黑炎护手"
+      }
+    },
+    {
+      "number": 23,
+      "name": {
+        "zh-CN": "魔神护手"
+      }
+    },
+    {
+      "number": 24,
+      "name": {
+        "zh-CN": "红羽护手"
+      }
+    },
+    {
+      "number": 25,
+      "name": {
+        "zh-CN": "圣元护手"
+      }
+    },
+    {
+      "number": 26,
+      "name": {
+        "zh-CN": "圣魂护手"
+      }
+    },
+    {
+      "number": 27,
+      "name": {
+        "zh-CN": "神圣护手"
+      }
+    },
+    {
+      "number": 28,
+      "name": {
+        "zh-CN": "至尊护手"
+      }
+    },
+    {
+      "number": 29,
+      "name": {
+        "zh-CN": "暗黑斗神护手"
+      }
+    },
+    {
+      "number": 30,
+      "name": {
+        "zh-CN": "法魂玄灵护手"
+      }
+    },
+    {
+      "number": 31,
+      "name": {
+        "zh-CN": "紫灵护手"
+      }
+    },
+    {
+      "number": 32,
+      "name": {
+        "zh-CN": "天魔斗神护手"
+      }
+    },
+    {
+      "number": 33,
+      "name": {
+        "zh-CN": "宙斯护手"
+      }
+    },
+    {
+      "number": 34,
+      "name": {
+        "zh-CN": "暴风护手"
+      }
+    },
+    {
+      "number": 35,
+      "name": {
+        "zh-CN": "幻月护手"
+      }
+    },
+    {
+      "number": 36,
+      "name": {
+        "zh-CN": "碧影护手"
+      }
+    },
+    {
+      "number": 37,
+      "name": {
+        "zh-CN": "烈火护手"
+      }
+    },
+    {
+      "number": 38,
+      "name": {
+        "zh-CN": "圣光护手"
+      }
+    },
+    {
+      "number": 39,
+      "name": {
+        "zh-CN": "飓风之护手"
+      }
+    },
+    {
+      "number": 40,
+      "name": {
+        "zh-CN": "红翼之护手"
+      }
+    },
+    {
+      "number": 41,
+      "name": {
+        "zh-CN": "远古之护手"
+      }
+    },
+    {
+      "number": 42,
+      "name": {
+        "zh-CN": "魔灵之护手"
+      }
+    },
+    {
+      "number": 43,
+      "name": {
+        "zh-CN": "风影护手"
+      }
+    },
+    {
+      "number": 44,
+      "name": {
+        "zh-CN": "恒翼护手"
+      }
+    },
+    {
+      "number": 45,
+      "name": {
+        "zh-CN": "泰坦之护手"
+      }
+    },
+    {
+      "number": 46,
+      "name": {
+        "zh-CN": "勇气之护手"
+      }
+    },
+    {
+      "number": 47,
+      "name": {
+        "zh-CN": "巨石之护手"
+      }
+    },
+    {
+      "number": 48,
+      "name": {
+        "zh-CN": "破灭之护手"
+      }
+    },
+    {
+      "number": 49,
+      "name": {
+        "zh-CN": "恐惧之护手"
+      }
+    },
+    {
+      "number": 50,
+      "name": {
+        "zh-CN": "灵光之护手"
+      }
+    },
+    {
+      "number": 51,
+      "name": {
+        "zh-CN": "霸王之护手"
+      }
+    },
+    {
+      "number": 52,
+      "name": {
+        "zh-CN": "冥王之护手"
+      }
+    },
+    {
+      "number": 62,
+      "name": {
+        "zh-CN": "翡翠护手"
+      }
+    },
+    {
+      "number": 63,
+      "name": {
+        "zh-CN": "天蚕之护手"
+      }
+    },
+    {
+      "number": 64,
+      "name": {
+        "zh-CN": "魔王之护手"
+      }
+    },
+    {
+      "number": 65,
+      "name": {
+        "zh-CN": "飓风之护手"
+      }
+    },
+    {
+      "number": 66,
+      "name": {
+        "zh-CN": "圣魂护手"
+      }
+    },
+    {
+      "number": 67,
+      "name": {
+        "zh-CN": "龙王护手"
+      }
+    },
+    {
+      "number": 68,
+      "name": {
+        "zh-CN": "女神之护手"
+      }
+    },
+    {
+      "number": 69,
+      "name": {
+        "zh-CN": "传说之护手"
+      }
+    },
+    {
+      "number": 70,
+      "name": {
+        "zh-CN": "红翼之护手"
+      }
+    },
+    {
+      "number": 71,
+      "name": {
+        "zh-CN": "亚特兰蒂斯之护手"
+      }
+    }
+  ]
+}

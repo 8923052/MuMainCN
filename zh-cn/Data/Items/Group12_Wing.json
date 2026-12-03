@@ -1,0 +1,662 @@
+{
+  "_key": {
+    "items": "number"
+  },
+  "items": [
+    {
+      "number": 0,
+      "name": {
+        "zh-CN": "精灵之翼"
+      }
+    },
+    {
+      "number": 1,
+      "name": {
+        "zh-CN": "天使之翼"
+      }
+    },
+    {
+      "number": 2,
+      "name": {
+        "zh-CN": "恶魔之翼"
+      }
+    },
+    {
+      "number": 3,
+      "name": {
+        "zh-CN": "圣灵之翼"
+      }
+    },
+    {
+      "number": 4,
+      "name": {
+        "zh-CN": "魔魂之翼"
+      }
+    },
+    {
+      "number": 5,
+      "name": {
+        "zh-CN": "飞龙之翼"
+      }
+    },
+    {
+      "number": 6,
+      "name": {
+        "zh-CN": "暗黑之翼"
+      }
+    },
+    {
+      "number": 7,
+      "name": {
+        "zh-CN": "霹雳回旋斩之石"
+      }
+    },
+    {
+      "number": 8,
+      "name": {
+        "zh-CN": "治疗之石"
+      }
+    },
+    {
+      "number": 9,
+      "name": {
+        "zh-CN": "防御之石"
+      }
+    },
+    {
+      "number": 10,
+      "name": {
+        "zh-CN": "攻击之石"
+      }
+    },
+    {
+      "number": 11,
+      "name": {
+        "zh-CN": "召唤之石"
+      },
+      "_paths": {
+        "nameLines[0].text": "{skill} 宝石",
+        "nameLines[1].text": "{skill} 宝石",
+        "nameLines[2].text": "{skill} 宝石",
+        "nameLines[3].text": "{skill} 宝石",
+        "nameLines[4].text": "{skill} 宝石",
+        "nameLines[5].text": "{skill} 宝石",
+        "nameLines[6].text": "{skill} 宝石"
+      }
+    },
+    {
+      "number": 12,
+      "name": {
+        "zh-CN": "雷霆裂闪之石"
+      }
+    },
+    {
+      "number": 13,
+      "name": {
+        "zh-CN": "钻云枪之石"
+      }
+    },
+    {
+      "number": 14,
+      "name": {
+        "zh-CN": "生命之光之石"
+      }
+    },
+    {
+      "number": 15,
+      "name": {
+        "zh-CN": "玛雅之石"
+      }
+    },
+    {
+      "number": 16,
+      "name": {
+        "zh-CN": "玄月斩之石"
+      }
+    },
+    {
+      "number": 17,
+      "name": {
+        "zh-CN": "穿透箭之石"
+      }
+    },
+    {
+      "number": 18,
+      "name": {
+        "zh-CN": "冰封箭之石"
+      }
+    },
+    {
+      "number": 19,
+      "name": {
+        "zh-CN": "袭风刺之石"
+      }
+    },
+    {
+      "number": 21,
+      "name": {
+        "zh-CN": "星云火链卷轴"
+      }
+    },
+    {
+      "number": 22,
+      "name": {
+        "zh-CN": "星云召唤卷轴"
+      }
+    },
+    {
+      "number": 23,
+      "name": {
+        "zh-CN": "致命圣印卷轴"
+      }
+    },
+    {
+      "number": 24,
+      "name": {
+        "zh-CN": "圣极光卷轴"
+      }
+    },
+    {
+      "number": 26,
+      "name": {
+        "zh-CN": "神秘珠子"
+      }
+    },
+    {
+      "number": 30,
+      "name": {
+        "zh-CN": "祝福石组合"
+      },
+      "_paths": {
+        "description[0].text": "{bundleCount} 个祝福宝石组合",
+        "nameLines[0].text": "{name} x{bundleCount}"
+      }
+    },
+    {
+      "number": 31,
+      "name": {
+        "zh-CN": "灵魂石组合"
+      },
+      "_paths": {
+        "description[0].text": "{bundleCount} 个灵魂宝石组合",
+        "nameLines[0].text": "{name} x{bundleCount}"
+      }
+    },
+    {
+      "number": 32,
+      "name": {
+        "zh-CN": "红色圣诞箱"
+      }
+    },
+    {
+      "number": 33,
+      "name": {
+        "zh-CN": "绿色圣诞箱"
+      }
+    },
+    {
+      "number": 34,
+      "name": {
+        "zh-CN": "蓝色圣诞箱"
+      }
+    },
+    {
+      "number": 35,
+      "name": {
+        "zh-CN": "火舞旋风卷轴"
+      }
+    },
+    {
+      "number": 36,
+      "name": {
+        "zh-CN": "暴风之翼"
+      }
+    },
+    {
+      "number": 37,
+      "name": {
+        "zh-CN": "时空之翼"
+      }
+    },
+    {
+      "number": 38,
+      "name": {
+        "zh-CN": "幻影之翼"
+      }
+    },
+    {
+      "number": 39,
+      "name": {
+        "zh-CN": "破灭之翼"
+      }
+    },
+    {
+      "number": 40,
+      "name": {
+        "zh-CN": "帝王披风"
+      }
+    },
+    {
+      "number": 41,
+      "name": {
+        "zh-CN": "灾难之翼"
+      }
+    },
+    {
+      "number": 42,
+      "name": {
+        "zh-CN": "绝望之翼"
+      }
+    },
+    {
+      "number": 43,
+      "name": {
+        "zh-CN": "次元之翼"
+      }
+    },
+    {
+      "number": 44,
+      "name": {
+        "zh-CN": "破坏一击之石"
+      }
+    },
+    {
+      "number": 45,
+      "name": {
+        "zh-CN": "五重箭之石"
+      }
+    },
+    {
+      "number": 46,
+      "name": {
+        "zh-CN": "防护值恢复之石"
+      }
+    },
+    {
+      "number": 47,
+      "name": {
+        "zh-CN": "火剑袭之石"
+      }
+    },
+    {
+      "number": 48,
+      "name": {
+        "zh-CN": "黑暗之力卷轴"
+      }
+    },
+    {
+      "number": 49,
+      "name": {
+        "zh-CN": "武者披风"
+      }
+    },
+    {
+      "number": 50,
+      "name": {
+        "zh-CN": "斗皇披风"
+      }
+    },
+    {
+      "number": 60,
+      "name": {
+        "zh-CN": "荧之石（火）"
+      }
+    },
+    {
+      "number": 61,
+      "name": {
+        "zh-CN": "荧之石（水）"
+      }
+    },
+    {
+      "number": 62,
+      "name": {
+        "zh-CN": "荧之石（冰）"
+      }
+    },
+    {
+      "number": 63,
+      "name": {
+        "zh-CN": "荧之石（风）"
+      }
+    },
+    {
+      "number": 64,
+      "name": {
+        "zh-CN": "荧之石（雷）"
+      }
+    },
+    {
+      "number": 65,
+      "name": {
+        "zh-CN": "荧之石（土）"
+      }
+    },
+    {
+      "number": 70,
+      "name": {
+        "zh-CN": "光之石（一）"
+      }
+    },
+    {
+      "number": 71,
+      "name": {
+        "zh-CN": "光之石（二）"
+      }
+    },
+    {
+      "number": 72,
+      "name": {
+        "zh-CN": "光之石（三）"
+      }
+    },
+    {
+      "number": 73,
+      "name": {
+        "zh-CN": "光之石（四）"
+      }
+    },
+    {
+      "number": 74,
+      "name": {
+        "zh-CN": "光之石（五）"
+      }
+    },
+    {
+      "number": 100,
+      "name": {
+        "zh-CN": "荧光宝石（火）"
+      }
+    },
+    {
+      "number": 101,
+      "name": {
+        "zh-CN": "荧光宝石（水）"
+      }
+    },
+    {
+      "number": 102,
+      "name": {
+        "zh-CN": "荧光宝石（冰）"
+      }
+    },
+    {
+      "number": 103,
+      "name": {
+        "zh-CN": "荧光宝石（风）"
+      }
+    },
+    {
+      "number": 104,
+      "name": {
+        "zh-CN": "荧光宝石（雷）"
+      }
+    },
+    {
+      "number": 105,
+      "name": {
+        "zh-CN": "荧光宝石（土）"
+      }
+    },
+    {
+      "number": 106,
+      "name": {
+        "zh-CN": "荧光宝石（火）"
+      }
+    },
+    {
+      "number": 107,
+      "name": {
+        "zh-CN": "荧光宝石（水）"
+      }
+    },
+    {
+      "number": 108,
+      "name": {
+        "zh-CN": "荧光宝石（冰）"
+      }
+    },
+    {
+      "number": 109,
+      "name": {
+        "zh-CN": "荧光宝石（风）"
+      }
+    },
+    {
+      "number": 110,
+      "name": {
+        "zh-CN": "荧光宝石（雷）"
+      }
+    },
+    {
+      "number": 111,
+      "name": {
+        "zh-CN": "荧光宝石（土）"
+      }
+    },
+    {
+      "number": 112,
+      "name": {
+        "zh-CN": "荧光宝石（火）"
+      }
+    },
+    {
+      "number": 113,
+      "name": {
+        "zh-CN": "荧光宝石（水）"
+      }
+    },
+    {
+      "number": 114,
+      "name": {
+        "zh-CN": "荧光宝石（冰）"
+      }
+    },
+    {
+      "number": 115,
+      "name": {
+        "zh-CN": "荧光宝石（风）"
+      }
+    },
+    {
+      "number": 116,
+      "name": {
+        "zh-CN": "荧光宝石（雷）"
+      }
+    },
+    {
+      "number": 117,
+      "name": {
+        "zh-CN": "荧光宝石（土）"
+      }
+    },
+    {
+      "number": 118,
+      "name": {
+        "zh-CN": "荧光宝石（火）"
+      }
+    },
+    {
+      "number": 119,
+      "name": {
+        "zh-CN": "荧光宝石（水）"
+      }
+    },
+    {
+      "number": 120,
+      "name": {
+        "zh-CN": "荧光宝石（冰）"
+      }
+    },
+    {
+      "number": 121,
+      "name": {
+        "zh-CN": "荧光宝石（风）"
+      }
+    },
+    {
+      "number": 122,
+      "name": {
+        "zh-CN": "荧光宝石（雷）"
+      }
+    },
+    {
+      "number": 123,
+      "name": {
+        "zh-CN": "荧光宝石（土）"
+      }
+    },
+    {
+      "number": 124,
+      "name": {
+        "zh-CN": "荧光宝石（火）"
+      }
+    },
+    {
+      "number": 125,
+      "name": {
+        "zh-CN": "荧光宝石（水）"
+      }
+    },
+    {
+      "number": 126,
+      "name": {
+        "zh-CN": "荧光宝石（冰）"
+      }
+    },
+    {
+      "number": 127,
+      "name": {
+        "zh-CN": "荧光宝石（风）"
+      }
+    },
+    {
+      "number": 128,
+      "name": {
+        "zh-CN": "荧光宝石（雷）"
+      }
+    },
+    {
+      "number": 129,
+      "name": {
+        "zh-CN": "荧光宝石（土）"
+      }
+    },
+    {
+      "number": 130,
+      "name": {
+        "zh-CN": "小王者披风"
+      }
+    },
+    {
+      "number": 131,
+      "name": {
+        "zh-CN": "小灾难之翼"
+      }
+    },
+    {
+      "number": 132,
+      "name": {
+        "zh-CN": "小精灵之翼"
+      }
+    },
+    {
+      "number": 133,
+      "name": {
+        "zh-CN": "小天使之翼"
+      }
+    },
+    {
+      "number": 134,
+      "name": {
+        "zh-CN": "小恶魔之翼"
+      }
+    },
+    {
+      "number": 135,
+      "name": {
+        "zh-CN": "小武者披风"
+      }
+    },
+    {
+      "number": 136,
+      "name": {
+        "zh-CN": "生命宝石组合"
+      },
+      "_paths": {
+        "description[0].text": "{bundleCount} 个生命宝石组合",
+        "nameLines[0].text": "{name} x{bundleCount}"
+      }
+    },
+    {
+      "number": 137,
+      "name": {
+        "zh-CN": "创造宝石组合"
+      },
+      "_paths": {
+        "description[0].text": "{bundleCount} 个创造宝石组合",
+        "nameLines[0].text": "{name} x{bundleCount}"
+      }
+    },
+    {
+      "number": 138,
+      "name": {
+        "zh-CN": "守护宝石组合"
+      },
+      "_paths": {
+        "description[0].text": "{bundleCount} 个守护宝石组合",
+        "nameLines[0].text": "{name} x{bundleCount}"
+      }
+    },
+    {
+      "number": 139,
+      "name": {
+        "zh-CN": "再生原石组合"
+      },
+      "_paths": {
+        "description[0].text": "{bundleCount} 个宝石组合",
+        "nameLines[0].text": "{name} x{bundleCount}"
+      }
+    },
+    {
+      "number": 140,
+      "name": {
+        "zh-CN": "再生宝石组合"
+      },
+      "_paths": {
+        "description[0].text": "{bundleCount} 个和谐宝石组合",
+        "nameLines[0].text": "{name} x{bundleCount}"
+      }
+    },
+    {
+      "number": 141,
+      "name": {
+        "zh-CN": "玛雅之石组合"
+      },
+      "_paths": {
+        "description[0].text": "{bundleCount} 个混沌宝石组合",
+        "nameLines[0].text": "{name} x{bundleCount}"
+      }
+    },
+    {
+      "number": 142,
+      "name": {
+        "zh-CN": "低级进化宝石组合"
+      },
+      "_paths": {
+        "description[0].text": "{bundleCount} 个低级精炼石组合",
+        "nameLines[0].text": "{name} x{bundleCount}"
+      }
+    },
+    {
+      "number": 143,
+      "name": {
+        "zh-CN": "高级进化宝石组合"
+      },
+      "_paths": {
+        "description[0].text": "{bundleCount} 个高级精炼石组合",
+        "nameLines[0].text": "{name} x{bundleCount}"
+      }
+    }
+  ]
+}

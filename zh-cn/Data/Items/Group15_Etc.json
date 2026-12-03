@@ -1,0 +1,223 @@
+{
+  "_key": {
+    "items": "number"
+  },
+  "items": [
+    {
+      "number": 0,
+      "name": {
+        "zh-CN": "毒咒术"
+      }
+    },
+    {
+      "number": 1,
+      "name": {
+        "zh-CN": "陨石术"
+      }
+    },
+    {
+      "number": 2,
+      "name": {
+        "zh-CN": "掌心雷术"
+      }
+    },
+    {
+      "number": 3,
+      "name": {
+        "zh-CN": "火球术"
+      }
+    },
+    {
+      "number": 4,
+      "name": {
+        "zh-CN": "火龙术"
+      }
+    },
+    {
+      "number": 5,
+      "name": {
+        "zh-CN": "瞬间移动术"
+      }
+    },
+    {
+      "number": 6,
+      "name": {
+        "zh-CN": "冰封术"
+      }
+    },
+    {
+      "number": 7,
+      "name": {
+        "zh-CN": "龙卷风术"
+      }
+    },
+    {
+      "number": 8,
+      "name": {
+        "zh-CN": "黑龙波术"
+      }
+    },
+    {
+      "number": 9,
+      "name": {
+        "zh-CN": "地狱火术"
+      }
+    },
+    {
+      "number": 10,
+      "name": {
+        "zh-CN": "真空波术"
+      }
+    },
+    {
+      "number": 11,
+      "name": {
+        "zh-CN": "极光术"
+      }
+    },
+    {
+      "number": 12,
+      "name": {
+        "zh-CN": "爆炎术"
+      }
+    },
+    {
+      "number": 13,
+      "name": {
+        "zh-CN": "毁灭烈焰术"
+      }
+    },
+    {
+      "number": 14,
+      "name": {
+        "zh-CN": "小挪移术"
+      }
+    },
+    {
+      "number": 15,
+      "name": {
+        "zh-CN": "守护之魂术"
+      }
+    },
+    {
+      "number": 16,
+      "name": {
+        "zh-CN": "单毒炎术"
+      }
+    },
+    {
+      "number": 17,
+      "name": {
+        "zh-CN": "暴风雪术"
+      }
+    },
+    {
+      "number": 18,
+      "name": {
+        "zh-CN": "星辰一怒术"
+      }
+    },
+    {
+      "number": 19,
+      "name": {
+        "zh-CN": "链雷咒羊皮纸"
+      }
+    },
+    {
+      "number": 20,
+      "name": {
+        "zh-CN": "摄魂咒羊皮纸"
+      }
+    },
+    {
+      "number": 21,
+      "name": {
+        "zh-CN": "烈光闪羊皮纸"
+      }
+    },
+    {
+      "number": 22,
+      "name": {
+        "zh-CN": "伤害反射羊皮纸"
+      }
+    },
+    {
+      "number": 23,
+      "name": {
+        "zh-CN": "狂暴术羊皮纸"
+      }
+    },
+    {
+      "number": 24,
+      "name": {
+        "zh-CN": "昏睡羊皮纸"
+      }
+    },
+    {
+      "number": 26,
+      "name": {
+        "zh-CN": "虚弱阵羊皮纸"
+      }
+    },
+    {
+      "number": 27,
+      "name": {
+        "zh-CN": "破御阵羊皮纸"
+      }
+    },
+    {
+      "number": 28,
+      "name": {
+        "zh-CN": "魔力强化法书"
+      }
+    },
+    {
+      "number": 29,
+      "name": {
+        "zh-CN": "闪电轰顶法书"
+      }
+    },
+    {
+      "number": 30,
+      "name": {
+        "zh-CN": "回旋踢羊皮纸"
+      }
+    },
+    {
+      "number": 31,
+      "name": {
+        "zh-CN": "幽冥光速拳羊皮纸"
+      }
+    },
+    {
+      "number": 32,
+      "name": {
+        "zh-CN": "炎龙拳羊皮纸"
+      }
+    },
+    {
+      "number": 33,
+      "name": {
+        "zh-CN": "嗜血之龙羊皮纸"
+      }
+    },
+    {
+      "number": 34,
+      "name": {
+        "zh-CN": "斗神-破羊皮纸"
+      }
+    },
+    {
+      "number": 35,
+      "name": {
+        "zh-CN": "斗神-命羊皮纸"
+      }
+    },
+    {
+      "number": 36,
+      "name": {
+        "zh-CN": "斗神-御羊皮纸"
+      }
+    }
+  ]
+}

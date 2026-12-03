@@ -1,0 +1,26 @@
+{
+  "_key": {
+    "definitions": "name",
+    "tables": "name"
+  },
+  "definitions": [
+    {
+      "displayName": {
+        "zh-CN": "卓越防御"
+      },
+      "name": "excellentDefense"
+    },
+    {
+      "displayName": {
+        "zh-CN": "卓越物理攻击"
+      },
+      "name": "excellentPhysicalAttack"
+    },
+    {
+      "displayName": {
+        "zh-CN": "卓越魔法攻击"
+      },
+      "name": "excellentWizardryAttack"
+    }
+  ]
+}

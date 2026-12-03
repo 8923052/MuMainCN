@@ -1,0 +1,22 @@
+X
+C
+I
+T
+F1
+M
+O
+U
+F
+P
+G
+B
+SD3610
+SD3681
+¼ºÁÖÀÇ Ç¥½ÄÀº ÇÑ¹ø¿¡ ÃÖ´ë 225°³±îÁö µî·ÏÇÒ ¼ö ÀÖ½À´Ï´Ù.
+ESC
+20¾ïÁ¨ ÀÌ»ó Ãâ±Ý ºÒ°¡
+MixCount
+MixLevel
+MixLevelRange
+%ls: +%d%%
+Critical damage from a buff: %ls +%d

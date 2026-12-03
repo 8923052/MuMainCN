@@ -1,0 +1,139 @@
+{
+  "_key": {
+    "items": "number"
+  },
+  "items": [
+    {
+      "number": 0,
+      "name": {
+        "zh-CN": "圆盾"
+      }
+    },
+    {
+      "number": 1,
+      "name": {
+        "zh-CN": "战士之盾"
+      }
+    },
+    {
+      "number": 2,
+      "name": {
+        "zh-CN": "风之盾"
+      }
+    },
+    {
+      "number": 3,
+      "name": {
+        "zh-CN": "魔法之盾"
+      }
+    },
+    {
+      "number": 4,
+      "name": {
+        "zh-CN": "钢铁之盾"
+      }
+    },
+    {
+      "number": 5,
+      "name": {
+        "zh-CN": "龙之盾"
+      }
+    },
+    {
+      "number": 6,
+      "name": {
+        "zh-CN": "骷髅之盾"
+      }
+    },
+    {
+      "number": 7,
+      "name": {
+        "zh-CN": "尖刺之盾"
+      }
+    },
+    {
+      "number": 8,
+      "name": {
+        "zh-CN": "失落之盾"
+      }
+    },
+    {
+      "number": 9,
+      "name": {
+        "zh-CN": "远古之盾"
+      }
+    },
+    {
+      "number": 10,
+      "name": {
+        "zh-CN": "自由之盾"
+      }
+    },
+    {
+      "number": 11,
+      "name": {
+        "zh-CN": "毒蛇之盾"
+      }
+    },
+    {
+      "number": 12,
+      "name": {
+        "zh-CN": "布朗司"
+      }
+    },
+    {
+      "number": 13,
+      "name": {
+        "zh-CN": "火龙之盾"
+      }
+    },
+    {
+      "number": 14,
+      "name": {
+        "zh-CN": "传说之盾"
+      }
+    },
+    {
+      "number": 15,
+      "name": {
+        "zh-CN": "麒麟之盾"
+      }
+    },
+    {
+      "number": 16,
+      "name": {
+        "zh-CN": "精灵之盾"
+      }
+    },
+    {
+      "number": 17,
+      "name": {
+        "zh-CN": "荣誉之盾"
+      }
+    },
+    {
+      "number": 18,
+      "name": {
+        "zh-CN": "火蛇之盾"
+      }
+    },
+    {
+      "number": 19,
+      "name": {
+        "zh-CN": "寒冰之盾"
+      }
+    },
+    {
+      "number": 20,
+      "name": {
+        "zh-CN": "亡魂之盾"
+      }
+    },
+    {
+      "number": 21,
+      "name": {
+        "zh-CN": "十字架之盾"
+      }
+    }
+  ]
+}

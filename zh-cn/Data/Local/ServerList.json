@@ -1,0 +1,41 @@
+{
+  "vipTypes": [
+    {
+      "name": {
+        "zh-CN": "黄金"
+      }
+    }
+  ],
+  "names": {
+    "nonPvp": {
+      "zh-CN": "非 PvP"
+    },
+    "button": {
+      "zh-CN": "{name}-{channel} ({vip}{pvp}) {load}"
+    },
+    "login": {
+      "zh-CN": "[{name}-{channel} ({vip}{pvp})]"
+    },
+    "characterInfo": {
+      "zh-CN": "[{name}-{channel} ({vip}{pvp})]"
+    },
+    "pvp": {
+      "zh-CN": "PvP"
+    },
+    "screenshot": {
+      "zh-CN": "[{name} / {character}]"
+    }
+  },
+  "load": {
+    "full": {
+      "text": {
+        "zh-CN": "（已满）"
+      }
+    },
+    "overloaded": {
+      "text": {
+        "zh-CN": "过载"
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "_key": {
+    "items": "number"
+  },
+  "items": [
+    {
+      "number": 0,
+      "name": {
+        "zh-CN": "短斧"
+      }
+    },
+    {
+      "number": 1,
+      "name": {
+        "zh-CN": "手斧"
+      }
+    },
+    {
+      "number": 2,
+      "name": {
+        "zh-CN": "双刃斧"
+      }
+    },
+    {
+      "number": 3,
+      "name": {
+        "zh-CN": "飞翔斧"
+      }
+    },
+    {
+      "number": 4,
+      "name": {
+        "zh-CN": "精灵之斧"
+      }
+    },
+    {
+      "number": 5,
+      "name": {
+        "zh-CN": "战士之斧"
+      }
+    },
+    {
+      "number": 6,
+      "name": {
+        "zh-CN": "斗士之斧"
+      }
+    },
+    {
+      "number": 7,
+      "name": {
+        "zh-CN": "斗神之斧"
+      }
+    },
+    {
+      "number": 8,
+      "name": {
+        "zh-CN": "末日之斧"
+      }
+    }
+  ]
+}

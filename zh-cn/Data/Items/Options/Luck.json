@@ -1,0 +1,14 @@
+{
+  "_key": {
+    "definitions": "name",
+    "tables": "name"
+  },
+  "definitions": [
+    {
+      "displayName": {
+        "zh-CN": "幸运"
+      },
+      "name": "luck"
+    }
+  ]
+}

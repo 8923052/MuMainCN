@@ -1,0 +1,181 @@
+{
+  "_key": {
+    "items": "number"
+  },
+  "items": [
+    {
+      "number": 0,
+      "name": {
+        "zh-CN": "骷髅杖"
+      }
+    },
+    {
+      "number": 1,
+      "name": {
+        "zh-CN": "天使杖"
+      }
+    },
+    {
+      "number": 2,
+      "name": {
+        "zh-CN": "毒蛇杖"
+      }
+    },
+    {
+      "number": 3,
+      "name": {
+        "zh-CN": "闪电杖"
+      }
+    },
+    {
+      "number": 4,
+      "name": {
+        "zh-CN": "戈登之杖"
+      }
+    },
+    {
+      "number": 5,
+      "name": {
+        "zh-CN": "传说之杖"
+      }
+    },
+    {
+      "number": 6,
+      "name": {
+        "zh-CN": "复活之杖"
+      }
+    },
+    {
+      "number": 7,
+      "name": {
+        "zh-CN": "玛雅雷杖"
+      }
+    },
+    {
+      "number": 8,
+      "name": {
+        "zh-CN": "毁灭之杖"
+      }
+    },
+    {
+      "number": 9,
+      "name": {
+        "zh-CN": "麒麟之杖"
+      }
+    },
+    {
+      "number": 10,
+      "name": {
+        "zh-CN": "大天使之杖"
+      }
+    },
+    {
+      "number": 11,
+      "name": {
+        "zh-CN": "昆顿之杖"
+      }
+    },
+    {
+      "number": 12,
+      "name": {
+        "zh-CN": "死神之杖"
+      }
+    },
+    {
+      "number": 13,
+      "name": {
+        "zh-CN": "幻月雷杖"
+      }
+    },
+    {
+      "number": 14,
+      "name": {
+        "zh-CN": "迷之杖"
+      }
+    },
+    {
+      "number": 15,
+      "name": {
+        "zh-CN": "飓风之杖"
+      }
+    },
+    {
+      "number": 16,
+      "name": {
+        "zh-CN": "红翼之杖"
+      }
+    },
+    {
+      "number": 17,
+      "name": {
+        "zh-CN": "远古之杖"
+      }
+    },
+    {
+      "number": 18,
+      "name": {
+        "zh-CN": "魔灵之杖"
+      }
+    },
+    {
+      "number": 19,
+      "name": {
+        "zh-CN": "风影之杖"
+      }
+    },
+    {
+      "number": 20,
+      "name": {
+        "zh-CN": "恒翼之杖"
+      }
+    },
+    {
+      "number": 21,
+      "name": {
+        "zh-CN": "火龙兽之书"
+      }
+    },
+    {
+      "number": 22,
+      "name": {
+        "zh-CN": "异灵之书"
+      }
+    },
+    {
+      "number": 23,
+      "name": {
+        "zh-CN": "污灵之书"
+      }
+    },
+    {
+      "number": 30,
+      "name": {
+        "zh-CN": "致命魔杖"
+      }
+    },
+    {
+      "number": 31,
+      "name": {
+        "zh-CN": "魔狱之杖"
+      }
+    },
+    {
+      "number": 33,
+      "name": {
+        "zh-CN": "多彩之杖"
+      }
+    },
+    {
+      "number": 34,
+      "name": {
+        "zh-CN": "乌鸦魔杖"
+      }
+    },
+    {
+      "number": 36,
+      "name": {
+        "zh-CN": "大天使之绝对魔杖"
+      }
+    }
+  ]
+}

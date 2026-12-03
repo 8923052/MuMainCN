@@ -1,0 +1,32 @@
+{
+  "_key": {
+    "definitions": "name",
+    "tables": "name"
+  },
+  "definitions": [
+    {
+      "displayName": {
+        "zh-CN": "远古加成：力量"
+      },
+      "name": "ancientBonusStrength"
+    },
+    {
+      "displayName": {
+        "zh-CN": "远古加成：敏捷"
+      },
+      "name": "ancientBonusAgility"
+    },
+    {
+      "displayName": {
+        "zh-CN": "远古加成：能量"
+      },
+      "name": "ancientBonusEnergy"
+    },
+    {
+      "displayName": {
+        "zh-CN": "远古加成：体力"
+      },
+      "name": "ancientBonusVitality"
+    }
+  ]
+}

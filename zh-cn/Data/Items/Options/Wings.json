@@ -1,0 +1,29 @@
+{
+  "_key": {
+    "definitions": "name"
+  },
+  "definitions": [
+    { "name": "wingsOfElf", "displayName": { "zh-CN": "精灵之翼" } },
+    { "name": "wingsOfHeaven", "displayName": { "zh-CN": "天使之翼" } },
+    { "name": "wingsOfSatan", "displayName": { "zh-CN": "魔鬼之翼" } },
+    { "name": "wingsOfCurse", "displayName": { "zh-CN": "诅咒之翼" } },
+    { "name": "wingsOfSpirits", "displayName": { "zh-CN": "灵魂之翼" } },
+    { "name": "wingsOfSoul", "displayName": { "zh-CN": "精神之翼" } },
+    { "name": "wingsOfDragon", "displayName": { "zh-CN": "巨龙之翼" } },
+    { "name": "wingsOfDarkness", "displayName": { "zh-CN": "暗黑之翼" } },
+    { "name": "wingsOfDespair", "displayName": { "zh-CN": "绝望之翼" } },
+    { "name": "capeOfFighter", "displayName": { "zh-CN": "格斗家披风" } },
+    { "name": "capeOfLordOption", "displayName": { "zh-CN": "圣导师披风" } },
+    { "name": "wingOfStorm", "displayName": { "zh-CN": "风暴之翼" } },
+    { "name": "wingOfEternal", "displayName": { "zh-CN": "永恒之翼" } },
+    { "name": "wingOfIllusion", "displayName": { "zh-CN": "幻影之翼" } },
+    { "name": "wingOfRuin", "displayName": { "zh-CN": "毁灭之翼" } },
+    { "name": "capeOfEmperor", "displayName": { "zh-CN": "帝王披风" } },
+    { "name": "wingOfDimension", "displayName": { "zh-CN": "次元之翼" } },
+    { "name": "capeOfOverrule", "displayName": { "zh-CN": "统御披风" } },
+    { "name": "secondTierWing", "displayName": { "zh-CN": "二阶层翅膀属性" } },
+    { "name": "capeOfFighterWing", "displayName": { "zh-CN": "格斗家披风属性" } },
+    { "name": "capeOfLord", "displayName": { "zh-CN": "圣导师披风属性" } },
+    { "name": "thirdTierWing", "displayName": { "zh-CN": "三阶层翅膀属性" } }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "_key": {
+    "items": "number"
+  },
+  "items": [
+    {
+      "number": 0,
+      "name": {
+        "zh-CN": "波刃剑"
+      }
+    },
+    {
+      "number": 1,
+      "name": {
+        "zh-CN": "短剑"
+      }
+    },
+    {
+      "number": 2,
+      "name": {
+        "zh-CN": "西洋剑"
+      }
+    },
+    {
+      "number": 3,
+      "name": {
+        "zh-CN": "东洋刀"
+      }
+    },
+    {
+      "number": 4,
+      "name": {
+        "zh-CN": "暗杀者"
+      }
+    },
+    {
+      "number": 5,
+      "name": {
+        "zh-CN": "极光刀"
+      }
+    },
+    {
+      "number": 6,
+      "name": {
+        "zh-CN": "拉丁剑"
+      }
+    },
+    {
+      "number": 7,
+      "name": {
+        "zh-CN": "偃月刀"
+      }
+    },
+    {
+      "number": 8,
+      "name": {
+        "zh-CN": "巨蛇魔剑"
+      }
+    },
+    {
+      "number": 9,
+      "name": {
+        "zh-CN": "背叛者"
+      }
+    },
+    {
+      "number": 10,
+      "name": {
+        "zh-CN": "天行者"
+      }
+    },
+    {
+      "number": 11,
+      "name": {
+        "zh-CN": "传说之剑"
+      }
+    },
+    {
+      "number": 12,
+      "name": {
+        "zh-CN": "太阳之剑"
+      }
+    },
+    {
+      "number": 13,
+      "name": {
+        "zh-CN": "真红之剑"
+      }
+    },
+    {
+      "number": 14,
+      "name": {
+        "zh-CN": "雷神之剑"
+      }
+    },
+    {
+      "number": 15,
+      "name": {
+        "zh-CN": "帝王之剑"
+      }
+    },
+    {
+      "number": 16,
+      "name": {
+        "zh-CN": "破坏之剑"
+      }
+    },
+    {
+      "number": 17,
+      "name": {
+        "zh-CN": "屠龙刀"
+      }
+    },
+    {
+      "number": 18,
+      "name": {
+        "zh-CN": "奔雷剑"
+      }
+    },
+    {
+      "number": 19,
+      "name": {
+        "zh-CN": "大天使之剑"
+      }
+    },
+    {
+      "number": 20,
+      "name": {
+        "zh-CN": "断月之光"
+      }
+    },
+    {
+      "number": 21,
+      "name": {
+        "zh-CN": "魔神剑"
+      }
+    },
+    {
+      "number": 22,
+      "name": {
+        "zh-CN": "龙骨巨晶剑"
+      }
+    },
+    {
+      "number": 23,
+      "name": {
+        "zh-CN": "傲天魔剑"
+      }
+    },
+    {
+      "number": 24,
+      "name": {
+        "zh-CN": "暴风锯齿"
+      }
+    },
+    {
+      "number": 25,
+      "name": {
+        "zh-CN": "烈火巨刃"
+      }
+    },
+    {
+      "number": 26,
+      "name": {
+        "zh-CN": "虚伪之剑"
+      }
+    },
+    {
+      "number": 27,
+      "name": {
+        "zh-CN": "杀戮之剑"
+      }
+    },
+    {
+      "number": 28,
+      "name": {
+        "zh-CN": "双子之剑"
+      }
+    },
+    {
+      "number": 31,
+      "name": {
+        "zh-CN": "天雷剑"
+      }
+    },
+    {
+      "number": 32,
+      "name": {
+        "zh-CN": "神圣火焰拳刃"
+      }
+    },
+    {
+      "number": 33,
+      "name": {
+        "zh-CN": "暴风毁灭拳刃"
+      }
+    },
+    {
+      "number": 34,
+      "name": {
+        "zh-CN": "刀锋拳刃"
+      }
+    },
+    {
+      "number": 35,
+      "name": {
+        "zh-CN": "凤魂之星"
+      }
+    }
+  ]
+}

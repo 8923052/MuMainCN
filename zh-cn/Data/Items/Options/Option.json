@@ -1,0 +1,62 @@
+{
+  "_key": {
+    "definitions": "name",
+    "tables": "name"
+  },
+  "definitions": [
+    {
+      "displayName": {
+        "zh-CN": "附加伤害"
+      },
+      "name": "physicalDamageOption"
+    },
+    {
+      "displayName": {
+        "zh-CN": "附加伤害与魔法伤害"
+      },
+      "name": "physicalAndWizardryDamageOption"
+    },
+    {
+      "displayName": {
+        "zh-CN": "附加魔法伤害"
+      },
+      "name": "wizardryDamageOption"
+    },
+    {
+      "displayName": {
+        "zh-CN": "附加诅咒伤害"
+      },
+      "name": "curseDamageOption"
+    },
+    {
+      "displayName": {
+        "zh-CN": "附加防御率"
+      },
+      "name": "defenseRateOption"
+    },
+    {
+      "displayName": {
+        "zh-CN": "附加防御"
+      },
+      "name": "defenseOption"
+    },
+    {
+      "displayName": {
+        "zh-CN": "HP自动恢复"
+      },
+      "name": "jewelryHealthRecovery"
+    },
+    {
+      "displayName": {
+        "zh-CN": "最大法力值"
+      },
+      "name": "ringOfMagicMana"
+    },
+    {
+      "displayName": {
+        "zh-CN": "最大 AG"
+      },
+      "name": "pendantOfAbilityAg"
+    }
+  ]
+}

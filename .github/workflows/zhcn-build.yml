@@ -1,0 +1,390 @@
+# Builds a Windows x64 Chinese client patch without keeping upstream files in this repo.
+#
+# Every run resolves the newest upstream vX.Y.Z release, clones that exact tag with its
+# submodules into a temporary workspace, injects zh-cn/Data into the upstream source tree,
+# builds with the zh-cn/Localization resx overlay, and packages a client-root patch.
+# Nothing from upstream is committed here, and the upstream workflows are never used.
+#
+# The release tag is <upstream>-zhcn-<YYYYMMDDHHmm> (UTC+8), with -1/-2 appended if the
+# tag already exists. Old releases are never deleted or overwritten.
+name: Build zh-CN Main
+
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Create a GitHub release with the package'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  # Serialize every build so tag collision checks cannot race.
+  group: zhcn-build
+  cancel-in-progress: false
+
+env:
+  UPSTREAM_REPO: sven-n/MuMain
+  SOURCE_DIR: ${{ github.workspace }}/_upstream/MuMain
+  BUILD_DIR: ${{ github.workspace }}/_upstream/MuMain/out/build/zhcn-x64-release
+  LOCALIZATION_DIR: ${{ github.workspace }}/zh-cn/Localization
+  PATCH_DIR: ${{ github.workspace }}/zh-cn/Data
+  GIT_CONFIG_COUNT: 2
+  GIT_CONFIG_KEY_0: init.defaultBranch
+  GIT_CONFIG_VALUE_0: main
+  GIT_CONFIG_KEY_1: advice.detachedHead
+  GIT_CONFIG_VALUE_1: 'false'
+
+jobs:
+  build:
+    name: Windows x64 Release, zh-CN
+    runs-on: windows-2025-vs2026
+    timeout-minutes: 120
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
+
+      - name: Setup .NET 10
+        id: dotnet
+        uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Activate Visual Studio developer environment
+        shell: pwsh
+        run: |
+          $vswhere = "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe"
+          $installation = & $vswhere -latest -products * `
+            -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath
+          if (-not $installation) {
+            throw "No Visual Studio installation with the x64 C++ tools found."
+          }
+          $vcvars = Join-Path $installation "VC\Auxiliary\Build\vcvars64.bat"
+          $env:PATH = "$(Split-Path $vswhere);$env:PATH"
+          $before = @{}
+          Get-ChildItem env: | ForEach-Object { $before[$_.Name] = $_.Value }
+          cmd /c "`"$vcvars`" >nul && set" | ForEach-Object {
+            if ($_ -match '^([^=]+)=(.*)$' -and $before[$Matches[1]] -ne $Matches[2]) {
+              "$($Matches[1])=$($Matches[2])" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+            }
+          }
+          if ($LASTEXITCODE -ne 0) {
+            throw "vcvars64.bat failed."
+          }
+
+      # One version decision drives the source checkout, the package name and the release.
+      - name: Resolve upstream version and fetch source
+        id: upstream
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $upstream = (gh api "repos/${env:UPSTREAM_REPO}/releases" --jq '.[].tag_name' |
+            Where-Object { $_ -match '^v\d+\.\d+\.\d+$' } |
+            Sort-Object { [version]($_ -replace '^v','') } -Descending |
+            Select-Object -First 1)
+          if (-not $upstream) {
+            throw "No upstream vX.Y.Z release found via GitHub API."
+          }
+
+          # Carry the matching Data/ archive information from the upstream release notes.
+          # Upstream writes it as "## Compatible game data" with a data-* release link.
+          $releaseBody = gh api "repos/${env:UPSTREAM_REPO}/releases/tags/$upstream" --jq '.body // ""'
+          if ($LASTEXITCODE -ne 0) {
+            throw "Failed to read the upstream $upstream release body."
+          }
+          $dataTag = ""
+          $dataPageUrl = ""
+          $dataArchive = ""
+          if ($releaseBody -match 'https://github\.com/[^/\s]+/[^/\s]+/releases/tag/(data-[A-Za-z0-9_.-]+)') {
+            $dataPageUrl = $Matches[0]
+            $dataTag = $Matches[1]
+          } elseif ($releaseBody -match '(MuMain-data-[A-Za-z0-9_.-]+\.tar\.gz)') {
+            $dataArchive = $Matches[1]
+            $dataTag = $dataArchive -replace '^MuMain-(data-.+)\.tar\.gz$', '$1'
+            $dataPageUrl = "https://github.com/${env:UPSTREAM_REPO}/releases/tag/$dataTag"
+          }
+          if (-not $dataTag) {
+            throw "No compatible data release found in upstream $upstream release notes."
+          }
+
+          # Prefer the exact asset names and direct URLs from the data release itself.
+          $assetLines = @(gh api "repos/${env:UPSTREAM_REPO}/releases/tags/$dataTag" --jq '.assets[] | [.name, .browser_download_url] | @tsv')
+          if ($LASTEXITCODE -ne 0) {
+            throw "Failed to list assets of upstream data release $dataTag."
+          }
+          $dataArchiveUrl = ""
+          $dataChecksumUrl = ""
+          foreach ($line in $assetLines) {
+            $parts = $line -split "`t"
+            if ($parts.Count -lt 2) { continue }
+            if ($parts[0] -match '^MuMain-data-.*\.tar\.gz$') {
+              $dataArchive = $parts[0]
+              $dataArchiveUrl = $parts[1]
+            }
+            if ($parts[0] -match '^MuMain-data-.*\.tar\.gz\.sha256$') {
+              $dataChecksumUrl = $parts[1]
+            }
+          }
+          if (-not $dataArchive) {
+            $dataArchive = "MuMain-data-$($dataTag.Substring(5)).tar.gz"
+          }
+
+          # UTC+8 matches the maintainer's local time. The tag is chosen before cloning
+          # but from this repository's releases, so a rebuild gets -1/-2 instead of replacing.
+          $stamp = ([datetime]::UtcNow).AddHours(8).ToString('yyyyMMddHHmm')
+          $existingTags = @(gh api --paginate "repos/${env:GITHUB_REPOSITORY}/releases" --jq '.[].tag_name')
+          if ($LASTEXITCODE -ne 0) {
+            throw "Failed to list releases in $env:GITHUB_REPOSITORY."
+          }
+          $baseTag = "$upstream-zhcn-$stamp"
+          $tag = $baseTag
+          $suffix = 1
+          while ($existingTags -contains $tag) {
+            $tag = "$baseTag-$suffix"
+            $suffix++
+          }
+
+          if (Test-Path "$env:SOURCE_DIR") {
+            Remove-Item -Recurse -Force "$env:SOURCE_DIR"
+          }
+          New-Item -ItemType Directory -Force -Path (Split-Path "$env:SOURCE_DIR") | Out-Null
+          git clone --depth 1 --branch $upstream "https://github.com/${env:UPSTREAM_REPO}.git" "$env:SOURCE_DIR"
+          if ($LASTEXITCODE -ne 0) {
+            throw "git clone of $upstream failed."
+          }
+          git -C "$env:SOURCE_DIR" submodule update --init --recursive --depth 1
+          if ($LASTEXITCODE -ne 0) {
+            throw "git submodule update failed."
+          }
+          $commit = git -C "$env:SOURCE_DIR" rev-parse HEAD
+          if ($LASTEXITCODE -ne 0) {
+            throw "Failed to resolve upstream commit."
+          }
+
+          Write-Host "Upstream: $upstream ($commit); release tag: $tag"
+          Write-Host "Compatible data: $dataArchive ($dataTag)"
+          "upstream=$upstream" | Out-File -FilePath "$env:GITHUB_OUTPUT" -Append -Encoding utf8
+          "commit=$commit" | Out-File -FilePath "$env:GITHUB_OUTPUT" -Append -Encoding utf8
+          "tag=$tag" | Out-File -FilePath "$env:GITHUB_OUTPUT" -Append -Encoding utf8
+          "upstream_release_url=https://github.com/${env:UPSTREAM_REPO}/releases/tag/$upstream" | Out-File -FilePath "$env:GITHUB_OUTPUT" -Append -Encoding utf8
+          "data_tag=$dataTag" | Out-File -FilePath "$env:GITHUB_OUTPUT" -Append -Encoding utf8
+          "data_archive=$dataArchive" | Out-File -FilePath "$env:GITHUB_OUTPUT" -Append -Encoding utf8
+          "data_page_url=$dataPageUrl" | Out-File -FilePath "$env:GITHUB_OUTPUT" -Append -Encoding utf8
+          "data_archive_url=$dataArchiveUrl" | Out-File -FilePath "$env:GITHUB_OUTPUT" -Append -Encoding utf8
+          "data_checksum_url=$dataChecksumUrl" | Out-File -FilePath "$env:GITHUB_OUTPUT" -Append -Encoding utf8
+
+      - name: Cache dependencies
+        uses: actions/cache@v6
+        with:
+          path: |
+            ${{ env.BUILD_DIR }}/_deps/*-src
+            ${{ env.BUILD_DIR }}/_deps/*-subbuild
+            .nuget
+          key: zhcn-windows-x64-dep-sources-${{ steps.dotnet.outputs.dotnet-version }}-${{ steps.upstream.outputs.upstream }}
+          restore-keys: zhcn-windows-x64-dep-sources-
+
+      - name: Identify vcpkg toolchain
+        id: vcpkg
+        shell: pwsh
+        working-directory: ${{ env.SOURCE_DIR }}
+        run: ./scripts/ci_vcpkg_cache_key.ps1
+
+      - name: Cache vcpkg packages
+        uses: actions/cache@v6
+        with:
+          path: |
+            C:/vcpkg/installed
+            C:/vcpkg/packages
+            ~/AppData/Local/vcpkg/archives
+          key: zhcn-vcpkg-windows-x64-${{ steps.vcpkg.outputs.identity }}-${{ steps.upstream.outputs.upstream }}
+          restore-keys: zhcn-vcpkg-windows-x64-
+
+      # Writes zh-CN fields into the temporary upstream tree. Idempotent; only fills
+      # values that are missing, so an upstream translation is never replaced.
+      - name: Inject Chinese data texts
+        shell: pwsh
+        run: |
+          python "${env:GITHUB_WORKSPACE}/zh-cn/inject_zhcn.py" `
+            --patch-dir "${env:PATCH_DIR}" `
+            --data-dir "${env:SOURCE_DIR}/src/bin/Data"
+          if ($LASTEXITCODE -ne 0) {
+            throw "Chinese data injection failed."
+          }
+
+      - name: Configure CMake
+        shell: pwsh
+        working-directory: ${{ env.SOURCE_DIR }}
+        run: |
+          cmake --preset windows-x64 `
+            -B "${env:BUILD_DIR}" `
+            -DCMAKE_DISABLE_PRECOMPILE_HEADERS=OFF `
+            -DCMAKE_TOOLCHAIN_FILE=C:/vcpkg/scripts/buildsystems/vcpkg.cmake `
+            -DVCPKG_CHAINLOAD_TOOLCHAIN_FILE="${env:SOURCE_DIR}/toolchain-x64.cmake" `
+            -DVCPKG_TARGET_TRIPLET=x64-windows `
+            -DVCPKG_OVERLAY_TRIPLETS="${env:SOURCE_DIR}/cmake/triplets" `
+            -DVCPKG_INSTALLED_DIR=C:/vcpkg/installed `
+            -DVCPKG_MANIFEST_MODE=ON `
+            -DENABLE_EDITOR=OFF `
+            -DMU_WARNINGS_AS_ERRORS=OFF `
+            -DMU_ENABLE_SHADER_COMPILATION=ON `
+            -DGLSLANG_EXE=C:/vcpkg/installed/x64-windows/tools/glslang/glslangValidator.exe `
+            -DSPIRV_CROSS_EXE=C:/vcpkg/installed/x64-windows/tools/spirv-cross/spirv-cross.exe `
+            -DDXC_EXE=C:/vcpkg/installed/x64-windows/tools/directx-dxc/dxc.exe `
+            -DMU_COPY_RUNTIME_ASSETS=OFF `
+            -DBUILD_TESTING=OFF `
+            -DMU_LOCALIZATION_OVERLAY_DIR="${env:LOCALIZATION_DIR}"
+          if ($LASTEXITCODE -ne 0) {
+            throw "CMake configure failed."
+          }
+
+      # Upstream warnings must not fail the Chinese build; new upstream code adds warnings
+      # unrelated to the translation, and ci.yml's zero-warning rule is its own gate.
+      - name: Build
+        shell: pwsh
+        working-directory: ${{ env.SOURCE_DIR }}
+        run: |
+          cmake --build "${env:BUILD_DIR}" --config Release
+          if ($LASTEXITCODE -ne 0) {
+            throw "CMake build failed."
+          }
+
+      - name: Package
+        id: package
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $upstream = "${{ steps.upstream.outputs.upstream }}"
+          $commit = "${{ steps.upstream.outputs.commit }}"
+          $tag = "${{ steps.upstream.outputs.tag }}"
+          $runtime = Join-Path $env:BUILD_DIR "src/Release"
+          if (-not (Test-Path (Join-Path $runtime "Main.exe"))) {
+            throw "Main.exe is missing from $runtime."
+          }
+
+          # Linker/debug artifacts are not client files.
+          foreach ($artifact in @('Main.map', 'Main.pdb', 'MuClient.lib')) {
+            Get-ChildItem -Path $runtime -Filter $artifact -File -Recurse -ErrorAction SilentlyContinue |
+              ForEach-Object {
+                Remove-Item -Force $_.FullName
+                Write-Host "Removed build artifact: $($_.FullName)"
+              }
+          }
+
+          # Patch layout: runtime (Main.exe + DLLs) at the root, Chinese data under Data/.
+          $stage = Join-Path $env:GITHUB_WORKSPACE "zhcn-stage"
+          if (Test-Path $stage) { Remove-Item -Recurse -Force $stage }
+          New-Item -ItemType Directory -Path $stage | Out-Null
+          Copy-Item -Recurse -Force "$runtime/*" $stage
+
+          # The temporary upstream tree is a git clone, so git diff still lists exactly
+          # the JSON files touched by inject_zhcn.py. Strip src/bin/ before staging.
+          $changed = git -C "$env:SOURCE_DIR" diff --name-only -- src/bin/Data
+          if ($LASTEXITCODE -ne 0) {
+            throw "Failed to list injected data files."
+          }
+          $dataCount = 0
+          foreach ($rel in $changed) {
+            $relative = $rel -replace '^src/bin/', ''
+            $dest = Join-Path $stage $relative
+            New-Item -ItemType Directory -Force -Path (Split-Path $dest) | Out-Null
+            Copy-Item -Force (Join-Path $env:SOURCE_DIR $rel) $dest
+            $dataCount++
+          }
+
+          # Chinese legacy BMDs live in this repository and overlay Data/Local/Eng/.
+          $bmdSrc = Join-Path $env:PATCH_DIR "Local/Eng"
+          if (Test-Path $bmdSrc) {
+            Get-ChildItem -Path $bmdSrc -Filter *.bmd -File | ForEach-Object {
+              $dest = Join-Path $stage "Data/Local/Eng/$($_.Name)"
+              New-Item -ItemType Directory -Force -Path (Split-Path $dest) | Out-Null
+              Copy-Item -Force $_.FullName $dest
+              $dataCount++
+            }
+          }
+          Write-Host "Staged $dataCount Chinese data files under Data/"
+
+          # The archive must be unpackable directly over a client root.
+          if (Test-Path (Join-Path $stage "src")) {
+            throw "Patch stage contains src/; JSON paths were not stripped."
+          }
+          if (-not (Get-ChildItem -Path "$stage/Data" -Filter *.json -File -Recurse -ErrorAction SilentlyContinue)) {
+            throw "No Chinese JSON files were staged under Data/."
+          }
+          if (-not (Test-Path "$stage/Data/Local/Eng/skill_eng.bmd")) {
+            throw "Chinese legacy BMDs are missing from Data/Local/Eng/."
+          }
+          foreach ($artifact in @("Main.map", "Main.pdb", "MuClient.lib")) {
+            if (Get-ChildItem -Path $stage -Filter $artifact -File -Recurse -ErrorAction SilentlyContinue) {
+              throw "$artifact leaked into the patch."
+            }
+          }
+
+          $archiveName = "MuMain-zhcn-windows-x64-patch-$tag.tar.gz"
+          $archive = Join-Path $env:GITHUB_WORKSPACE $archiveName
+          tar -czf "$archive" -C "$stage" .
+          if ($LASTEXITCODE -ne 0) { throw "tar failed." }
+
+          $size = [math]::Round((Get-Item "$archive").Length / 1MB, 1)
+          Write-Host "Packed $archiveName ($size MB), tag $tag"
+          Write-Host "Source: $upstream ($commit)"
+
+          "tag=$tag" | Out-File -FilePath "$env:GITHUB_OUTPUT" -Append -Encoding utf8
+          "upstream=$upstream" | Out-File -FilePath "$env:GITHUB_OUTPUT" -Append -Encoding utf8
+          "commit=$commit" | Out-File -FilePath "$env:GITHUB_OUTPUT" -Append -Encoding utf8
+          "archive=$archive" | Out-File -FilePath "$env:GITHUB_OUTPUT" -Append -Encoding utf8
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: MuMain-zhcn-${{ steps.package.outputs.tag }}
+          path: ${{ steps.package.outputs.archive }}
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Publish release
+        if: inputs.publish
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $tag = "${{ steps.package.outputs.tag }}"
+          $upstream = "${{ steps.package.outputs.upstream }}"
+          $commit = "${{ steps.package.outputs.commit }}"
+          $archive = "${{ steps.package.outputs.archive }}"
+          $upstreamReleaseUrl = "${{ steps.upstream.outputs.upstream_release_url }}"
+          $dataArchive = "${{ steps.upstream.outputs.data_archive }}"
+          $dataPageUrl = "${{ steps.upstream.outputs.data_page_url }}"
+          $dataArchiveUrl = "${{ steps.upstream.outputs.data_archive_url }}"
+          $dataChecksumUrl = "${{ steps.upstream.outputs.data_checksum_url }}"
+
+          # Keep the same Data package information the upstream release advertises.
+          $dataInfo = "## Compatible game data`n`n" +
+            "Upstream release: $upstreamReleaseUrl`n`n" +
+            "[Download $dataArchive and its checksum]($dataPageUrl)."
+          if ($dataArchiveUrl) {
+            $dataInfo += "`n`n- Archive: $dataArchiveUrl"
+          }
+          if ($dataChecksumUrl) {
+            $dataInfo += "`n- Checksum: $dataChecksumUrl"
+          }
+
+          $notes = "Chinese client patch for Windows x64, based on upstream $upstream ($commit).`n`n" +
+            $dataInfo + "`n`n" +
+            "Release tag: $tag.`n`n" +
+            "Unpack over an installed client: Main.exe and the DLLs are the zh-CN build, " +
+            "and Data/ holds only the changed Chinese text files (other languages and " +
+            "assets stay as they are). Requires the Data/ and fonts/ from the matching " +
+            "upstream Data package listed above."
+
+          # The tag was selected from unused release tags; never delete an old build.
+          # --latest=false keeps this patch out of the repository's "latest" slot.
+          gh release create $tag "$archive" --title "MuMain zh-CN $tag" --notes $notes --latest=false
+          if ($LASTEXITCODE -ne 0) { throw "gh release create failed." }

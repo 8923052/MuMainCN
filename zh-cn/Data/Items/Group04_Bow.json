@@ -1,0 +1,157 @@
+{
+  "_key": {
+    "items": "number"
+  },
+  "items": [
+    {
+      "number": 0,
+      "name": {
+        "zh-CN": "短弓"
+      }
+    },
+    {
+      "number": 1,
+      "name": {
+        "zh-CN": "长弓"
+      }
+    },
+    {
+      "number": 2,
+      "name": {
+        "zh-CN": "精灵之弓"
+      }
+    },
+    {
+      "number": 3,
+      "name": {
+        "zh-CN": "巴特之弓"
+      }
+    },
+    {
+      "number": 4,
+      "name": {
+        "zh-CN": "黄金之虎"
+      }
+    },
+    {
+      "number": 5,
+      "name": {
+        "zh-CN": "银翼之弓"
+      }
+    },
+    {
+      "number": 6,
+      "name": {
+        "zh-CN": "玛雅神弓"
+      }
+    },
+    {
+      "number": 7,
+      "name": {
+        "zh-CN": "弩箭"
+      }
+    },
+    {
+      "number": 8,
+      "name": {
+        "zh-CN": "石弩"
+      }
+    },
+    {
+      "number": 9,
+      "name": {
+        "zh-CN": "黄金石弩"
+      }
+    },
+    {
+      "number": 10,
+      "name": {
+        "zh-CN": "火神弩"
+      }
+    },
+    {
+      "number": 11,
+      "name": {
+        "zh-CN": "巨人弩"
+      }
+    },
+    {
+      "number": 12,
+      "name": {
+        "zh-CN": "诱惑之弩"
+      }
+    },
+    {
+      "number": 13,
+      "name": {
+        "zh-CN": "蓝翎弩"
+      }
+    },
+    {
+      "number": 14,
+      "name": {
+        "zh-CN": "温蒂妮"
+      }
+    },
+    {
+      "number": 15,
+      "name": {
+        "zh-CN": "弓箭"
+      }
+    },
+    {
+      "number": 16,
+      "name": {
+        "zh-CN": "圣者之弩"
+      }
+    },
+    {
+      "number": 17,
+      "name": {
+        "zh-CN": "圣灵之弓"
+      }
+    },
+    {
+      "number": 18,
+      "name": {
+        "zh-CN": "大天使之弩"
+      }
+    },
+    {
+      "number": 19,
+      "name": {
+        "zh-CN": "追月神弩"
+      }
+    },
+    {
+      "number": 20,
+      "name": {
+        "zh-CN": "红羽神弓"
+      }
+    },
+    {
+      "number": 21,
+      "name": {
+        "zh-CN": "紫焰之弓"
+      }
+    },
+    {
+      "number": 22,
+      "name": {
+        "zh-CN": "碧影魔弓"
+      }
+    },
+    {
+      "number": 23,
+      "name": {
+        "zh-CN": "神羽之弓"
+      }
+    },
+    {
+      "number": 24,
+      "name": {
+        "zh-CN": "傲视魔弓"
+      }
+    }
+  ]
+}

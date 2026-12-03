@@ -1,0 +1,415 @@
+{
+  "_key": {
+    "items": "number"
+  },
+  "items": [
+    {
+      "number": 0,
+      "name": {
+        "zh-CN": "青铜护腿"
+      }
+    },
+    {
+      "number": 1,
+      "name": {
+        "zh-CN": "龙王护腿"
+      }
+    },
+    {
+      "number": 2,
+      "name": {
+        "zh-CN": "革护腿"
+      }
+    },
+    {
+      "number": 3,
+      "name": {
+        "zh-CN": "传说之护腿"
+      }
+    },
+    {
+      "number": 4,
+      "name": {
+        "zh-CN": "骷髅护腿"
+      }
+    },
+    {
+      "number": 5,
+      "name": {
+        "zh-CN": "皮护腿"
+      }
+    },
+    {
+      "number": 6,
+      "name": {
+        "zh-CN": "翡翠护腿"
+      }
+    },
+    {
+      "number": 7,
+      "name": {
+        "zh-CN": "魔王之护腿"
+      }
+    },
+    {
+      "number": 8,
+      "name": {
+        "zh-CN": "黄金护腿"
+      }
+    },
+    {
+      "number": 9,
+      "name": {
+        "zh-CN": "白金护腿"
+      }
+    },
+    {
+      "number": 10,
+      "name": {
+        "zh-CN": "藤护腿"
+      }
+    },
+    {
+      "number": 11,
+      "name": {
+        "zh-CN": "天蚕之护腿"
+      }
+    },
+    {
+      "number": 12,
+      "name": {
+        "zh-CN": "风之护腿"
+      }
+    },
+    {
+      "number": 13,
+      "name": {
+        "zh-CN": "精灵之护腿"
+      }
+    },
+    {
+      "number": 14,
+      "name": {
+        "zh-CN": "女神之护腿"
+      }
+    },
+    {
+      "number": 15,
+      "name": {
+        "zh-CN": "亚特兰蒂斯之护腿"
+      }
+    },
+    {
+      "number": 16,
+      "name": {
+        "zh-CN": "黑龙王护腿"
+      }
+    },
+    {
+      "number": 17,
+      "name": {
+        "zh-CN": "黑凤凰护腿"
+      }
+    },
+    {
+      "number": 18,
+      "name": {
+        "zh-CN": "火麒麟护腿"
+      }
+    },
+    {
+      "number": 19,
+      "name": {
+        "zh-CN": "圣灵护腿"
+      }
+    },
+    {
+      "number": 20,
+      "name": {
+        "zh-CN": "奔雷护腿"
+      }
+    },
+    {
+      "number": 21,
+      "name": {
+        "zh-CN": "龙炎护腿"
+      }
+    },
+    {
+      "number": 22,
+      "name": {
+        "zh-CN": "黑炎护腿"
+      }
+    },
+    {
+      "number": 23,
+      "name": {
+        "zh-CN": "魔神护腿"
+      }
+    },
+    {
+      "number": 24,
+      "name": {
+        "zh-CN": "红羽护腿"
+      }
+    },
+    {
+      "number": 25,
+      "name": {
+        "zh-CN": "圣元护腿"
+      }
+    },
+    {
+      "number": 26,
+      "name": {
+        "zh-CN": "圣魂护腿"
+      }
+    },
+    {
+      "number": 27,
+      "name": {
+        "zh-CN": "神圣护腿"
+      }
+    },
+    {
+      "number": 28,
+      "name": {
+        "zh-CN": "至尊护腿"
+      }
+    },
+    {
+      "number": 29,
+      "name": {
+        "zh-CN": "暗黑斗神护腿"
+      }
+    },
+    {
+      "number": 30,
+      "name": {
+        "zh-CN": "法魂玄灵护腿"
+      }
+    },
+    {
+      "number": 31,
+      "name": {
+        "zh-CN": "紫灵护腿"
+      }
+    },
+    {
+      "number": 32,
+      "name": {
+        "zh-CN": "天魔斗神护腿"
+      }
+    },
+    {
+      "number": 33,
+      "name": {
+        "zh-CN": "宙斯护腿"
+      }
+    },
+    {
+      "number": 34,
+      "name": {
+        "zh-CN": "暴风护腿"
+      }
+    },
+    {
+      "number": 35,
+      "name": {
+        "zh-CN": "幻月护腿"
+      }
+    },
+    {
+      "number": 36,
+      "name": {
+        "zh-CN": "碧影护腿"
+      }
+    },
+    {
+      "number": 37,
+      "name": {
+        "zh-CN": "烈火护腿"
+      }
+    },
+    {
+      "number": 38,
+      "name": {
+        "zh-CN": "圣光护腿"
+      }
+    },
+    {
+      "number": 39,
+      "name": {
+        "zh-CN": "飓风之护腿"
+      }
+    },
+    {
+      "number": 40,
+      "name": {
+        "zh-CN": "红翼之护腿"
+      }
+    },
+    {
+      "number": 41,
+      "name": {
+        "zh-CN": "远古之护腿"
+      }
+    },
+    {
+      "number": 42,
+      "name": {
+        "zh-CN": "魔灵之护腿"
+      }
+    },
+    {
+      "number": 43,
+      "name": {
+        "zh-CN": "风影护腿"
+      }
+    },
+    {
+      "number": 44,
+      "name": {
+        "zh-CN": "恒翼护腿"
+      }
+    },
+    {
+      "number": 45,
+      "name": {
+        "zh-CN": "泰坦之护腿"
+      }
+    },
+    {
+      "number": 46,
+      "name": {
+        "zh-CN": "勇气之护腿"
+      }
+    },
+    {
+      "number": 47,
+      "name": {
+        "zh-CN": "巨石之护腿"
+      }
+    },
+    {
+      "number": 48,
+      "name": {
+        "zh-CN": "破灭之护腿"
+      }
+    },
+    {
+      "number": 49,
+      "name": {
+        "zh-CN": "恐惧之护腿"
+      }
+    },
+    {
+      "number": 50,
+      "name": {
+        "zh-CN": "灵光之护腿"
+      }
+    },
+    {
+      "number": 51,
+      "name": {
+        "zh-CN": "霸王之护腿"
+      }
+    },
+    {
+      "number": 52,
+      "name": {
+        "zh-CN": "冥王之护腿"
+      }
+    },
+    {
+      "number": 59,
+      "name": {
+        "zh-CN": "神圣火焰护腿"
+      }
+    },
+    {
+      "number": 60,
+      "name": {
+        "zh-CN": "暴风毁灭护腿"
+      }
+    },
+    {
+      "number": 61,
+      "name": {
+        "zh-CN": "刀锋护腿"
+      }
+    },
+    {
+      "number": 62,
+      "name": {
+        "zh-CN": "翡翠护腿"
+      }
+    },
+    {
+      "number": 63,
+      "name": {
+        "zh-CN": "天蚕之护腿"
+      }
+    },
+    {
+      "number": 64,
+      "name": {
+        "zh-CN": "魔王之护腿"
+      }
+    },
+    {
+      "number": 65,
+      "name": {
+        "zh-CN": "飓风之护腿"
+      }
+    },
+    {
+      "number": 66,
+      "name": {
+        "zh-CN": "圣魂护腿"
+      }
+    },
+    {
+      "number": 67,
+      "name": {
+        "zh-CN": "龙王护腿"
+      }
+    },
+    {
+      "number": 68,
+      "name": {
+        "zh-CN": "女神之护腿"
+      }
+    },
+    {
+      "number": 69,
+      "name": {
+        "zh-CN": "传说之护腿"
+      }
+    },
+    {
+      "number": 70,
+      "name": {
+        "zh-CN": "红翼之护腿"
+      }
+    },
+    {
+      "number": 71,
+      "name": {
+        "zh-CN": "亚特兰蒂斯之护腿"
+      }
+    },
+    {
+      "number": 72,
+      "name": {
+        "zh-CN": "暴风毁灭护腿"
+      }
+    },
+    {
+      "number": 73,
+      "name": {
+        "zh-CN": "凤魂护腿"
+      }
+    }
+  ]
+}

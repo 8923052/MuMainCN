@@ -1,0 +1,28 @@
+{
+  "_key": {
+    "tables": "name"
+  },
+  "tables": [
+    { "name": "ammunitionDamageIncrease", "caption": { "zh-CN": "伤害增加 %（弓箭与弩矢）" } },
+    { "name": "capeDamageAbsorb3rd", "caption": { "zh-CN": "伤害吸收 %（三阶披风）" } },
+    { "name": "capeDamageIncrease", "caption": { "zh-CN": "伤害增加 %（格斗家与圣导师披风、小披风）" } },
+    { "name": "capeOfFighterDamageAbsorb", "caption": { "zh-CN": "伤害吸收 %（格斗家披风）" } },
+    { "name": "capeOfLordDamageAbsorb", "caption": { "zh-CN": "伤害吸收 %（圣导师披风）" } },
+    { "name": "damageIncreaseWeapons", "caption": { "zh-CN": "伤害增加（武器）" } },
+    { "name": "defenseBonus1stWings", "caption": { "zh-CN": "防御加成（一阶翅膀）" } },
+    { "name": "defenseBonus2ndWings", "caption": { "zh-CN": "防御加成（二阶翅膀与披风）" } },
+    { "name": "defenseBonus3rdWings", "caption": { "zh-CN": "防御加成（三阶翅膀）" } },
+    { "name": "defenseIncreaseArmors", "caption": { "zh-CN": "防御增加（铠甲）" } },
+    { "name": "defenseIncreaseShields", "caption": { "zh-CN": "防御增加（盾牌）" } },
+    { "name": "defenseRateIncreaseShields", "caption": { "zh-CN": "防御率增加（盾牌）" } },
+    { "name": "magicDefenseIncrease", "caption": { "zh-CN": "魔法防御增加" } },
+    { "name": "magicPowerIncrease", "caption": { "zh-CN": "魔法威力增加" } },
+    { "name": "smallCapeDamageAbsorb", "caption": { "zh-CN": "伤害吸收 %（小披风）" } },
+    { "name": "wingDamageAbsorb1st", "caption": { "zh-CN": "伤害吸收 %（一阶与小翅膀）" } },
+    { "name": "wingDamageAbsorb2nd", "caption": { "zh-CN": "伤害吸收 %（二阶翅膀）" } },
+    { "name": "wingDamageAbsorb3rd", "caption": { "zh-CN": "伤害吸收 %（三阶翅膀）" } },
+    { "name": "wingDamageIncrease1st", "caption": { "zh-CN": "伤害增加 %（一阶与小翅膀）" } },
+    { "name": "wingDamageIncrease2nd", "caption": { "zh-CN": "伤害增加 %（二阶翅膀）" } },
+    { "name": "wingDamageIncrease3rd", "caption": { "zh-CN": "伤害增加 %（三阶翅膀与披风）" } }
+  ]
+}

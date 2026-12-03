@@ -1,0 +1,1515 @@
+{
+  "_key": {
+    "items": "number"
+  },
+  "items": [
+    {
+      "number": 0,
+      "name": {
+        "zh-CN": "苹果"
+      },
+      "_paths": {
+        "name": "苹果"
+      }
+    },
+    {
+      "number": 1,
+      "name": {
+        "zh-CN": "小瓶治疗药水"
+      },
+      "_paths": {
+        "name": "小型生命药水"
+      }
+    },
+    {
+      "number": 2,
+      "name": {
+        "zh-CN": "中瓶治疗药水"
+      },
+      "_paths": {
+        "name": "生命药水"
+      }
+    },
+    {
+      "number": 3,
+      "name": {
+        "zh-CN": "大瓶治疗药水"
+      },
+      "_paths": {
+        "name": "大型生命药水"
+      }
+    },
+    {
+      "number": 4,
+      "name": {
+        "zh-CN": "小瓶魔力药水"
+      },
+      "_paths": {
+        "name": "小型魔法药水"
+      }
+    },
+    {
+      "number": 5,
+      "name": {
+        "zh-CN": "中瓶魔力药水"
+      },
+      "_paths": {
+        "name": "魔法药水"
+      }
+    },
+    {
+      "number": 6,
+      "name": {
+        "zh-CN": "大瓶魔力药水"
+      },
+      "_paths": {
+        "name": "大型魔法药水"
+      }
+    },
+    {
+      "number": 7,
+      "name": {
+        "zh-CN": "攻城药水"
+      },
+      "_paths": {
+        "name": "攻城药水",
+        "description[0].text": "伤害 +20% 提升效果",
+        "description[1].text": "持续 60 秒",
+        "description[2].text": "仅对城门与雕像有效",
+        "description[3].text": "AG 恢复速度 +8",
+        "description[4].text": "提升雷与冰抗性",
+        "description[5].text": "攻击速度 +20",
+        "nameLines[0].text": "祝福药水",
+        "nameLines[1].text": "灵魂药水"
+      }
+    },
+    {
+      "number": 8,
+      "name": {
+        "zh-CN": "解毒剂"
+      },
+      "_paths": {
+        "name": "解毒剂"
+      }
+    },
+    {
+      "number": 9,
+      "name": {
+        "zh-CN": "酒"
+      },
+      "_paths": {
+        "name": "麦酒"
+      }
+    },
+    {
+      "number": 10,
+      "name": {
+        "zh-CN": "回城卷轴"
+      },
+      "_paths": {
+        "name": "回城卷轴",
+        "description[0].text": "3 秒后传送到对应区域"
+      }
+    },
+    {
+      "number": 11,
+      "name": {
+        "zh-CN": "幸运宝箱"
+      },
+      "_paths": {
+        "name": "幸运宝箱",
+        "description[0].text": "丢到地上时，",
+        "description[1].text": "[瑞纳/金币/宝石/物品]",
+        "description[2].text": "你会随机获得以上物品之一。",
+        "description[3].text": "免费进入卡利玛",
+        "description[4].text": "提升体力",
+        "nameLines[1].text": "圣星",
+        "nameLines[2].text": "爆竹",
+        "nameLines[3].text": "爱心",
+        "nameLines[5].text": "银牌",
+        "nameLines[6].text": "金牌",
+        "nameLines[7].text": "天国之盒",
+        "nameLines[8].text": "昆顿之盒 +1",
+        "nameLines[9].text": "昆顿之盒 +2",
+        "nameLines[10].text": "昆顿之盒 +3",
+        "nameLines[11].text": "昆顿之盒 +4",
+        "nameLines[12].text": "昆顿之盒 +5",
+        "nameLines[13].text": "圣导师之心",
+        "nameLines[14].text": "蓝色幸运袋",
+        "nameLines[15].text": "红色幸运袋"
+      }
+    },
+    {
+      "number": 12,
+      "name": {
+        "zh-CN": "心之记忆"
+      },
+      "_paths": {
+        "name": "心",
+        "description[0].text": "交给 NPC 即可登记",
+        "nameLines[0].text": "金币",
+        "nameLines[1].text": "心",
+        "nameLines[2].text": "混沌活动礼券"
+      }
+    },
+    {
+      "number": 13,
+      "name": {
+        "zh-CN": "祝福宝石"
+      },
+      "_paths": {
+        "name": "祝福宝石"
+      }
+    },
+    {
+      "number": 14,
+      "name": {
+        "zh-CN": "灵魂宝石"
+      },
+      "_paths": {
+        "name": "灵魂宝石"
+      }
+    },
+    {
+      "number": 15,
+      "name": {
+        "zh-CN": "金"
+      },
+      "_paths": {
+        "name": "金币"
+      }
+    },
+    {
+      "number": 16,
+      "name": {
+        "zh-CN": "生命宝石"
+      },
+      "_paths": {
+        "name": "生命宝石"
+      }
+    },
+    {
+      "number": 17,
+      "name": {
+        "zh-CN": "恶魔之眼"
+      },
+      "_paths": {
+        "name": "恶魔之眼"
+      }
+    },
+    {
+      "number": 18,
+      "name": {
+        "zh-CN": "恶魔之钥"
+      },
+      "_paths": {
+        "name": "恶魔之钥"
+      }
+    },
+    {
+      "number": 19,
+      "name": {
+        "zh-CN": "恶魔广场通行证"
+      },
+      "_paths": {
+        "name": "恶魔的邀请函"
+      }
+    },
+    {
+      "number": 20,
+      "name": {
+        "zh-CN": "爱情的魔力"
+      },
+      "_paths": {
+        "name": "爱的解药"
+      }
+    },
+    {
+      "number": 21,
+      "name": {
+        "zh-CN": "奇迹通宝"
+      },
+      "_paths": {
+        "name": "瑞纳",
+        "description[0].text": "用于线上活动",
+        "description[1].text": "用于好友活动。",
+        "description[2].text": "用于攻城战登记",
+        "nameLines[1].text": "石头",
+        "nameLines[2].text": "友谊之石",
+        "nameLines[3].text": "圣导师之证"
+      }
+    },
+    {
+      "number": 22,
+      "name": {
+        "zh-CN": "创造宝石"
+      },
+      "_paths": {
+        "name": "创造宝石"
+      }
+    },
+    {
+      "number": 23,
+      "name": {
+        "zh-CN": "帝王之书"
+      },
+      "_paths": {
+        "name": "帝王卷轴",
+        "nameLines[1].text": "荣誉之戒"
+      }
+    },
+    {
+      "number": 24,
+      "name": {
+        "zh-CN": "断魂之剑"
+      },
+      "_paths": {
+        "name": "断剑",
+        "nameLines[1].text": "暗黑之石"
+      }
+    },
+    {
+      "number": 25,
+      "name": {
+        "zh-CN": "精灵之泪"
+      },
+      "_paths": {
+        "name": "精灵之泪"
+      }
+    },
+    {
+      "number": 26,
+      "name": {
+        "zh-CN": "先知之魂"
+      },
+      "_paths": {
+        "name": "魔法师的灵魂碎片"
+      }
+    },
+    {
+      "number": 28,
+      "name": {
+        "zh-CN": "失落的地图"
+      },
+      "_paths": {
+        "name": "遗失的地图"
+      }
+    },
+    {
+      "number": 29,
+      "name": {
+        "zh-CN": "昆顿印记"
+      },
+      "_paths": {
+        "name": "昆顿的象征"
+      }
+    },
+    {
+      "number": 31,
+      "name": {
+        "zh-CN": "守护宝石"
+      },
+      "_paths": {
+        "name": "守护宝石"
+      }
+    },
+    {
+      "number": 32,
+      "name": {
+        "zh-CN": "粉红色宝箱"
+      },
+      "_paths": {
+        "name": "粉色巧克力盒",
+        "nameLines[1].text": "紫丁香糖果盒"
+      }
+    },
+    {
+      "number": 33,
+      "name": {
+        "zh-CN": "红色宝箱"
+      },
+      "_paths": {
+        "name": "红色巧克力盒",
+        "nameLines[1].text": "橙色糖果盒"
+      }
+    },
+    {
+      "number": 34,
+      "name": {
+        "zh-CN": "蓝色宝箱"
+      },
+      "_paths": {
+        "name": "蓝色巧克力盒",
+        "nameLines[1].text": "藏青糖果盒"
+      }
+    },
+    {
+      "number": 35,
+      "name": {
+        "zh-CN": "小防护药水"
+      },
+      "_paths": {
+        "name": "小型 SD 药水"
+      }
+    },
+    {
+      "number": 36,
+      "name": {
+        "zh-CN": "中防护药水"
+      },
+      "_paths": {
+        "name": "SD 药水"
+      }
+    },
+    {
+      "number": 37,
+      "name": {
+        "zh-CN": "大防护药水"
+      },
+      "_paths": {
+        "name": "大型 SD 药水"
+      }
+    },
+    {
+      "number": 38,
+      "name": {
+        "zh-CN": "小生命圣水"
+      },
+      "_paths": {
+        "name": "小型复合药水"
+      }
+    },
+    {
+      "number": 39,
+      "name": {
+        "zh-CN": "中生命圣水"
+      },
+      "_paths": {
+        "name": "复合药水"
+      }
+    },
+    {
+      "number": 40,
+      "name": {
+        "zh-CN": "大生命圣水"
+      },
+      "_paths": {
+        "name": "大型复合药水"
+      }
+    },
+    {
+      "number": 41,
+      "name": {
+        "zh-CN": "再生原石"
+      },
+      "_paths": {
+        "name": "宝石"
+      }
+    },
+    {
+      "number": 42,
+      "name": {
+        "zh-CN": "再生宝石"
+      },
+      "_paths": {
+        "name": "和谐宝石"
+      }
+    },
+    {
+      "number": 43,
+      "name": {
+        "zh-CN": "初级进化宝石"
+      },
+      "_paths": {
+        "name": "低级精炼石"
+      }
+    },
+    {
+      "number": 44,
+      "name": {
+        "zh-CN": "高级进化宝石"
+      },
+      "_paths": {
+        "name": "高级精炼石"
+      }
+    },
+    {
+      "number": 45,
+      "name": {
+        "zh-CN": "幸运南瓜"
+      },
+      "_paths": {
+        "name": "幸运南瓜"
+      }
+    },
+    {
+      "number": 46,
+      "name": {
+        "zh-CN": "南瓜灯的祝福"
+      },
+      "_paths": {
+        "name": "南瓜灯祝福",
+        "description[0].text": "攻击速度提升 +{addOptionValue1}"
+      }
+    },
+    {
+      "number": 47,
+      "name": {
+        "zh-CN": "南瓜灯的愤怒"
+      },
+      "_paths": {
+        "name": "南瓜灯愤怒",
+        "description[0].text": "攻击力提升 +{addOptionValue1}"
+      }
+    },
+    {
+      "number": 48,
+      "name": {
+        "zh-CN": "南瓜灯的呐喊"
+      },
+      "_paths": {
+        "name": "南瓜灯哭泣",
+        "description[0].text": "防御力提升 +{addOptionValue1}"
+      }
+    },
+    {
+      "number": 49,
+      "name": {
+        "zh-CN": "南瓜灯的食物"
+      },
+      "_paths": {
+        "name": "南瓜灯食物",
+        "description[0].text": "最大生命提升 +{addOptionValue1}"
+      }
+    },
+    {
+      "number": 50,
+      "name": {
+        "zh-CN": "南瓜灯的饮料"
+      },
+      "_paths": {
+        "name": "南瓜灯饮料",
+        "description[0].text": "最大魔法提升 +{addOptionValue1}"
+      }
+    },
+    {
+      "number": 51,
+      "name": {
+        "zh-CN": "圣诞之星"
+      },
+      "_paths": {
+        "name": "圣诞星"
+      }
+    },
+    {
+      "number": 52,
+      "name": {
+        "zh-CN": "GM礼物宝箱"
+      },
+      "_paths": {
+        "name": "GM 礼物",
+        "description[0].text": "GM 赠送的特殊礼盒。"
+      }
+    },
+    {
+      "number": 53,
+      "name": {
+        "zh-CN": "幸运符咒"
+      },
+      "_paths": {
+        "name": "幸运护符",
+        "description[0].text": "提升合成成功率，但不超过上限。",
+        "description[1].text": "{durability}% 合成成功率提升"
+      }
+    },
+    {
+      "number": 54,
+      "name": {
+        "zh-CN": "玛雅卡片"
+      },
+      "_paths": {
+        "name": "混沌卡"
+      }
+    },
+    {
+      "number": 55,
+      "name": {
+        "zh-CN": "绿色玛雅宝箱"
+      },
+      "_paths": {
+        "name": "绿色混沌宝箱"
+      }
+    },
+    {
+      "number": 56,
+      "name": {
+        "zh-CN": "红色玛雅宝箱"
+      },
+      "_paths": {
+        "name": "红色混沌宝箱"
+      }
+    },
+    {
+      "number": 57,
+      "name": {
+        "zh-CN": "紫色玛雅宝箱"
+      },
+      "_paths": {
+        "name": "紫色混沌宝箱"
+      }
+    },
+    {
+      "number": 58,
+      "name": {
+        "zh-CN": "宝物封印1"
+      },
+      "_paths": {
+        "name": "珍稀物品券1"
+      }
+    },
+    {
+      "number": 59,
+      "name": {
+        "zh-CN": "宝物封印2"
+      },
+      "_paths": {
+        "name": "珍稀物品券2"
+      }
+    },
+    {
+      "number": 60,
+      "name": {
+        "zh-CN": "宝物封印3"
+      },
+      "_paths": {
+        "name": "珍稀物品券3"
+      }
+    },
+    {
+      "number": 61,
+      "name": {
+        "zh-CN": "宝物封印4"
+      },
+      "_paths": {
+        "name": "珍稀物品券4"
+      }
+    },
+    {
+      "number": 62,
+      "name": {
+        "zh-CN": "宝物封印5"
+      },
+      "_paths": {
+        "name": "珍稀物品券5"
+      }
+    },
+    {
+      "number": 63,
+      "name": {
+        "zh-CN": "爆竹"
+      },
+      "_paths": {
+        "name": "爆竹"
+      }
+    },
+    {
+      "number": 64,
+      "name": {
+        "zh-CN": "诅咒之礼"
+      },
+      "_paths": {
+        "name": "诅咒城堡之水",
+        "description[0].text": "达成后会降低移动速度。"
+      }
+    },
+    {
+      "number": 65,
+      "name": {
+        "zh-CN": "炽炎魔的火种"
+      },
+      "_paths": {
+        "name": "死亡光束骑士之焰"
+      }
+    },
+    {
+      "number": 66,
+      "name": {
+        "zh-CN": "丛林召唤者的角"
+      },
+      "_paths": {
+        "name": "地狱矿工之角"
+      }
+    },
+    {
+      "number": 67,
+      "name": {
+        "zh-CN": "天魔菲尼斯的羽毛"
+      },
+      "_paths": {
+        "name": "黑暗凤凰之羽"
+      }
+    },
+    {
+      "number": 68,
+      "name": {
+        "zh-CN": "深渊之眼"
+      },
+      "_paths": {
+        "name": "深渊之眼"
+      }
+    },
+    {
+      "number": 70,
+      "name": {
+        "zh-CN": "精华治疗药水"
+      },
+      "_paths": {
+        "name": "精英生命药水",
+        "description[1].text": "立即恢复 100% 生命。"
+      }
+    },
+    {
+      "number": 71,
+      "name": {
+        "zh-CN": "精华魔力药水"
+      },
+      "_paths": {
+        "name": "精英魔法药水",
+        "description[1].text": "立即恢复 100% 魔法值。"
+      }
+    },
+    {
+      "number": 72,
+      "name": {
+        "zh-CN": "加速卷轴"
+      },
+      "_paths": {
+        "name": "急速卷轴",
+        "description[0].text": "攻击速度提升 {addOptionValue1}"
+      }
+    },
+    {
+      "number": 73,
+      "name": {
+        "zh-CN": "防御卷轴"
+      },
+      "_paths": {
+        "name": "防御卷轴",
+        "description[0].text": "防御力提升 {addOptionValue1}"
+      }
+    },
+    {
+      "number": 74,
+      "name": {
+        "zh-CN": "愤怒卷轴"
+      },
+      "_paths": {
+        "name": "愤怒卷轴",
+        "description[0].text": "攻击力提升 {addOptionValue1}"
+      }
+    },
+    {
+      "number": 75,
+      "name": {
+        "zh-CN": "魔力卷轴"
+      },
+      "_paths": {
+        "name": "魔法卷轴",
+        "description[0].text": "魔力提升 {addOptionValue1}"
+      }
+    },
+    {
+      "number": 76,
+      "name": {
+        "zh-CN": "体力卷轴"
+      },
+      "_paths": {
+        "name": "生命卷轴",
+        "description[0].text": "生命提升 {addOptionValue1}"
+      }
+    },
+    {
+      "number": 77,
+      "name": {
+        "zh-CN": "魔法卷轴"
+      },
+      "_paths": {
+        "name": "魔力卷轴",
+        "description[0].text": "魔法值提升 {addOptionValue1}"
+      }
+    },
+    {
+      "number": 78,
+      "name": {
+        "zh-CN": "力量圣水"
+      },
+      "_paths": {
+        "name": "力量药剂",
+        "description[1].text": "力量提升 +{addOptionValue1}"
+      }
+    },
+    {
+      "number": 79,
+      "name": {
+        "zh-CN": "敏捷圣水"
+      },
+      "_paths": {
+        "name": "敏捷药剂",
+        "description[1].text": "敏捷提升 +{addOptionValue1}"
+      }
+    },
+    {
+      "number": 80,
+      "name": {
+        "zh-CN": "体力圣水"
+      },
+      "_paths": {
+        "name": "生命药剂",
+        "description[1].text": "体力提升 +{addOptionValue1}"
+      }
+    },
+    {
+      "number": 81,
+      "name": {
+        "zh-CN": "智力圣水"
+      },
+      "_paths": {
+        "name": "能量药剂",
+        "description[1].text": "智力提升 +{addOptionValue1}"
+      }
+    },
+    {
+      "number": 82,
+      "name": {
+        "zh-CN": "统率圣水"
+      },
+      "_paths": {
+        "name": "控制药剂",
+        "description[1].text": "统率提升 +{addOptionValue1}",
+        "description[4].text": "仅限圣导师使用。"
+      }
+    },
+    {
+      "number": 83,
+      "name": {
+        "zh-CN": "宝物封印6"
+      },
+      "_paths": {
+        "name": "珍稀物品券"
+      }
+    },
+    {
+      "number": 84,
+      "name": {
+        "zh-CN": "樱花游戏箱"
+      },
+      "_paths": {
+        "name": "樱花礼盒"
+      }
+    },
+    {
+      "number": 85,
+      "name": {
+        "zh-CN": "樱花酒"
+      },
+      "_paths": {
+        "name": "樱花酒",
+        "description[0].text": "最大魔法值 +700"
+      }
+    },
+    {
+      "number": 86,
+      "name": {
+        "zh-CN": "樱花饼"
+      },
+      "_paths": {
+        "name": "樱花年糕",
+        "description[0].text": "最大生命 +700"
+      }
+    },
+    {
+      "number": 87,
+      "name": {
+        "zh-CN": "樱花花瓣"
+      },
+      "_paths": {
+        "name": "樱花花瓣",
+        "description[0].text": "攻击力 +40"
+      }
+    },
+    {
+      "number": 88,
+      "name": {
+        "zh-CN": "白色樱花树枝"
+      },
+      "_paths": {
+        "name": "白色樱花枝"
+      }
+    },
+    {
+      "number": 89,
+      "name": {
+        "zh-CN": "红色樱花树枝"
+      },
+      "_paths": {
+        "name": "红色樱花枝"
+      }
+    },
+    {
+      "number": 90,
+      "name": {
+        "zh-CN": "黄色樱花树枝"
+      },
+      "_paths": {
+        "name": "金色樱花枝"
+      }
+    },
+    {
+      "number": 91,
+      "name": {
+        "zh-CN": "召唤术师角色卡"
+      },
+      "_paths": {
+        "name": "召唤师角色卡"
+      }
+    },
+    {
+      "number": 92,
+      "name": {
+        "zh-CN": "黄金玛雅卡片"
+      },
+      "_paths": {
+        "name": "混沌卡（金）"
+      }
+    },
+    {
+      "number": 93,
+      "name": {
+        "zh-CN": "稀有玛雅卡片"
+      },
+      "_paths": {
+        "name": "混沌卡（稀有）"
+      }
+    },
+    {
+      "number": 94,
+      "name": {
+        "zh-CN": "中型精华治疗药水"
+      },
+      "_paths": {
+        "name": "中级精英生命药水",
+        "description[1].text": "立即恢复 65% 生命。"
+      }
+    },
+    {
+      "number": 95,
+      "name": {
+        "zh-CN": "迷你玛雅卡片"
+      },
+      "_paths": {
+        "name": "混沌卡（迷你）"
+      }
+    },
+    {
+      "number": 96,
+      "name": {
+        "zh-CN": "合成保护符咒"
+      },
+      "_paths": {
+        "name": "混沌装配护符",
+        "description[0].text": "最低 +10 至 +15 装备升级",
+        "description[1].text": "防止装备消失。",
+        "description[2].text": "+10~+15 升级装备时请放入合成窗口。"
+      }
+    },
+    {
+      "number": 97,
+      "name": {
+        "zh-CN": "幸运一击卷轴"
+      },
+      "_paths": {
+        "name": "战斗卷轴",
+        "description[0].text": "致命一击伤害 +20%"
+      }
+    },
+    {
+      "number": 98,
+      "name": {
+        "zh-CN": "卓越一击卷轴"
+      },
+      "_paths": {
+        "name": "力量卷轴",
+        "description[0].text": "卓越一击伤害 +20%"
+      }
+    },
+    {
+      "number": 99,
+      "name": {
+        "zh-CN": "圣诞鞭炮"
+      },
+      "_paths": {
+        "name": "圣诞鞭炮"
+      }
+    },
+    {
+      "number": 100,
+      "name": {
+        "zh-CN": "幸运铜币"
+      },
+      "_paths": {
+        "name": "幸运币",
+        "description[1].text": "向 NPC 登记即可获得各种礼物。"
+      }
+    },
+    {
+      "number": 101,
+      "name": {
+        "zh-CN": "奇怪的纸条"
+      },
+      "_paths": {
+        "name": "可疑的纸片",
+        "description[0].text": "{durability} / 5",
+        "description[1].text": "一张写满难解文字的破损纸张。"
+      }
+    },
+    {
+      "number": 102,
+      "name": {
+        "zh-CN": "凯文的指令"
+      },
+      "_paths": {
+        "name": "盖恩的命令",
+        "description[0].text": "里面记载着盖恩摧毁帝国的计划",
+        "description[1].text": "以及给帝国守卫的命令。",
+        "description[2].text": "可以进入帝国守卫要塞。"
+      }
+    },
+    {
+      "number": 103,
+      "name": {
+        "zh-CN": "希克拉碎片1"
+      },
+      "_paths": {
+        "name": "第一卷塞克罗米肯碎片"
+      }
+    },
+    {
+      "number": 104,
+      "name": {
+        "zh-CN": "希克拉碎片2"
+      },
+      "_paths": {
+        "name": "第二卷塞克罗米肯碎片"
+      }
+    },
+    {
+      "number": 105,
+      "name": {
+        "zh-CN": "希克拉碎片3"
+      },
+      "_paths": {
+        "name": "第三卷塞克罗米肯碎片"
+      }
+    },
+    {
+      "number": 106,
+      "name": {
+        "zh-CN": "希克拉碎片4"
+      },
+      "_paths": {
+        "name": "第四卷塞克罗米肯碎片"
+      }
+    },
+    {
+      "number": 107,
+      "name": {
+        "zh-CN": "希克拉碎片5"
+      },
+      "_paths": {
+        "name": "第五卷塞克罗米肯碎片"
+      }
+    },
+    {
+      "number": 108,
+      "name": {
+        "zh-CN": "希克拉碎片6"
+      },
+      "_paths": {
+        "name": "第六卷塞克罗米肯碎片"
+      }
+    },
+    {
+      "number": 109,
+      "name": {
+        "zh-CN": "完整的希克拉"
+      },
+      "_paths": {
+        "name": "完整的塞克罗米肯",
+        "description[0].text": "不灭金属塞克罗米孔",
+        "description[1].text": "记载着大魔导师埃特拉穆·雷诺斯的研究资料。"
+      }
+    },
+    {
+      "number": 110,
+      "name": {
+        "zh-CN": "次元标识"
+      },
+      "_paths": {
+        "name": "次元之印"
+      }
+    },
+    {
+      "number": 111,
+      "name": {
+        "zh-CN": "次元魔镜"
+      },
+      "_paths": {
+        "name": "次元之镜",
+        "description[0].text": "只有它才能让卢加德帮你",
+        "description[1].text": "进入分身魔区域。"
+      }
+    },
+    {
+      "number": 112,
+      "name": {
+        "zh-CN": "银钥匙"
+      },
+      "_paths": {
+        "name": "银钥匙",
+        "description[0].text": "用封印银盒与哥布林合成可获得银盒。"
+      }
+    },
+    {
+      "number": 113,
+      "name": {
+        "zh-CN": "金钥匙"
+      },
+      "_paths": {
+        "name": "金钥匙",
+        "description[0].text": "用封印金盒与哥布林合成可获得金盒。"
+      }
+    },
+    {
+      "number": 121,
+      "name": {
+        "zh-CN": "封印的金箱子"
+      },
+      "_paths": {
+        "name": "封印的金宝箱",
+        "description[0].text": "用金钥匙与哥布林合成可获得金盒。"
+      }
+    },
+    {
+      "number": 122,
+      "name": {
+        "zh-CN": "封印的银箱子"
+      },
+      "_paths": {
+        "name": "封印的银宝箱",
+        "description[0].text": "用银钥匙与哥布林合成可获得银盒。"
+      }
+    },
+    {
+      "number": 123,
+      "name": {
+        "zh-CN": "金箱子"
+      },
+      "_paths": {
+        "name": "金宝箱"
+      }
+    },
+    {
+      "number": 124,
+      "name": {
+        "zh-CN": "银箱子"
+      },
+      "_paths": {
+        "name": "银宝箱"
+      }
+    },
+    {
+      "number": 125,
+      "name": {
+        "zh-CN": "礼包盒"
+      },
+      "_paths": {
+        "name": "包裹箱"
+      }
+    },
+    {
+      "number": 133,
+      "name": {
+        "zh-CN": "精华防护值药水"
+      },
+      "_paths": {
+        "name": "精英 SD 药水",
+        "description[1].text": "立即恢复 65% SD。"
+      }
+    },
+    {
+      "number": 134,
+      "name": {
+        "zh-CN": "礼包盒A"
+      },
+      "_paths": {
+        "name": "包裹箱 A"
+      }
+    },
+    {
+      "number": 135,
+      "name": {
+        "zh-CN": "礼包盒B"
+      },
+      "_paths": {
+        "name": "包裹箱 B"
+      }
+    },
+    {
+      "number": 136,
+      "name": {
+        "zh-CN": "礼包盒C"
+      },
+      "_paths": {
+        "name": "包裹箱 C"
+      }
+    },
+    {
+      "number": 137,
+      "name": {
+        "zh-CN": "礼包盒D"
+      },
+      "_paths": {
+        "name": "包裹箱 D"
+      }
+    },
+    {
+      "number": 138,
+      "name": {
+        "zh-CN": "礼包盒E"
+      },
+      "_paths": {
+        "name": "包裹箱 E"
+      }
+    },
+    {
+      "number": 139,
+      "name": {
+        "zh-CN": "礼包盒F"
+      },
+      "_paths": {
+        "name": "包裹箱 F"
+      }
+    },
+    {
+      "number": 140,
+      "name": {
+        "zh-CN": "恢复卷轴"
+      },
+      "_paths": {
+        "name": "治疗卷轴",
+        "description[1].text": "最大生命 +100"
+      }
+    },
+    {
+      "number": 141,
+      "name": {
+        "zh-CN": "闪耀的宝石盒"
+      },
+      "_paths": {
+        "name": "闪耀饰品盒"
+      }
+    },
+    {
+      "number": 142,
+      "name": {
+        "zh-CN": "精炼的宝石盒"
+      },
+      "_paths": {
+        "name": "优雅饰品盒"
+      }
+    },
+    {
+      "number": 143,
+      "name": {
+        "zh-CN": "铁制宝石盒"
+      },
+      "_paths": {
+        "name": "钢铁饰品盒"
+      }
+    },
+    {
+      "number": 144,
+      "name": {
+        "zh-CN": "陈旧的宝石盒"
+      },
+      "_paths": {
+        "name": "旧饰品盒"
+      }
+    },
+    {
+      "number": 145,
+      "name": {
+        "zh-CN": "宝物封印7"
+      },
+      "_paths": {
+        "name": "珍稀物品券7"
+      }
+    },
+    {
+      "number": 146,
+      "name": {
+        "zh-CN": "宝物封印8"
+      },
+      "_paths": {
+        "name": "珍稀物品券8"
+      }
+    },
+    {
+      "number": 147,
+      "name": {
+        "zh-CN": "宝物封印9"
+      },
+      "_paths": {
+        "name": "珍稀物品券9"
+      }
+    },
+    {
+      "number": 148,
+      "name": {
+        "zh-CN": "宝物封印10"
+      },
+      "_paths": {
+        "name": "珍稀物品券10"
+      }
+    },
+    {
+      "number": 149,
+      "name": {
+        "zh-CN": "宝物封印11"
+      },
+      "_paths": {
+        "name": "珍稀物品券11"
+      }
+    },
+    {
+      "number": 150,
+      "name": {
+        "zh-CN": "宝物封印12"
+      },
+      "_paths": {
+        "name": "珍稀物品券12"
+      }
+    },
+    {
+      "number": 151,
+      "name": {
+        "zh-CN": "1级委托书"
+      },
+      "_paths": {
+        "name": "Lv.1 请求函"
+      }
+    },
+    {
+      "number": 152,
+      "name": {
+        "zh-CN": "1级委托完成卷轴"
+      },
+      "_paths": {
+        "name": "Lv.1 完成证明"
+      }
+    },
+    {
+      "number": 153,
+      "name": {
+        "zh-CN": "星尘"
+      },
+      "_paths": {
+        "name": "星尘"
+      }
+    },
+    {
+      "number": 154,
+      "name": {
+        "zh-CN": "卡特石"
+      },
+      "_paths": {
+        "name": "卡尔特石"
+      }
+    },
+    {
+      "number": 155,
+      "name": {
+        "zh-CN": "破坏骑士的盔甲"
+      },
+      "_paths": {
+        "name": "坦塔罗斯的盔甲"
+      }
+    },
+    {
+      "number": 156,
+      "name": {
+        "zh-CN": "幽灵屠杀者的棍棒"
+      },
+      "_paths": {
+        "name": "烧焦的杀人者棍棒"
+      }
+    },
+    {
+      "number": 157,
+      "name": {
+        "zh-CN": "绿色箱子"
+      },
+      "_paths": {
+        "name": "绿色宝箱"
+      }
+    },
+    {
+      "number": 158,
+      "name": {
+        "zh-CN": "红色箱子"
+      },
+      "_paths": {
+        "name": "红色宝箱"
+      }
+    },
+    {
+      "number": 159,
+      "name": {
+        "zh-CN": "紫色箱子"
+      },
+      "_paths": {
+        "name": "紫色宝箱"
+      }
+    },
+    {
+      "number": 160,
+      "name": {
+        "zh-CN": "延长宝石"
+      },
+      "_paths": {
+        "name": "扩展宝石"
+      }
+    },
+    {
+      "number": 161,
+      "name": {
+        "zh-CN": "提高宝石"
+      },
+      "_paths": {
+        "name": "升华宝石"
+      }
+    },
+    {
+      "number": 162,
+      "name": {
+        "zh-CN": "魔法背包"
+      },
+      "_paths": {
+        "name": "魔法背包"
+      }
+    },
+    {
+      "number": 163,
+      "name": {
+        "zh-CN": "仓库扩展证书"
+      },
+      "_paths": {
+        "name": "仓库扩充证明"
+      }
+    },
+    {
+      "number": 169,
+      "name": {
+        "zh-CN": "格斗家角色卡"
+      },
+      "_paths": {
+        "name": "格斗家角色卡"
+      }
+    },
+    {
+      "number": 114,
+      "_paths": {
+        "name": "大师技能重置"
+      }
+    },
+    {
+      "number": 115,
+      "_paths": {
+        "name": "属性调整"
+      }
+    },
+    {
+      "number": 116,
+      "_paths": {
+        "name": "角色转移服务"
+      }
+    },
+    {
+      "number": 117,
+      "_paths": {
+        "name": "角色改名服务"
+      }
+    },
+    {
+      "number": 118,
+      "_paths": {
+        "name": "服务器转移服务"
+      }
+    },
+    {
+      "number": 119,
+      "_paths": {
+        "name": "高级礼包"
+      }
+    },
+    {
+      "number": 120,
+      "_paths": {
+        "name": "哥布林金币",
+        "description[0].text": "使用 MU 道具商城的仓库可获得哥布林点数。"
+      }
+    },
+    {
+      "number": 126,
+      "_paths": {
+        "name": "30 天通行证"
+      }
+    },
+    {
+      "number": 127,
+      "_paths": {
+        "name": "90 天通行证"
+      }
+    },
+    {
+      "number": 128,
+      "_paths": {
+        "name": "30 天通行证 - 点数"
+      }
+    },
+    {
+      "number": 129,
+      "_paths": {
+        "name": "90 天通行证 - 点数"
+      }
+    },
+    {
+      "number": 130,
+      "_paths": {
+        "name": "3 小时通行证"
+      }
+    },
+    {
+      "number": 131,
+      "_paths": {
+        "name": "5 小时通行证"
+      }
+    },
+    {
+      "number": 132,
+      "_paths": {
+        "name": "10 小时通行证"
+      }
+    }
+  ]
+}

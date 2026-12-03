@@ -1,0 +1,301 @@
+{
+  "texts": {
+    "durability": {
+      "zh-CN": "耐久：[{durability}/{maxDurability}]"
+    },
+    "numberOfItems": {
+      "zh-CN": "数量：{durability}"
+    },
+    "life": {
+      "zh-CN": "生命：{durability}"
+    },
+    "usableTimes": {
+      "zh-CN": "可使用 {durability} 次"
+    },
+    "oneHandedDamage": {
+      "zh-CN": "单手攻击力：{damageMin} ~ {damageMax}"
+    },
+    "twoHandedDamage": {
+      "zh-CN": "双手攻击力：{damageMin} ~ {damageMax}"
+    },
+    "wizardryDamage": {
+      "zh-CN": "魔法攻击力：{damageMin} ~ {damageMax}"
+    },
+    "defense": {
+      "zh-CN": "防御力：{defense}"
+    },
+    "magicDefense": {
+      "zh-CN": "魔法抵抗力：{magicDefense}"
+    },
+    "blockRate": {
+      "zh-CN": "防御率：{blockRate}"
+    },
+    "attackSpeed": {
+      "zh-CN": "攻击速度：{attackSpeed}"
+    },
+    "walkSpeed": {
+      "zh-CN": "移动速度：{walkSpeed}"
+    },
+    "iceResistance": {
+      "zh-CN": "冰属性抵抗力：{iceResistance}"
+    },
+    "poisonResistance": {
+      "zh-CN": "毒属性抵抗力：{poisonResistance}"
+    },
+    "lightningResistance": {
+      "zh-CN": "电属性抵抗力：{lightningResistance}"
+    },
+    "fireResistance": {
+      "zh-CN": "火属性抵抗力：{fireResistance}"
+    },
+    "earthResistance": {
+      "zh-CN": "土属性抵抗力：{earthResistance}"
+    },
+    "windResistance": {
+      "zh-CN": "风属性抵抗力：{windResistance}"
+    },
+    "waterResistance": {
+      "zh-CN": "水属性抵抗力：{waterResistance}"
+    },
+    "requiredLevel": {
+      "zh-CN": "需求等级：{requiredLevel}"
+    },
+    "requiredStrength": {
+      "zh-CN": "需求力量：{requiredStrength}"
+    },
+    "requiredDexterity": {
+      "zh-CN": "需求敏捷：{requiredDexterity}"
+    },
+    "requiredVitality": {
+      "zh-CN": "需求体力：{requiredVitality}"
+    },
+    "requiredEnergy": {
+      "zh-CN": "需求智力：{requiredEnergy}"
+    },
+    "requiredLeadership": {
+      "zh-CN": "需求统率：{requiredLeadership}"
+    },
+    "lacking": {
+      "zh-CN": "（还差 {missing}）"
+    },
+    "wizardryDamageIncrease": {
+      "zh-CN": "魔力提高 {magicPower}%"
+    },
+    "curseDamageIncrease": {
+      "zh-CN": "诅咒提高 {magicPower}%"
+    },
+    "petAttackIncrease": {
+      "zh-CN": "宠物攻击力提高 {magicPower}%"
+    },
+    "damageIncrease": {
+      "zh-CN": "伤害提高 {percent}%"
+    },
+    "damageAbsorb": {
+      "zh-CN": "伤害吸收 {percent}%"
+    },
+    "increaseSpeed": {
+      "zh-CN": "移动速度提高"
+    },
+    "invisibilityCloakIngredient": {
+      "zh-CN": "创建隐形斗篷时使用"
+    },
+    "remainingTimeShown": {
+      "zh-CN": "右键点击"
+    },
+    "whenYouRightClick": {
+      "zh-CN": "可查看剩余时间。"
+    },
+    "cannotRepair": {
+      "zh-CN": "无法修理"
+    },
+    "increasesExperience": {
+      "zh-CN": "增加获得的经验。"
+    },
+    "warpCommandWindow": {
+      "zh-CN": "扭曲命令窗口可用。"
+    },
+    "notApplicableTo": {
+      "zh-CN": "不适用于"
+    },
+    "masterLevelCharacters": {
+      "zh-CN": "大师级人物。"
+    },
+    "increasesExperienceAndDrops": {
+      "zh-CN": "增加获得的经验值和物品掉落率。"
+    },
+    "thirdWingIngredient": {
+      "zh-CN": "第三机翼组件的材料。"
+    },
+    "increasesAttackSpeed10": {
+      "zh-CN": "攻击速度提高 10"
+    },
+    "collectsSurroundingZen": {
+      "zh-CN": "周围的禅宗会自动收集。"
+    },
+    "autoCollectsZen": {
+      "zh-CN": "自动收集你周围的禅宗。"
+    },
+    "increaseDefensiveSkill50": {
+      "zh-CN": "防御技能增加+50"
+    },
+    "automaticHpRecovery3": {
+      "zh-CN": "HP自动恢复 3%"
+    },
+    "specialItemsWithCombinations": {
+      "zh-CN": "您可以通过组合获得特殊物品。"
+    },
+    "devilSquareInvitationIngredient": {
+      "zh-CN": "用于合成恶魔广场入场券"
+    },
+    "reinforcementJewel": {
+      "zh-CN": "用于强化道具的宝石"
+    },
+    "grantPowerToReinforcedItem": {
+      "zh-CN": "用于提升道具的再生属性"
+    },
+    "contactCsTeam": {
+      "zh-CN": "恭喜。请联系CS团队并将其变更为项目。"
+    },
+    "mayTurnIntoRareItem": {
+      "zh-CN": "你可以以固定的几率掉落它，使其变成稀有物品。"
+    },
+    "boxOfVariousItems": {
+      "zh-CN": "这是一个装有各种物品的盒子。"
+    },
+    "throwForZenOrItems": {
+      "zh-CN": "丢掉它，你可能会收到一些禅宗或物品"
+    },
+    "cannotStoreInVault": {
+      "zh-CN": "无法存入仓库。"
+    },
+    "cannotBeTraded": {
+      "zh-CN": "无法交易。"
+    },
+    "masterLevelEXPCannotBeAchievedDuringTheItemUsage": {
+      "zh-CN": "使用物品期间无法获得大师级经验值。"
+    },
+    "youWillBeAssignedToAStageAccordingToYourLevel": {
+      "zh-CN": "您将根据您的等级被分配到一个阶段。"
+    },
+    "itemSkillLuckOptionWillBeRandomlyAdded": {
+      "zh-CN": "物品/技能/运气/选项将随机添加。"
+    },
+    "increasesYourLuckToCreateWingOfYourWish": {
+      "zh-CN": "增加你的运气来创造你想要的翅膀。"
+    },
+    "talismanOfWingsOfSatan": {
+      "zh-CN": "撒旦之翼护身符"
+    },
+    "talismanOfWingsOfHeaven": {
+      "zh-CN": "天之翼护符"
+    },
+    "talismanOfWingsOfElf": {
+      "zh-CN": "精灵之翼护身符"
+    },
+    "talismanOfWingOfCurse": {
+      "zh-CN": "诅咒之翼护符"
+    },
+    "talismanOfCapeOfEmperor": {
+      "zh-CN": "帝披风护身符"
+    },
+    "talismanOfWingsOfDragon": {
+      "zh-CN": "龙翼护符"
+    },
+    "talismanOfWingsOfSoul": {
+      "zh-CN": "灵魂之翼护符"
+    },
+    "talismanOfWingsOfSpirits": {
+      "zh-CN": "灵魂之翼护符"
+    },
+    "talismanOfWingOfDespair": {
+      "zh-CN": "绝望之翼护符"
+    },
+    "talismanOfWingsOfDarkness": {
+      "zh-CN": "黑暗之翼护身符"
+    },
+    "attackRateAndDefenseRateIncrease": {
+      "zh-CN": "攻击率和防御率增加。"
+    },
+    "questItem": {
+      "zh-CN": "任务物品"
+    },
+    "youMayContinueToUseTheStrengthenerPower": {
+      "zh-CN": "您可以继续使用强化力量。"
+    },
+    "statusForTheSetPeriod": {
+      "zh-CN": "设置期间的状态"
+    },
+    "thereSAnIncreaseEffectToIt": {
+      "zh-CN": "对它有一个增加的效果。"
+    },
+    "available": {
+      "zh-CN": "可用的"
+    },
+    "collectCherryBlossomsAndTakeItToTheSpiritForItemCompensation": {
+      "zh-CN": "收集樱花并将其带到精神处以获得物品补偿。"
+    },
+    "itSPartOfACompleteSecromicon": {
+      "zh-CN": "它是 Complete Secromicon 的一部分。"
+    },
+    "unableToEquipWithADifferentTransformationRing": {
+      "zh-CN": "无法装备不同的变身戒指"
+    },
+    "increaseDamageLevel20": {
+      "zh-CN": "伤害增加+level/20"
+    },
+    "increasesAcquisitionRateOfManaAfterHuntingMonstersMana8": {
+      "zh-CN": "狩猎怪物后魔力获取率增加+魔力/8"
+    },
+    "brokenHornCanBeMadeUsingTheClawOfBeastAndFragmentOfHorn": {
+      "zh-CN": "破碎的角可以用野兽的爪子和角的碎片来制作。"
+    },
+    "fireworksWillAppearOnceThrownInTheField": {
+      "zh-CN": "一旦丢到田野里就会出现烟火。"
+    },
+    "dropItToReceiveTheGift": {
+      "zh-CN": "放下它即可收到礼物。"
+    },
+    "archer": {
+      "zh-CN": "射手"
+    },
+    "spearman": {
+      "zh-CN": "斯皮尔曼"
+    },
+    "scrollOfGuardian": {
+      "zh-CN": "守护者滚动条"
+    },
+    "placeLifeStone": {
+      "zh-CN": "放置生命石"
+    },
+    "oliveOfLove": {
+      "zh-CN": "爱的橄榄"
+    },
+    "cannotBeSold": {
+      "zh-CN": "不能出售。"
+    },
+    "canBeUsedAfterDismantling": {
+      "zh-CN": "拆卸后即可使用"
+    },
+    "additionalDamagePlusOne": {
+      "zh-CN": "附加伤害+1"
+    },
+    "canBeEquippedBy": {
+      "zh-CN": "可由{className}配备"
+    },
+    "increasesMovingSpeed": {
+      "zh-CN": "移动速度提高"
+    },
+    "swimmingSpeedIncrease": {
+      "zh-CN": "游泳速度提高"
+    },
+    "expiredItem": {
+      "zh-CN": "过期商品"
+    },
+    "expirationDay": {
+      "zh-CN": "到期日"
+    },
+    "piecesOfTwenty": {
+      "zh-CN": "{durability} / 20"
+    }
+  }
+}

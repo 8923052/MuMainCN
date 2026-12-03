@@ -1,0 +1,415 @@
+{
+  "_key": {
+    "items": "number"
+  },
+  "items": [
+    {
+      "number": 0,
+      "name": {
+        "zh-CN": "青铜靴"
+      }
+    },
+    {
+      "number": 1,
+      "name": {
+        "zh-CN": "龙王之靴"
+      }
+    },
+    {
+      "number": 2,
+      "name": {
+        "zh-CN": "革靴"
+      }
+    },
+    {
+      "number": 3,
+      "name": {
+        "zh-CN": "传说之靴"
+      }
+    },
+    {
+      "number": 4,
+      "name": {
+        "zh-CN": "骷髅靴"
+      }
+    },
+    {
+      "number": 5,
+      "name": {
+        "zh-CN": "皮靴"
+      }
+    },
+    {
+      "number": 6,
+      "name": {
+        "zh-CN": "翡翠靴"
+      }
+    },
+    {
+      "number": 7,
+      "name": {
+        "zh-CN": "魔王之靴"
+      }
+    },
+    {
+      "number": 8,
+      "name": {
+        "zh-CN": "黄金靴"
+      }
+    },
+    {
+      "number": 9,
+      "name": {
+        "zh-CN": "白金靴"
+      }
+    },
+    {
+      "number": 10,
+      "name": {
+        "zh-CN": "藤靴"
+      }
+    },
+    {
+      "number": 11,
+      "name": {
+        "zh-CN": "天蚕之靴"
+      }
+    },
+    {
+      "number": 12,
+      "name": {
+        "zh-CN": "风之靴"
+      }
+    },
+    {
+      "number": 13,
+      "name": {
+        "zh-CN": "精灵之靴"
+      }
+    },
+    {
+      "number": 14,
+      "name": {
+        "zh-CN": "女神之靴"
+      }
+    },
+    {
+      "number": 15,
+      "name": {
+        "zh-CN": "亚特兰蒂斯之靴"
+      }
+    },
+    {
+      "number": 16,
+      "name": {
+        "zh-CN": "黑龙王之靴"
+      }
+    },
+    {
+      "number": 17,
+      "name": {
+        "zh-CN": "黑凤凰之靴"
+      }
+    },
+    {
+      "number": 18,
+      "name": {
+        "zh-CN": "火麒麟之靴"
+      }
+    },
+    {
+      "number": 19,
+      "name": {
+        "zh-CN": "圣灵之靴"
+      }
+    },
+    {
+      "number": 20,
+      "name": {
+        "zh-CN": "奔雷之靴"
+      }
+    },
+    {
+      "number": 21,
+      "name": {
+        "zh-CN": "龙炎之靴"
+      }
+    },
+    {
+      "number": 22,
+      "name": {
+        "zh-CN": "黑炎之靴"
+      }
+    },
+    {
+      "number": 23,
+      "name": {
+        "zh-CN": "魔神之靴"
+      }
+    },
+    {
+      "number": 24,
+      "name": {
+        "zh-CN": "红羽之靴"
+      }
+    },
+    {
+      "number": 25,
+      "name": {
+        "zh-CN": "圣元之靴"
+      }
+    },
+    {
+      "number": 26,
+      "name": {
+        "zh-CN": "圣魂之靴"
+      }
+    },
+    {
+      "number": 27,
+      "name": {
+        "zh-CN": "神圣之靴"
+      }
+    },
+    {
+      "number": 28,
+      "name": {
+        "zh-CN": "至尊之靴"
+      }
+    },
+    {
+      "number": 29,
+      "name": {
+        "zh-CN": "暗黑斗神之靴"
+      }
+    },
+    {
+      "number": 30,
+      "name": {
+        "zh-CN": "法魂玄灵之靴"
+      }
+    },
+    {
+      "number": 31,
+      "name": {
+        "zh-CN": "紫灵之靴"
+      }
+    },
+    {
+      "number": 32,
+      "name": {
+        "zh-CN": "天魔斗神之靴"
+      }
+    },
+    {
+      "number": 33,
+      "name": {
+        "zh-CN": "宙斯之靴"
+      }
+    },
+    {
+      "number": 34,
+      "name": {
+        "zh-CN": "暴风之靴"
+      }
+    },
+    {
+      "number": 35,
+      "name": {
+        "zh-CN": "幻月之靴"
+      }
+    },
+    {
+      "number": 36,
+      "name": {
+        "zh-CN": "碧影之靴"
+      }
+    },
+    {
+      "number": 37,
+      "name": {
+        "zh-CN": "烈火之靴"
+      }
+    },
+    {
+      "number": 38,
+      "name": {
+        "zh-CN": "圣光之靴"
+      }
+    },
+    {
+      "number": 39,
+      "name": {
+        "zh-CN": "飓风之靴"
+      }
+    },
+    {
+      "number": 40,
+      "name": {
+        "zh-CN": "红翼之靴"
+      }
+    },
+    {
+      "number": 41,
+      "name": {
+        "zh-CN": "远古之靴"
+      }
+    },
+    {
+      "number": 42,
+      "name": {
+        "zh-CN": "魔灵之靴"
+      }
+    },
+    {
+      "number": 43,
+      "name": {
+        "zh-CN": "风影之靴"
+      }
+    },
+    {
+      "number": 44,
+      "name": {
+        "zh-CN": "恒翼之靴"
+      }
+    },
+    {
+      "number": 45,
+      "name": {
+        "zh-CN": "泰坦之靴"
+      }
+    },
+    {
+      "number": 46,
+      "name": {
+        "zh-CN": "勇气之靴"
+      }
+    },
+    {
+      "number": 47,
+      "name": {
+        "zh-CN": "巨石之靴"
+      }
+    },
+    {
+      "number": 48,
+      "name": {
+        "zh-CN": "破灭之靴"
+      }
+    },
+    {
+      "number": 49,
+      "name": {
+        "zh-CN": "恐惧之靴"
+      }
+    },
+    {
+      "number": 50,
+      "name": {
+        "zh-CN": "灵光之靴"
+      }
+    },
+    {
+      "number": 51,
+      "name": {
+        "zh-CN": "霸王之靴"
+      }
+    },
+    {
+      "number": 52,
+      "name": {
+        "zh-CN": "冥王之靴"
+      }
+    },
+    {
+      "number": 59,
+      "name": {
+        "zh-CN": "神圣火焰之靴"
+      }
+    },
+    {
+      "number": 60,
+      "name": {
+        "zh-CN": "暴风毁灭之靴"
+      }
+    },
+    {
+      "number": 61,
+      "name": {
+        "zh-CN": "刀锋之靴"
+      }
+    },
+    {
+      "number": 62,
+      "name": {
+        "zh-CN": "翡翠靴"
+      }
+    },
+    {
+      "number": 63,
+      "name": {
+        "zh-CN": "天蚕之靴"
+      }
+    },
+    {
+      "number": 64,
+      "name": {
+        "zh-CN": "魔王之靴"
+      }
+    },
+    {
+      "number": 65,
+      "name": {
+        "zh-CN": "飓风之靴"
+      }
+    },
+    {
+      "number": 66,
+      "name": {
+        "zh-CN": "圣魂之靴"
+      }
+    },
+    {
+      "number": 67,
+      "name": {
+        "zh-CN": "龙王之靴"
+      }
+    },
+    {
+      "number": 68,
+      "name": {
+        "zh-CN": "女神之靴"
+      }
+    },
+    {
+      "number": 69,
+      "name": {
+        "zh-CN": "传说之靴"
+      }
+    },
+    {
+      "number": 70,
+      "name": {
+        "zh-CN": "红翼之靴"
+      }
+    },
+    {
+      "number": 71,
+      "name": {
+        "zh-CN": "亚特兰蒂斯之靴"
+      }
+    },
+    {
+      "number": 72,
+      "name": {
+        "zh-CN": "暴风毁灭之靴"
+      }
+    },
+    {
+      "number": 73,
+      "name": {
+        "zh-CN": "凤魂之靴"
+      }
+    }
+  ]
+}
