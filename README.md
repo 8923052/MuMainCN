@@ -33,10 +33,11 @@ zh-cn/README.md                   汉化资产完整说明
 2. `git clone --depth 1 --branch <tag>` 拉取该版本源码；
 3. 初始化子模块；
 4. 把 `zh-cn/Data` 注入临时源码树的 `src/bin/Data`；
-5. 用 `MU_LOCALIZATION_OVERLAY_DIR=zh-cn/Localization` 编译 Windows x64 Release；
-6. 删除 `Main.map`、`Main.pdb`、`MuClient.lib`；
-7. 按客户端根目录结构打包；
-8. 发布。
+5. 用 `zh-cn/patches/config_portable.py` 让 `Main.exe` 直接读取客户端根目录的 `config.ini`（首次启动从 `config.ini.template` 生成，不写 `%APPDATA%\MuMain\`）；
+6. 用 `MU_LOCALIZATION_OVERLAY_DIR=zh-cn/Localization` 编译 Windows x64 Release；
+7. 删除 `Main.map`、`Main.pdb`、`MuClient.lib`；
+8. 按客户端根目录结构打包；
+9. 发布。
 
 发布说明会自动带上该上游版本对应的 Data 包信息：Data release 页面、压缩包文件名、压缩包直链和 `.sha256` 校验文件直链。这些信息来自上游 release 的 `Compatible game data` 段落和对应 Data release 的 assets。
 
@@ -65,6 +66,8 @@ MuMainIcon.png
 ```
 
 补丁包不包含 `src/bin/Data/`，也不包含 `Main.map`、`Main.pdb`、`MuClient.lib`。
+
+`config.ini` 直接放在客户端根目录，首次启动从随包附带的 `config.ini.template` 生成；日志、聊天宏和截图仍留在 `%APPDATA%\MuMain\`。已存在的 AppData 配置会被忽略，升级前如需保留旧设置请手工复制。
 
 ## 版本命名
 

@@ -230,6 +230,17 @@ jobs:
             throw "Chinese data injection failed."
           }
 
+      # config.ini lives beside Main.exe. Insert-only patch: anchors are an #include
+      # line and a function signature, so upstream body edits cannot break it.
+      - name: Patch config.ini location
+        shell: pwsh
+        run: |
+          python "${env:GITHUB_WORKSPACE}/zh-cn/patches/config_portable.py" `
+            --source-dir "${env:SOURCE_DIR}"
+          if ($LASTEXITCODE -ne 0) {
+            throw "config.ini portability patch failed."
+          }
+
       - name: Configure CMake
         shell: pwsh
         working-directory: ${{ env.SOURCE_DIR }}
