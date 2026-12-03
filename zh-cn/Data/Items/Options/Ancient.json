@@ -6,25 +6,25 @@
   "definitions": [
     {
       "displayName": {
-        "zh-CN": "远古加成：力量"
+        "zh-CN": "古代加成：力量"
       },
       "name": "ancientBonusStrength"
     },
     {
       "displayName": {
-        "zh-CN": "远古加成：敏捷"
+        "zh-CN": "古代加成：敏捷"
       },
       "name": "ancientBonusAgility"
     },
     {
       "displayName": {
-        "zh-CN": "远古加成：能量"
+        "zh-CN": "古代加成：智力"
       },
       "name": "ancientBonusEnergy"
     },
     {
       "displayName": {
-        "zh-CN": "远古加成：体力"
+        "zh-CN": "古代加成：体力"
       },
       "name": "ancientBonusVitality"
     }

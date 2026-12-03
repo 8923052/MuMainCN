@@ -77,6 +77,24 @@ def resolve_key(item: dict, field: str):
         return json.dumps(cursor, sort_keys=True, ensure_ascii=False)
 
 
+def is_text_container(value) -> bool:
+    """True if a patch node only carries zh-CN strings (possibly nested).
+
+    Some upstream records omit an optional text node entirely (e.g. Buffs
+    without a description). Such nodes must be created instead of being
+    reported as missing, otherwise a patch cannot supply the translation.
+    """
+    if not isinstance(value, dict):
+        return False
+    for key, item in value.items():
+        if key == LOCALE and isinstance(item, str):
+            continue
+        if isinstance(item, dict) and is_text_container(item):
+            continue
+        return False
+    return True
+
+
 def merge(target, patch, keymap: dict[str, str], path: str, stats: Stats, overwrite: bool) -> None:
     if isinstance(patch, dict) and isinstance(target, dict):
         for key, value in patch.items():
@@ -96,6 +114,9 @@ def merge(target, patch, keymap: dict[str, str], path: str, stats: Stats, overwr
                 else:
                     target[LOCALE] = value
                     stats.injected += 1
+            elif key not in target and is_text_container(value):
+                target[key] = {}
+                merge(target[key], value, keymap, here, stats, overwrite)
             elif key not in target:
                 stats.missing.append(here)
             else:

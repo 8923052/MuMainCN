@@ -1,22 +1,22 @@
 {
   "texts": {
     "additionalCurseDamage": {
-      "zh-CN": "附加诅咒法术+{value}"
+      "zh-CN": "诅咒能力增加+{value}"
     },
     "additionalDamage": {
-      "zh-CN": "附加伤害+{value}"
+      "zh-CN": "追加攻击力+{value}"
     },
     "additionalDefense": {
-      "zh-CN": "附加防御+{value}"
+      "zh-CN": "追加防御力+{value}"
     },
     "additionalDefenseRate": {
-      "zh-CN": "附加防御率+{value}"
+      "zh-CN": "追加防御率+{value}"
     },
     "additionalWizardryDamage": {
-      "zh-CN": "额外魔法伤害+{value}"
+      "zh-CN": "追加魔法攻击力+{value}"
     },
     "automaticHpRecovery": {
-      "zh-CN": "HP自动恢复 {value}%"
+      "zh-CN": "生命自动恢复+{value}%"
     },
     "damageDecrease": {
       "zh-CN": "伤害减少 +{value}%"
@@ -25,61 +25,61 @@
       "zh-CN": "防御成功率+{value}%"
     },
     "excellentDamageRate": {
-      "zh-CN": "优 破损率+{value}%"
+      "zh-CN": "卓越一击概率+{value}%"
     },
     "fullLifeRecovery": {
-      "zh-CN": "{value}% 率完全恢复生命"
+      "zh-CN": "{value}% 概率完全恢复生命"
     },
     "fullManaRecovery": {
-      "zh-CN": "以 {value}% 率完全恢复法力"
+      "zh-CN": "{value}% 概率完全恢复魔法"
     },
     "ignoreDefense": {
       "zh-CN": "无视对手防御力 {value}%"
     },
     "increaseAgility": {
-      "zh-CN": "增加敏捷性+{value}"
+      "zh-CN": "敏捷增加+{value}"
     },
     "increaseAttackSpeed": {
-      "zh-CN": "增加攻击（魔法）速度+{value}"
+      "zh-CN": "攻击速度增加+{value}"
     },
     "increaseCommand": {
-      "zh-CN": "增加指令+{value}"
+      "zh-CN": "统率增加+{value}"
     },
     "increaseDamageLevel20": {
-      "zh-CN": "伤害增加+level/{divisor}"
+      "zh-CN": "攻击力增加+level/{divisor}"
     },
     "increaseDamagePercent": {
-      "zh-CN": "增加伤害+{value}%"
+      "zh-CN": "攻击力增加+{value}%"
     },
     "increaseEnergy": {
-      "zh-CN": "增加能量+{value}"
+      "zh-CN": "智力增加+{value}"
     },
     "increaseMaxHp": {
-      "zh-CN": "最大生命值增加+{value}%"
+      "zh-CN": "最大生命力增加+{value}%"
     },
     "increaseMaxMana": {
-      "zh-CN": "增加最大法力 +{value}%"
+      "zh-CN": "最大魔法值增加+{value}%"
     },
     "increaseStrength": {
-      "zh-CN": "增加强度+{value}"
+      "zh-CN": "力量增加+{value}"
     },
     "increaseVitality": {
-      "zh-CN": "增加体力+{value}"
+      "zh-CN": "体力增加+{value}"
     },
     "increaseWizardryLevel20": {
-      "zh-CN": "增加魔法伤害+level/{divisor}"
+      "zh-CN": "魔法攻击力增加+level/{divisor}"
     },
     "increaseWizardryPercent": {
-      "zh-CN": "增加魔法伤害+{value}%"
+      "zh-CN": "魔法攻击力增加+{value}%"
     },
     "lifeAfterKill": {
       "zh-CN": "狩猎怪物后生命获得率增加+life/{value}"
     },
     "luckCriticalDamage": {
-      "zh-CN": "幸运（暴击伤害率+{value}%）"
+      "zh-CN": "幸运(会心一击率 +{value}%)"
     },
     "luckJewelOfSoul": {
-      "zh-CN": "幸运（灵魂宝石成功率 +25%）"
+      "zh-CN": "幸运(灵魂宝石之成功机率 +25%)"
     },
     "manaAfterKill": {
       "zh-CN": "狩猎怪物后魔力获取率增加+魔力/{value}"
@@ -88,7 +88,7 @@
       "zh-CN": "最大 AG 增加 {value}%"
     },
     "maxManaIncrease": {
-      "zh-CN": "最大法力值增加 {value}%"
+      "zh-CN": "最大魔法值增加 {value}%"
     },
     "reflectDamage": {
       "zh-CN": "反射伤害+{value}%"
@@ -100,13 +100,13 @@
       "zh-CN": "最大 AG +{value} 增加"
     },
     "wingMaxHp": {
-      "zh-CN": "HP +{value} 增加"
+      "zh-CN": "最大生命力+{value}增加"
     },
     "wingMaxMana": {
-      "zh-CN": "法力+{value}增加"
+      "zh-CN": "最大魔法值+{value}增加"
     },
     "zenAfterKill": {
-      "zh-CN": "狩猎怪物后禅的获得率增加+{value}%"
+      "zh-CN": "杀怪时，获得金币提高 +{value}%"
     }
   }
 }

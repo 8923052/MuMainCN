@@ -234,9 +234,9 @@
         "description[0].text": "用于线上活动",
         "description[1].text": "用于好友活动。",
         "description[2].text": "用于攻城战登记",
-        "nameLines[1].text": "石头",
-        "nameLines[2].text": "友谊之石",
-        "nameLines[3].text": "圣导师之证"
+        "nameLines[1].text": "祝福碎片",
+        "nameLines[2].text": "友情之石",
+        "nameLines[3].text": "城主标识"
       }
     },
     {

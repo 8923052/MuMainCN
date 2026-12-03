@@ -100,7 +100,7 @@ python zh-cn/inject_zhcn.py --overwrite # 连已有的 zh-CN 一起覆盖
 python zh-cn/inject_zhcn.py --dry-run   # 只看统计
 ```
 
-脚本是幂等的，重复执行结果一致。已有的 `zh-CN` 默认保留，避免覆盖上游自己加的翻译。
+脚本是幂等的，重复执行结果一致。本地调试时默认保留已有的 `zh-CN`；但上游 `src/bin/Data` 自带一套较旧的 zh-CN，所以 **CI 构建必须带 `--overwrite`**（见 `.github/workflows/zhcn-build.yml`），让审计过的 `zh-cn/Data` 成为构建和补丁包的唯一中文来源。注入器也会为上游缺失的文本节点（如部分 Buff 的 `description`）补建容器，再写入 zh-CN。
 
 **注意：注入会改 `src/bin/Data/` 下的文件，让工作树变脏。** 这是构建中间态，不要提交：
 

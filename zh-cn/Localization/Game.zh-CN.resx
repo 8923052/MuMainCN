@@ -184,7 +184,7 @@
     <value>%s 无法装备</value>
   </data>
   <data name="Can be equipped by %s" xml:space="preserve">
-    <value>适用职业：%s</value>
+    <value>%s 可以使用</value>
   </data>
   <data name="Purchase Price: %s" xml:space="preserve">
     <value>购买价格：%s</value>
@@ -193,13 +193,13 @@
     <value>出售价格：%s</value>
   </data>
   <data name="Attack speed: %d" xml:space="preserve">
-    <value>攻击速度：%d</value>
+    <value>攻击速度: %d</value>
   </data>
   <data name="Defense: %d" xml:space="preserve">
-    <value>防御力：%d</value>
+    <value>防御力: %d</value>
   </data>
   <data name="Defense rate: %d" xml:space="preserve">
-    <value>防御率：%d</value>
+    <value>防御率: %d</value>
   </data>
   <data name="Life: %d" xml:space="preserve">
     <value>生命: %d</value>
@@ -208,19 +208,19 @@
     <value>耐久：[%d/%d]</value>
   </data>
   <data name="Strength Requirement: %d" xml:space="preserve">
-    <value>需求力量：%d</value>
+    <value>需求力量: %d</value>
   </data>
   <data name="(lacking %d)" xml:space="preserve">
     <value>（还差 %d）</value>
   </data>
   <data name="Agility Requirement: %d" xml:space="preserve">
-    <value>需求敏捷：%d</value>
+    <value>需求敏捷: %d</value>
   </data>
   <data name="Minimum Level Requirement: %d" xml:space="preserve">
-    <value>需求等级：%d</value>
+    <value>需求等级: %d</value>
   </data>
   <data name="Energy Requirement: %d" xml:space="preserve">
-    <value>需求智力：%d</value>
+    <value>需求智力: %d</value>
   </data>
   <data name="Defend skill (Mana:%d)" xml:space="preserve">
     <value>圣盾防御 (MP:%d)</value>

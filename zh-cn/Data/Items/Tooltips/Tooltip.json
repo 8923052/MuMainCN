@@ -130,10 +130,10 @@
       "zh-CN": "攻击速度提高 10"
     },
     "collectsSurroundingZen": {
-      "zh-CN": "周围的禅宗会自动收集。"
+      "zh-CN": "自动拾取周围的金。"
     },
     "autoCollectsZen": {
-      "zh-CN": "自动收集你周围的禅宗。"
+      "zh-CN": "自动拾取周围的金。"
     },
     "increaseDefensiveSkill50": {
       "zh-CN": "防御技能增加+50"
@@ -163,7 +163,7 @@
       "zh-CN": "这是一个装有各种物品的盒子。"
     },
     "throwForZenOrItems": {
-      "zh-CN": "丢掉它，你可能会收到一些禅宗或物品"
+      "zh-CN": "扔到地上可以获得金币或者物品。"
     },
     "cannotStoreInVault": {
       "zh-CN": "无法存入仓库。"
@@ -256,13 +256,13 @@
       "zh-CN": "放下它即可收到礼物。"
     },
     "archer": {
-      "zh-CN": "射手"
+      "zh-CN": "弓手佣兵"
     },
     "spearman": {
-      "zh-CN": "斯皮尔曼"
+      "zh-CN": "枪手佣兵"
     },
     "scrollOfGuardian": {
-      "zh-CN": "守护者滚动条"
+      "zh-CN": "守护者咒文书"
     },
     "placeLifeStone": {
       "zh-CN": "放置生命石"
@@ -280,7 +280,7 @@
       "zh-CN": "附加伤害+1"
     },
     "canBeEquippedBy": {
-      "zh-CN": "可由{className}配备"
+      "zh-CN": "{className}可以使用"
     },
     "increasesMovingSpeed": {
       "zh-CN": "移动速度提高"
@@ -289,10 +289,10 @@
       "zh-CN": "游泳速度提高"
     },
     "expiredItem": {
-      "zh-CN": "过期商品"
+      "zh-CN": "结束道具"
     },
     "expirationDay": {
-      "zh-CN": "到期日"
+      "zh-CN": "结束日"
     },
     "piecesOfTwenty": {
       "zh-CN": "{durability} / 20"

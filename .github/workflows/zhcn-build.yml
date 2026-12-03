@@ -218,14 +218,17 @@ jobs:
           key: zhcn-vcpkg-windows-x64-${{ steps.vcpkg.outputs.identity }}-${{ steps.upstream.outputs.upstream }}
           restore-keys: zhcn-vcpkg-windows-x64-
 
-      # Writes zh-CN fields into the temporary upstream tree. Idempotent; only fills
-      # values that are missing, so an upstream translation is never replaced.
+      # Writes zh-CN fields into the temporary upstream tree. Uses --overwrite because
+      # the upstream data ships older zh-CN values; the audited patch is authoritative.
       - name: Inject Chinese data texts
         shell: pwsh
         run: |
+          # The upstream data ships its own zh-CN fields. Overwrite them with the
+          # audited zh-cn/Data patch so the build and the packaged data use S6 terms.
           python "${env:GITHUB_WORKSPACE}/zh-cn/inject_zhcn.py" `
             --patch-dir "${env:PATCH_DIR}" `
-            --data-dir "${env:SOURCE_DIR}/src/bin/Data"
+            --data-dir "${env:SOURCE_DIR}/src/bin/Data" `
+            --overwrite
           if ($LASTEXITCODE -ne 0) {
             throw "Chinese data injection failed."
           }

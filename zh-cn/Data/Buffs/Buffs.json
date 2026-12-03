@@ -2,26 +2,26 @@
   "buffs": [
     {
       "displayName": {
-        "zh-CN": "攻击力提升"
+        "zh-CN": "战神之力"
       },
       "description": {
-        "zh-CN": "攻击力提高。"
+        "zh-CN": "提升攻击力"
       }
     },
     {
       "displayName": {
-        "zh-CN": "防御力提升"
+        "zh-CN": "守护之光"
       },
       "description": {
-        "zh-CN": "防御力提高。"
+        "zh-CN": "提升防御力"
       }
     },
     {
       "displayName": {
-        "zh-CN": "影之幻象效果"
+        "zh-CN": "幻影导师效果"
       },
       "description": {
-        "zh-CN": "攻击力与防御力提高。"
+        "zh-CN": "提升攻击力与防御力"
       }
     },
     {
@@ -29,15 +29,15 @@
         "zh-CN": "守护之魂"
       },
       "description": {
-        "zh-CN": "以魔法值吸收伤害。"
+        "zh-CN": "吸收伤害"
       }
     },
     {
       "displayName": {
-        "zh-CN": "幸运一击伤害提升"
+        "zh-CN": "致命圣印"
       },
       "description": {
-        "zh-CN": "幸运一击伤害提高。"
+        "zh-CN": "增加会心一击伤害"
       }
     },
     {
@@ -45,12 +45,12 @@
         "zh-CN": "无影箭"
       },
       "description": {
-        "zh-CN": "不消耗箭矢。"
+        "zh-CN": "不消耗弓箭"
       }
     },
     {
       "displayName": {
-        "zh-CN": "AG恢复速度提升"
+        "zh-CN": "AG恢复速度增加"
       }
     },
     {
@@ -58,15 +58,15 @@
         "zh-CN": "生命之光"
       },
       "description": {
-        "zh-CN": "最大生命值提高。"
+        "zh-CN": "提升最大体力"
       }
     },
     {
       "displayName": {
-        "zh-CN": "魔法值增幅"
+        "zh-CN": "增益魔法"
       },
       "description": {
-        "zh-CN": "最大魔法值提高。"
+        "zh-CN": "提升最大魔力"
       }
     },
     {
@@ -74,7 +74,7 @@
         "zh-CN": "祝福药水"
       },
       "description": {
-        "zh-CN": "攻击力 +20%"
+        "zh-CN": "攻击力提升为 20% "
       }
     },
     {
@@ -82,25 +82,25 @@
         "zh-CN": "灵魂药水"
       },
       "description": {
-        "zh-CN": "AG恢复速度 +8\n雷、冰抗性提高\n攻击速度 +20"
+        "zh-CN": "AG恢复速度 +8/雷,冰抵抗力提升 /攻及速度增加+20 "
       }
     },
     {
       "displayName": {
-        "zh-CN": "魔法消除"
+        "zh-CN": "解除魔法"
       }
     },
     {
       "displayName": {
-        "zh-CN": "城门开关状态"
+        "zh-CN": "城门开/关状态"
       }
     },
     {
       "displayName": {
-        "zh-CN": "瞭望塔"
+        "zh-CN": "守城"
       },
       "description": {
-        "zh-CN": "正在监视城堡。"
+        "zh-CN": "目前正在守城"
       }
     },
     {
@@ -108,7 +108,7 @@
         "zh-CN": "攻城战盟1"
       },
       "description": {
-        "zh-CN": "正在攻城"
+        "zh-CN": "目前正在攻城"
       }
     },
     {
@@ -116,7 +116,7 @@
         "zh-CN": "攻城战盟2"
       },
       "description": {
-        "zh-CN": "正在攻城"
+        "zh-CN": "目前正在攻城"
       }
     },
     {
@@ -124,142 +124,171 @@
         "zh-CN": "攻城战盟3"
       },
       "description": {
-        "zh-CN": "正在攻城"
+        "zh-CN": "目前正在攻城"
       }
     },
     {
       "displayName": {
-        "zh-CN": "隐身"
+        "zh-CN": "透明术"
       },
       "description": {
-        "zh-CN": "隐身中"
+        "zh-CN": "隐身状态"
       }
     },
     {
       "displayName": {
-        "zh-CN": "暗黑权杖战斗技能"
+        "zh-CN": "圣导师攻城技能"
       }
     },
     {
       "displayName": {
-        "zh-CN": "王冠刻印登记状态"
+        "zh-CN": "皇冠登录状态"
       }
     },
     {
       "displayName": {
-        "zh-CN": "狼之祭坛 可签订契约"
+        "zh-CN": "可绑定神狼护台"
       }
     },
     {
       "displayName": {
-        "zh-CN": "狼之祭坛 无法签订契约"
+        "zh-CN": "无法绑定神狼护台"
       }
     },
     {
       "displayName": {
-        "zh-CN": "狼之祭坛 契约状态"
+        "zh-CN": "神狼护台绑定状态"
       }
     },
     {
       "displayName": {
-        "zh-CN": "狼之祭坛 尝试签订契约"
+        "zh-CN": "试图绑定神狼护台"
       }
     },
     {
       "displayName": {
-        "zh-CN": "狼之祭坛 占领状态"
+        "zh-CN": "已占领神狼护台"
       }
     },
     {
       "displayName": {
-        "zh-CN": "狼之祭坛 英雄契约状态"
+        "zh-CN": "神狼护台英雄绑定状态"
       }
     },
     {
       "displayName": {
-        "zh-CN": "狼魂NPC透明化"
+        "zh-CN": "狼魂要塞NPC隐身"
       }
     },
     {
       "displayName": {
-        "zh-CN": "晋升印章"
+        "zh-CN": "GM"
       }
     },
     {
       "displayName": {
-        "zh-CN": "财富印章"
+        "zh-CN": "经验印章"
       },
       "description": {
-        "zh-CN": "经验值获得 150%\n物品获得 200%"
+        "zh-CN": "经验值获得提升为 150% "
       }
     },
     {
       "displayName": {
-        "zh-CN": "维持印章"
+        "zh-CN": "神圣印章"
       },
       "description": {
-        "zh-CN": "不获得经验值"
+        "zh-CN": "经验值获得提升为 200% /道具获得提升150% "
       }
     },
     {
       "displayName": {
-        "zh-CN": "神殿 - 迅捷咒语"
-      }
-    },
-    {
-      "displayName": {
-        "zh-CN": "神殿 - 升华咒语"
-      }
-    },
-    {
-      "displayName": {
-        "zh-CN": "守护咒语"
+        "zh-CN": "贡献印章"
       },
       "description": {
-        "zh-CN": "吸收 100% 的伤害。"
+        "zh-CN": "无法获得经验值"
       }
     },
     {
       "displayName": {
-        "zh-CN": "杰克灯笼的祝福"
+        "zh-CN": "寺院 - 迅速咒语"
       }
     },
     {
       "displayName": {
-        "zh-CN": "杰克灯笼之怒"
+        "zh-CN": "寺院– 升化咒语"
       }
     },
     {
       "displayName": {
-        "zh-CN": "杰克灯笼的尖叫"
-      }
-    },
-    {
-      "displayName": {
-        "zh-CN": "杰克灯笼的食物"
-      }
-    },
-    {
-      "displayName": {
-        "zh-CN": "杰克灯笼的饮料"
-      }
-    },
-    {
-      "displayName": {
-        "zh-CN": "晋升印章"
-      }
-    },
-    {
-      "displayName": {
-        "zh-CN": "财富印章"
-      }
-    },
-    {
-      "displayName": {
-        "zh-CN": "维持印章"
+        "zh-CN": "保护咒语"
       },
       "description": {
-        "zh-CN": "不获得经验值"
+        "zh-CN": "伤害吸收100% "
+      }
+    },
+    {
+      "displayName": {
+        "zh-CN": "南瓜灯的祝福"
+      },
+      "description": {
+        "zh-CN": "攻击速度上升 +10"
+      }
+    },
+    {
+      "displayName": {
+        "zh-CN": "南瓜灯的愤怒"
+      },
+      "description": {
+        "zh-CN": "攻击力上升 +25"
+      }
+    },
+    {
+      "displayName": {
+        "zh-CN": "南瓜灯的呐喊"
+      },
+      "description": {
+        "zh-CN": "防御力上升 +100"
+      }
+    },
+    {
+      "displayName": {
+        "zh-CN": "南瓜灯的食物"
+      },
+      "description": {
+        "zh-CN": "最大生命力增加 +500"
+      }
+    },
+    {
+      "displayName": {
+        "zh-CN": "南瓜灯的饮料"
+      },
+      "description": {
+        "zh-CN": "最大魔法值增加 +500"
+      }
+    },
+    {
+      "displayName": {
+        "zh-CN": "经验印章"
+      },
+      "description": {
+        "zh-CN": "经验值获得提升为 150% "
+      }
+    },
+    {
+      "displayName": {
+        "zh-CN": "神圣印章"
+      },
+      "description": {
+        "zh-CN": "经验值获得提升为 200% /道具获得提升150% "
+      }
+    },
+    {
+      "displayName": {
+        "zh-CN": "贡献印章"
+      },
+      "description": {
+        "zh-CN": "无法获得经验值"
       }
     },
     {
@@ -267,67 +296,100 @@
         "zh-CN": "移动印章"
       },
       "description": {
-        "zh-CN": "可使用移动功能"
+        "zh-CN": "可移动"
       }
     },
     {
       "displayName": {
-        "zh-CN": "迅捷卷轴"
+        "zh-CN": "加速卷轴"
+      },
+      "description": {
+        "zh-CN": "攻击速度提升 +15"
       }
     },
     {
       "displayName": {
         "zh-CN": "防御卷轴"
+      },
+      "description": {
+        "zh-CN": "防御力提升 +60"
       }
     },
     {
       "displayName": {
         "zh-CN": "愤怒卷轴"
+      },
+      "description": {
+        "zh-CN": "攻击力提升 +30"
       }
     },
     {
       "displayName": {
         "zh-CN": "魔力卷轴"
+      },
+      "description": {
+        "zh-CN": "魔法攻击力提升 +30"
       }
     },
     {
       "displayName": {
-        "zh-CN": "生命卷轴"
+        "zh-CN": "体力卷轴"
+      },
+      "description": {
+        "zh-CN": "体力值增加 +200"
       }
     },
     {
       "displayName": {
         "zh-CN": "魔法卷轴"
+      },
+      "description": {
+        "zh-CN": "魔法值增加 +300"
       }
     },
     {
       "displayName": {
-        "zh-CN": "力量秘药"
+        "zh-CN": "力量圣水"
+      },
+      "description": {
+        "zh-CN": "力量值 +50"
       }
     },
     {
       "displayName": {
-        "zh-CN": "敏捷秘药"
+        "zh-CN": "敏捷圣水"
+      },
+      "description": {
+        "zh-CN": "敏捷值 +50"
       }
     },
     {
       "displayName": {
-        "zh-CN": "体力秘药"
+        "zh-CN": "体力圣水"
+      },
+      "description": {
+        "zh-CN": "体力值 +50"
       }
     },
     {
       "displayName": {
-        "zh-CN": "智力秘药"
+        "zh-CN": "智力圣水"
+      },
+      "description": {
+        "zh-CN": "智力值 +50"
       }
     },
     {
       "displayName": {
-        "zh-CN": "统率秘药"
+        "zh-CN": "统率圣水"
+      },
+      "description": {
+        "zh-CN": "统率值+50"
       }
     },
     {
       "displayName": {
-        "zh-CN": "中毒"
+        "zh-CN": "毒"
       },
       "description": {
         "zh-CN": "中毒状态"
@@ -338,7 +400,7 @@
         "zh-CN": "冰"
       },
       "description": {
-        "zh-CN": "移动速度降低。"
+        "zh-CN": "移动速度变慢"
       }
     },
     {
@@ -351,25 +413,25 @@
     },
     {
       "displayName": {
-        "zh-CN": "防御力降低"
+        "zh-CN": "防御力减少"
       },
       "description": {
-        "zh-CN": "防御力降低 10%。"
+        "zh-CN": "防御力随机降低10% "
       }
     },
     {
       "displayName": {
-        "zh-CN": "攻击力降低"
+        "zh-CN": "攻击力减少"
       }
     },
     {
       "displayName": {
-        "zh-CN": "魔力增幅降低"
+        "zh-CN": "魔法攻击力减少"
       }
     },
     {
       "displayName": {
-        "zh-CN": "眩晕"
+        "zh-CN": "束缚"
       },
       "description": {
         "zh-CN": "无法移动"
@@ -382,12 +444,12 @@
     },
     {
       "displayName": {
-        "zh-CN": "怪物魔法攻击抗性"
+        "zh-CN": "怪物魔法攻击抵抗效果"
       }
     },
     {
       "displayName": {
-        "zh-CN": "怪物化学攻击抗性"
+        "zh-CN": "怪物物理攻击抵抗效果"
       }
     },
     {
@@ -400,43 +462,58 @@
     },
     {
       "displayName": {
-        "zh-CN": "狼魂加护状态"
-      }
-    },
-    {
-      "displayName": {
-        "zh-CN": "狼魂加护状态"
-      }
-    },
-    {
-      "displayName": {
-        "zh-CN": "狼魂加护状态"
-      }
-    },
-    {
-      "displayName": {
-        "zh-CN": "狼魂加护状态"
-      }
-    },
-    {
-      "displayName": {
-        "zh-CN": "狼魂加护状态"
-      }
-    },
-    {
-      "displayName": {
-        "zh-CN": "伤害反射"
+        "zh-CN": "狼魂要塞神座保护状态"
       },
       "description": {
-        "zh-CN": "反射部分伤害。"
+        "zh-CN": "狼魂要塞神座保护状态"
       }
     },
     {
       "displayName": {
-        "zh-CN": "催眠"
+        "zh-CN": "狼魂要塞神座保护状态"
       },
       "description": {
-        "zh-CN": "短时间内陷入睡眠"
+        "zh-CN": "狼魂要塞神座保护状态"
+      }
+    },
+    {
+      "displayName": {
+        "zh-CN": "狼魂要塞神座保护状态"
+      },
+      "description": {
+        "zh-CN": "狼魂要塞神座保护状态"
+      }
+    },
+    {
+      "displayName": {
+        "zh-CN": "狼魂要塞神座保护状态"
+      },
+      "description": {
+        "zh-CN": "狼魂要塞神座保护状态"
+      }
+    },
+    {
+      "displayName": {
+        "zh-CN": "狼魂要塞神座保护状态"
+      },
+      "description": {
+        "zh-CN": "狼魂要塞神座保护状态"
+      }
+    },
+    {
+      "displayName": {
+        "zh-CN": "反射之镜"
+      },
+      "description": {
+        "zh-CN": "反射伤害的部份"
+      }
+    },
+    {
+      "displayName": {
+        "zh-CN": "催眠术"
+      },
+      "description": {
+        "zh-CN": "暂时睡觉"
       }
     },
     {
@@ -444,23 +521,23 @@
         "zh-CN": "致盲"
       },
       "description": {
-        "zh-CN": "视野缩小，攻击成功率降低。"
+        "zh-CN": "视力模糊降低攻击成功率"
       }
     },
     {
       "displayName": {
-        "zh-CN": "安魂曲"
+        "zh-CN": "刺袭"
       },
       "description": {
-        "zh-CN": "召唤兽尼尔的攻击"
+        "zh-CN": "幻兽异灵的攻击"
       }
     },
     {
       "displayName": {
-        "zh-CN": "爆炸"
+        "zh-CN": "爆裂"
       },
       "description": {
-        "zh-CN": "召唤兽沙穆特的攻击"
+        "zh-CN": "幻兽火龙兽的攻击"
       }
     },
     {
@@ -468,145 +545,166 @@
         "zh-CN": "虚弱术"
       },
       "description": {
-        "zh-CN": "攻击力降低。"
+        "zh-CN": "攻击力降低"
       }
     },
     {
       "displayName": {
-        "zh-CN": "革新术"
+        "zh-CN": "精神术"
       },
       "description": {
-        "zh-CN": "防御力降低。"
+        "zh-CN": "防御力降低"
       }
     },
     {
       "displayName": {
         "zh-CN": "樱花酒"
+      },
+      "description": {
+        "zh-CN": "最大魔法值增加 +700"
       }
     },
     {
       "displayName": {
-        "zh-CN": "樱花年糕"
+        "zh-CN": "樱花饼"
+      },
+      "description": {
+        "zh-CN": "最大生命力增加 +700"
       }
     },
     {
       "displayName": {
         "zh-CN": "樱花花瓣"
-      }
-    },
-    {
-      "displayName": {
-        "zh-CN": "狂暴术"
       },
       "description": {
-        "zh-CN": "诅咒力、魔力、攻击力与最大魔法值提高。\n防御力与最大生命值降低。"
+        "zh-CN": "攻击力提升 +40"
       }
     },
     {
       "displayName": {
-        "zh-CN": "魔力扩张"
+        "zh-CN": "狂暴战士"
       },
       "description": {
-        "zh-CN": "最小魔力提高。"
+        "zh-CN": "提升诅咒能力,魔法攻击力/提升攻击力,增加最大魔法值/降低防御，最高生命值"
       }
     },
     {
       "displayName": {
-        "zh-CN": "火焰打击"
-      }
-    },
-    {
-      "displayName": {
-        "zh-CN": "巨型风暴"
-      }
-    },
-    {
-      "displayName": {
-        "zh-CN": "闪电冲击"
-      }
-    },
-    {
-      "displayName": {
-        "zh-CN": "寒冷"
+        "zh-CN": "法神附体"
       },
       "description": {
-        "zh-CN": "寒冷使移动速度降低。"
+        "zh-CN": "提升最小魔法攻击力"
       }
     },
     {
       "displayName": {
-        "zh-CN": "治愈印章"
+        "zh-CN": "火剑袭"
       }
     },
     {
       "displayName": {
-        "zh-CN": "神圣印章"
+        "zh-CN": "闪电轰顶"
       }
     },
     {
       "displayName": {
-        "zh-CN": "战斗卷轴"
+        "zh-CN": "烈光闪"
       }
     },
     {
       "displayName": {
-        "zh-CN": "力量卷轴"
-      }
-    },
-    {
-      "displayName": {
-        "zh-CN": "圣诞祝福"
+        "zh-CN": "严寒"
       },
       "description": {
-        "zh-CN": "攻击力与防御力提高。"
+        "zh-CN": "因残酷的寒冷/移动速度降低"
       }
     },
     {
       "displayName": {
-        "zh-CN": "圣诞老人的治愈"
+        "zh-CN": "大师经验印章"
       },
       "description": {
-        "zh-CN": "最大生命值 +500"
+        "zh-CN": "经验值获得提升为 150%/生命值自动恢复提升为 5%"
       }
     },
     {
       "displayName": {
-        "zh-CN": "圣诞老人的守护"
+        "zh-CN": "大师神圣印章"
       },
       "description": {
-        "zh-CN": "最大魔法值 +500"
+        "zh-CN": "物品掉落提升为 150%/魔法值自动恢复提升为 5%"
       }
     },
     {
       "displayName": {
-        "zh-CN": "圣诞老人的强化"
+        "zh-CN": "幸运一击卷轴"
       },
       "description": {
-        "zh-CN": "攻击力 +30"
+        "zh-CN": "提升会心一击攻击力 20% "
       }
     },
     {
       "displayName": {
-        "zh-CN": "圣诞老人的防御"
+        "zh-CN": "卓越一击卷轴"
       },
       "description": {
-        "zh-CN": "防御力 +100"
+        "zh-CN": "提升卓越一击攻击力 20%"
       }
     },
     {
       "displayName": {
-        "zh-CN": "圣诞老人的迅捷"
+        "zh-CN": "雪之祝福"
       },
       "description": {
-        "zh-CN": "攻击速度 +15"
+        "zh-CN": "提升攻击力与防御力"
       }
     },
     {
       "displayName": {
-        "zh-CN": "圣诞老人的幸运"
+        "zh-CN": "雪之治疗"
       },
       "description": {
-        "zh-CN": "AG恢复速度 +10"
+        "zh-CN": "提升最大生命值 500"
+      }
+    },
+    {
+      "displayName": {
+        "zh-CN": "雪之保护"
+      },
+      "description": {
+        "zh-CN": "提升最大魔法值 500"
+      }
+    },
+    {
+      "displayName": {
+        "zh-CN": "雪之强化"
+      },
+      "description": {
+        "zh-CN": "攻击力  +30"
+      }
+    },
+    {
+      "displayName": {
+        "zh-CN": "雪之防御"
+      },
+      "description": {
+        "zh-CN": "防御力  +100"
+      }
+    },
+    {
+      "displayName": {
+        "zh-CN": "雪之加速"
+      },
+      "description": {
+        "zh-CN": "攻击速度  +15"
+      }
+    },
+    {
+      "displayName": {
+        "zh-CN": "雪之幸运"
+      },
+      "description": {
+        "zh-CN": "提升AG恢复速度 10"
       }
     },
     {
@@ -614,33 +712,39 @@
         "zh-CN": "观战"
       },
       "description": {
-        "zh-CN": "可进入竞技场观看决斗。"
+        "zh-CN": "可进入角斗场观战."
       }
     },
     {
       "displayName": {
-        "zh-CN": "守护符"
+        "zh-CN": "守护符咒"
       },
       "description": {
-        "zh-CN": "死亡时不受惩罚。"
+        "zh-CN": "角色死亡时无惩罚"
       }
     },
     {
       "displayName": {
-        "zh-CN": "物品保护符"
+        "zh-CN": "装备保护符咒"
       },
       "description": {
-        "zh-CN": "物品耐久度不会降低。"
+        "zh-CN": "维持装备耐久"
       }
     },
     {
       "displayName": {
-        "zh-CN": "大师晋升印章"
+        "zh-CN": "大师等级经验印章"
+      },
+      "description": {
+        "zh-CN": "经验值获得量提升为 150%"
       }
     },
     {
       "displayName": {
-        "zh-CN": "大师财富印章"
+        "zh-CN": "大师等级神圣印章"
+      },
+      "description": {
+        "zh-CN": "经验值获得量提升为 200%/物品获得概率提升为 150%"
       }
     },
     {
@@ -648,20 +752,20 @@
         "zh-CN": "角斗士的荣誉"
       },
       "description": {
-        "zh-CN": "经验值 +20%\n稀有物品掉落率提高\n仅限武尔坎努斯"
+        "zh-CN": "提升经验值 20% /可获得高级装备/仅限于囚禁之岛"
       }
     },
     {
       "displayName": {
-        "zh-CN": "力量印章"
+        "zh-CN": "强悍印章"
       },
       "description": {
-        "zh-CN": "攻击率与防御率提高。"
+        "zh-CN": "提升攻击力与防御力'"
       }
     },
     {
       "displayName": {
-        "zh-CN": "晋升"
+        "zh-CN": "升天"
       }
     },
     {
@@ -669,55 +773,55 @@
         "zh-CN": "PK惩罚"
       },
       "description": {
-        "zh-CN": "传送指令窗口锁定五分钟。"
+        "zh-CN": "5分钟内无法使用移动命令窗."
       }
     },
     {
       "displayName": {
-        "zh-CN": "你感到疲劳。"
+        "zh-CN": "体能处罚 1阶段"
       },
       "description": {
-        "zh-CN": "经验值获得 50%\n物品掉落率 50%"
+        "zh-CN": "经验值获得量 50% /物品掉落概率 50% "
       }
     },
     {
       "displayName": {
-        "zh-CN": "你已精疲力竭。"
+        "zh-CN": "体能处罚 2阶段"
       },
       "description": {
-        "zh-CN": "经验值获得 50%\n物品掉落率 0%"
+        "zh-CN": "经验值获得量 50% /物品掉落概率 0% "
       }
     },
     {
       "displayName": {
-        "zh-CN": "队伍经验值加成道具"
+        "zh-CN": "提升组队经验值物品"
       },
       "description": {
-        "zh-CN": "根据队伍人数，经验值获得最高可达 170%。"
+        "zh-CN": "根据组队人数最高提升 170% 经验值"
       }
     },
     {
       "displayName": {
-        "zh-CN": "最大AG提升光环"
+        "zh-CN": "最大AG提升 光环"
       },
       "description": {
-        "zh-CN": "提高最大AG。"
+        "zh-CN": "提升最大 AG."
       }
     },
     {
       "displayName": {
-        "zh-CN": "最大SD提升光环"
+        "zh-CN": "最大SD提升 光环"
       },
       "description": {
-        "zh-CN": "提高最大SD。"
+        "zh-CN": "提升最大 SD."
       }
     },
     {
       "displayName": {
-        "zh-CN": "最低活力"
+        "zh-CN": "最低级活力"
       },
       "description": {
-        "zh-CN": "经验值获得 100%\n物品掉落率 100%\n一段时间内精力不会减少。"
+        "zh-CN": "经验值获得量 100%/物品掉落概率 100%/一定时间内体能不会减少."
       }
     },
     {
@@ -725,7 +829,7 @@
         "zh-CN": "低级活力"
       },
       "description": {
-        "zh-CN": "经验值获得 100%\n物品掉落率 100%\n一段时间内精力不会减少。"
+        "zh-CN": "经验值获得量 100%/物品掉落概率 100%/一定时间内体能不会减少."
       }
     },
     {
@@ -733,7 +837,7 @@
         "zh-CN": "中级活力"
       },
       "description": {
-        "zh-CN": "经验值获得 100%\n物品掉落率 100%\n一段时间内精力不会减少。"
+        "zh-CN": "经验值获得量 100%/物品掉落概率 100%/一定时间内体能不会减少."
       }
     },
     {
@@ -741,57 +845,63 @@
         "zh-CN": "高级活力"
       },
       "description": {
-        "zh-CN": "经验值获得 100%\n物品掉落率 100%\n一段时间内精力不会减少。"
+        "zh-CN": "经验值获得量 100%/物品掉落概率 100%/一定时间内体能不会减少."
       }
     },
     {
       "displayName": {
-        "zh-CN": "财富印章"
-      }
-    },
-    {
-      "displayName": {
-        "zh-CN": "使用非法程序惩罚"
+        "zh-CN": "丰收印章"
       },
       "description": {
-        "zh-CN": "经验值获得 50%\n物品掉落率 0%"
+        "zh-CN": "物品掉落概率提升至 150%"
       }
     },
     {
       "displayName": {
-        "zh-CN": "治愈卷轴"
-      }
-    },
-    {
-      "displayName": {
-        "zh-CN": "无视防御"
+        "zh-CN": "盗版程序制裁"
       },
       "description": {
-        "zh-CN": "提高无视敌人防御力造成伤害的几率。"
+        "zh-CN": "经验值获得量 50% /物品掉落概率 0% "
       }
     },
     {
       "displayName": {
-        "zh-CN": "体力提升"
+        "zh-CN": "恢复卷轴"
       },
       "description": {
-        "zh-CN": "提高体力属性。"
+        "zh-CN": "生命自动恢复 +3%/HP +100"
       }
     },
     {
       "displayName": {
-        "zh-CN": "防御率提升"
+        "zh-CN": "斗神-破"
       },
       "description": {
-        "zh-CN": "提高最大防御率。"
+        "zh-CN": "无视目标防御，并提高命中率。"
       }
     },
     {
       "displayName": {
-        "zh-CN": "防御成功率降低"
+        "zh-CN": "斗神-命"
       },
       "description": {
-        "zh-CN": "降低防御成功率。"
+        "zh-CN": "提高体力值"
+      }
+    },
+    {
+      "displayName": {
+        "zh-CN": "斗神-御"
+      },
+      "description": {
+        "zh-CN": "提高防御成功率"
+      }
+    },
+    {
+      "displayName": {
+        "zh-CN": "降低防御成功率"
+      },
+      "description": {
+        "zh-CN": "降低防御成功率"
       }
     },
     {
@@ -807,60 +917,60 @@
         "zh-CN": "钢铁防御"
       },
       "description": {
-        "zh-CN": "大幅提高防御力与生命值。"
+        "zh-CN": "大幅提高防御和生命值"
       }
     },
     {
       "displayName": {
-        "zh-CN": "生命之光"
+        "zh-CN": "情绪高涨"
       },
       "description": {
-        "zh-CN": "提高最大生命值与魔法值。"
+        "zh-CN": "提高最大生命值和魔法值"
       }
     },
     {
       "displayName": {
-        "zh-CN": "生命之光"
+        "zh-CN": "情绪高涨"
       },
       "description": {
-        "zh-CN": "提高最大生命值、魔法值与AG。"
+        "zh-CN": "提高最大生命值，魔法值和AG。"
       }
     },
     {
       "displayName": {
-        "zh-CN": "流血"
+        "zh-CN": "出血"
       },
       "description": {
-        "zh-CN": "每秒损失生命值。"
+        "zh-CN": "每秒减少生命值。"
       }
     },
     {
       "displayName": {
-        "zh-CN": "魔力扩张"
+        "zh-CN": "法神附体"
       },
       "description": {
-        "zh-CN": "提高最小魔力与最大魔力。"
+        "zh-CN": "提高最小魔法攻击力与最大魔法攻击力"
       }
     },
     {
       "displayName": {
-        "zh-CN": "魔力扩张"
+        "zh-CN": "法神附体"
       },
       "description": {
-        "zh-CN": "提高最小与最大魔力\n以及幸运一击伤害几率。"
+        "zh-CN": "提高最小魔法攻击力与最大魔法攻击力，/提高会心一击几率。"
       }
     },
     {
       "displayName": {
-        "zh-CN": "守护之魂"
+        "zh-CN": "灵魂之盾"
       },
       "description": {
-        "zh-CN": "以魔法值吸收伤害，\n并提高最大魔法值。"
+        "zh-CN": "以减少魔法攻击力为代价吸收伤害，/提高最大魔法攻击力。"
       }
     },
     {
       "displayName": {
-        "zh-CN": "攻击速度降低"
+        "zh-CN": "破坏一击"
       },
       "description": {
         "zh-CN": "降低攻击速度。"
@@ -876,18 +986,18 @@
     },
     {
       "displayName": {
-        "zh-CN": "无影箭"
+        "zh-CN": "无限之箭"
       },
       "description": {
-        "zh-CN": "不消耗箭矢，\n且伤害提高。"
+        "zh-CN": "不消耗箭矢，/提高攻击力。"
       }
     },
     {
       "displayName": {
-        "zh-CN": "致盲"
+        "zh-CN": "失明"
       },
       "description": {
-        "zh-CN": "你被致盲了。\n攻击成功率降低。"
+        "zh-CN": "进入失明状态。/降低命中率。"
       }
     },
     {
@@ -895,92 +1005,95 @@
         "zh-CN": "吸血"
       },
       "description": {
-        "zh-CN": "每秒生命值被吸取并转移给对方。"
+        "zh-CN": "每秒减少生命值，并转移到施放目标。"
       }
     },
     {
       "displayName": {
-        "zh-CN": "冰冻"
+        "zh-CN": "冻结"
       },
       "description": {
-        "zh-CN": "冰冻：无法移动。"
+        "zh-CN": "进入冰冻状态，无法移动。"
       }
     },
     {
       "displayName": {
         "zh-CN": "大地束缚"
+      },
+      "description": {
+        "zh-CN": "无法移动"
       }
     },
     {
       "displayName": {
-        "zh-CN": "幸运一击伤害提升"
+        "zh-CN": "提高会心一击伤害"
       },
       "description": {
-        "zh-CN": "提高幸运一击伤害与幸运一击伤害几率。"
+        "zh-CN": "提高会心一击伤害与几率。"
       }
     },
     {
       "displayName": {
-        "zh-CN": "幸运一击伤害提升"
+        "zh-CN": "提高会心一击伤害"
       },
       "description": {
-        "zh-CN": "提高幸运一击伤害、幸运一击伤害几率\n以及卓越一击伤害几率。"
+        "zh-CN": "提高会心一击伤害与几率，/提高卓越一击几率。"
       }
     },
     {
       "displayName": {
-        "zh-CN": "狂暴术"
+        "zh-CN": "狂暴"
       },
       "description": {
-        "zh-CN": "诅咒力、魔力、攻击力与最大魔法值提高。\n防御力与最大生命值降低。"
+        "zh-CN": "提高诅咒能力与魔法攻击力，/提高攻击力与最大魔法攻击力，/降低防御力与最大生命值。"
       }
     },
     {
       "displayName": {
-        "zh-CN": "狂暴术"
+        "zh-CN": "狂暴"
       },
       "description": {
-        "zh-CN": "诅咒力、魔力、攻击力与最大魔法值提高。\n防御力与最大生命值降低。"
+        "zh-CN": "提高诅咒能力与魔法攻击力，/提高攻击力与最大魔法攻击力，/降低防御力与最大生命值。"
       }
     },
     {
       "displayName": {
-        "zh-CN": "狂暴术"
+        "zh-CN": "狂暴"
       },
       "description": {
-        "zh-CN": "诅咒力、魔力、攻击力与最大魔法值提高。\n防御力与最大生命值降低。"
+        "zh-CN": "提高诅咒能力与魔法攻击力，/提高攻击力与最大魔法攻击力，/降低防御力与最大生命值。"
       }
     },
     {
       "displayName": {
-        "zh-CN": "防御成功率提升"
+        "zh-CN": "斗神-御"
       },
       "description": {
-        "zh-CN": "提高防御成功率。"
+        "zh-CN": "提高最大防御成功率。"
       }
     },
     {
       "displayName": {
-        "zh-CN": "防御成功率提升"
+        "zh-CN": "斗神-御"
       },
       "description": {
-        "zh-CN": "提高最大防御力与防御成功率。"
+        "zh-CN": "提高最大防御成功率与防御力。"
       }
     },
     {
       "displayName": {
-        "zh-CN": "生命值提升"
+        "zh-CN": "斗神-命"
       },
       "description": {
-        "zh-CN": "提高生命值。"
+        "zh-CN": "提高体力值。"
       }
     },
     {
       "displayName": {
-        "zh-CN": "无视防御"
+        "zh-CN": "斗神-破"
       },
       "description": {
-        "zh-CN": "提高无视敌人防御的几率。\n成功时，敌人可能受到穿透护甲效果。"
+        "zh-CN": "提高无视防御的攻击率，成功攻击到目标后，有一定几率降低目标的防御力与防御成功率。"
       }
     },
     {
@@ -988,31 +1101,31 @@
         "zh-CN": "火焰"
       },
       "description": {
-        "zh-CN": "每秒因火焰损失生命值。"
+        "zh-CN": "火焰伤害，每秒降低生命值。"
       }
     },
     {
       "displayName": {
-        "zh-CN": "冰霜"
+        "zh-CN": "寒气"
       },
       "description": {
-        "zh-CN": "每秒因冰霜损失生命值。"
+        "zh-CN": "寒冰伤害，每秒降低生命值。"
       }
     },
     {
       "displayName": {
-        "zh-CN": "中毒"
+        "zh-CN": "猛毒"
       },
       "description": {
-        "zh-CN": "每秒因中毒损失生命值。"
+        "zh-CN": "猛毒伤害，每秒降低生命值。"
       }
     },
     {
       "displayName": {
-        "zh-CN": "中毒"
+        "zh-CN": "猛毒"
       },
       "description": {
-        "zh-CN": "每秒因中毒损失生命值。"
+        "zh-CN": "猛毒伤害，每秒降低生命值。"
       }
     },
     {
@@ -1025,26 +1138,26 @@
     },
     {
       "displayName": {
-        "zh-CN": "虚弱"
+        "zh-CN": "虚弱阵"
       },
       "description": {
-        "zh-CN": "降低攻击率。"
+        "zh-CN": "降低攻击力。"
       }
     },
     {
       "displayName": {
-        "zh-CN": "革新"
+        "zh-CN": "破御阵"
       },
       "description": {
-        "zh-CN": "降低防御率。"
+        "zh-CN": "降低防御力。"
       }
     },
     {
       "displayName": {
-        "zh-CN": "防御率降低"
+        "zh-CN": "鲜血攻击"
       },
       "description": {
-        "zh-CN": "降低防御率。"
+        "zh-CN": "降低防御力。"
       }
     },
     {
@@ -1052,28 +1165,28 @@
         "zh-CN": "钢铁防御"
       },
       "description": {
-        "zh-CN": "大幅提高防御率与生命值。"
+        "zh-CN": "大幅降低防御力与生命值。"
       }
     },
     {
       "displayName": {
-        "zh-CN": "血之嚎叫"
+        "zh-CN": "鲜血咆哮"
       },
       "description": {
-        "zh-CN": "每秒损失生命值。"
+        "zh-CN": "技能成功时，一定几率产生出血效果。"
       }
     },
     {
       "displayName": {
-        "zh-CN": "血之嚎叫"
+        "zh-CN": "鲜血咆哮"
       },
       "description": {
-        "zh-CN": "每秒损失生命值。"
+        "zh-CN": "技能成功时，一定几率产生出血效果。"
       }
     },
     {
       "displayName": {
-        "zh-CN": "穿透护甲"
+        "zh-CN": "穿刺"
       },
       "description": {
         "zh-CN": "降低防御力与防御成功率。"
