@@ -85,16 +85,27 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          $upstream = (gh api "repos/${env:UPSTREAM_REPO}/releases" --jq '.[].tag_name' |
-            Where-Object { $_ -match '^v\d+\.\d+\.\d+$' } |
-            Sort-Object { [version]($_ -replace '^v','') } -Descending |
-            Select-Object -First 1)
+          # Pick the newest officially published upstream vX.Y.Z release. Do not use
+          # GitHub's releases/latest shortcut: the Data package must come from the
+          # same release whose source is cloned below. --paginate avoids a long run of
+          # data-* releases pushing the v* releases off the first API page.
+          $releaseRows = @(gh api --paginate "repos/${env:UPSTREAM_REPO}/releases" --jq '.[] | [.tag_name, (.prerelease|tostring), (.draft|tostring)] | @tsv')
+          if ($LASTEXITCODE -ne 0) {
+            throw "Failed to list upstream releases."
+          }
+          $upstream = ($releaseRows | ForEach-Object {
+            $parts = $_ -split "`t"
+            if ($parts.Count -ge 3 -and $parts[0] -match '^v\d+\.\d+\.\d+$' -and $parts[1] -eq 'false' -and $parts[2] -eq 'false') {
+              $parts[0]
+            }
+          } | Sort-Object { [version]($_ -replace '^v','') } -Descending | Select-Object -First 1)
           if (-not $upstream) {
-            throw "No upstream vX.Y.Z release found via GitHub API."
+            throw "No published upstream vX.Y.Z release found via GitHub API."
           }
 
-          # Carry the matching Data/ archive information from the upstream release notes.
-          # Upstream writes it as "## Compatible game data" with a data-* release link.
+          # Carry the matching Data/ archive information from the selected upstream release.
+          # Never read releases/latest here: the Data package must match the exact source
+          # tag cloned below. Upstream writes "## Compatible game data" with a data-* link.
           # gh --jq emits one string per line; join so -match populates $Matches.
           $releaseBody = (gh api "repos/${env:UPSTREAM_REPO}/releases/tags/$upstream" --jq '.body // ""') -join "`n"
           if ($LASTEXITCODE -ne 0) {

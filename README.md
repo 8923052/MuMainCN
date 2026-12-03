@@ -83,13 +83,6 @@ v1.50.0-zhcn-202612030935-2
 
 旧 Release 不会被删除或覆盖。Release 说明会记录上游版本与源码 commit。
 
-## 为什么不需要同步上游
+上游版本从 release 列表中筛选正式发布的 `vX.Y.Z`（排除 prerelease / draft），不使用 `releases/latest` 快捷接口；Data 包信息严格从该版本 release notes 读取，与本次检出的源码 tag 一一对应。
 
-源码版本由每次构建时的上游 tag 决定，因此：
 
-- 不需要 merge upstream；
-- 不需要保存上游 workflow；
-- 不会产生上游 tracked 文件冲突；
-- 本仓库只维护自己的汉化资产与构建脚本。
-
-客户端本体仍需用户已安装对应的上游客户端 Data/fonts 资源；本包是中文补丁，不是 no-data 全量包。
