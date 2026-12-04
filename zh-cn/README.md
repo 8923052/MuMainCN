@@ -114,6 +114,11 @@ python zh-cn/tools/validate_zhcn.py --corpus ../mu-zhcn-localization   # 对着�
 还有多少文本没翻译。结果写成 `zh-cn/audit/上游校验报告.md`；
 前两项或 S6 有差异时返回非 0，可作为 CI 的构建前置门禁。
 
+输出编码：脚本在 `main()` 里把 stdout/stderr 重配成 UTF-8。CI 的步骤输出是管道，Python
+会退回 ANSI 代码页（Windows runner 上是 cp1252），`print()` 中文直接抛 `UnicodeEncodeError`
+把构建打挂；workflow 顶层同时设了 `PYTHONUTF8=1` / `PYTHONIOENCODING=utf-8` 兜底。
+本地想复现这种情况：`PYTHONIOENCODING=cp1252 python zh-cn/tools/validate_zhcn.py`。
+
 注入：
 
 ```bash

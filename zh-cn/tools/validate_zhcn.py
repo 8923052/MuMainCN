@@ -273,7 +273,22 @@ def update_snapshot(data_root: Path, snapshot_root: Path) -> int:
     return 0
 
 
+def use_utf8_console() -> None:
+    """Make the summary lines survive a non-UTF-8 console.
+
+    In CI (and inside pwsh) stdout is a pipe, so Python falls back to the ANSI code
+    page (cp1252 on the Windows runners) and ``print()`` of any Chinese character
+    raises UnicodeEncodeError. That crashed the validation step and failed the build.
+    """
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except (AttributeError, ValueError):  # 3.6 或已被重定向成非 TextIOWrapper
+            pass
+
+
 def main() -> int:
+    use_utf8_console()
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--data", default="zh-cn/upstream/Data", help="上游 Data 目录（默认用仓库内快照）")
     parser.add_argument("--patch-dir", default="zh-cn/Data")

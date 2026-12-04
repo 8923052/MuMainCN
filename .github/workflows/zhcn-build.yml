@@ -37,6 +37,10 @@ env:
   GIT_CONFIG_VALUE_0: main
   GIT_CONFIG_KEY_1: advice.detachedHead
   GIT_CONFIG_VALUE_1: 'false'
+  # Python steps log Chinese text. Step stdout is a pipe, so without this Python falls
+  # back to the ANSI code page (cp1252) and print() raises UnicodeEncodeError.
+  PYTHONUTF8: '1'
+  PYTHONIOENCODING: utf-8
 
 jobs:
   build:
