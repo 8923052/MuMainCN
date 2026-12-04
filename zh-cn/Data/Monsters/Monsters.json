@@ -7,27 +7,18 @@
       "numbers[0].number": 0,
       "name": {
         "zh-CN": "牛怪"
-      },
-      "_paths": {
-        "name": "斗牛士"
       }
     },
     {
       "numbers[0].number": 1,
       "name": {
         "zh-CN": "猎犬怪"
-      },
-      "_paths": {
-        "name": "猎犬"
       }
     },
     {
       "numbers[0].number": 2,
       "name": {
         "zh-CN": "幼龙"
-      },
-      "_paths": {
-        "name": "幼龙"
       }
     },
     {
@@ -40,9 +31,6 @@
       "numbers[0].number": 4,
       "name": {
         "zh-CN": "蛮牛怪"
-      },
-      "_paths": {
-        "name": "精英斗牛士"
       }
     },
     {
@@ -55,9 +43,6 @@
       "numbers[0].number": 6,
       "name": {
         "zh-CN": "黑巫师"
-      },
-      "_paths": {
-        "name": "巫妖"
       }
     },
     {
@@ -82,9 +67,6 @@
       "numbers[0].number": 10,
       "name": {
         "zh-CN": "暗黑骑士"
-      },
-      "_paths": {
-        "name": "黑暗骑士"
       }
     },
     {
@@ -103,27 +85,18 @@
       "numbers[0].number": 14,
       "name": {
         "zh-CN": "骷髅兵"
-      },
-      "_paths": {
-        "name": "骷髅"
       }
     },
     {
       "numbers[0].number": 15,
       "name": {
         "zh-CN": "骷髅弓箭手"
-      },
-      "_paths": {
-        "name": "骷髅弓箭手"
       }
     },
     {
       "numbers[0].number": 16,
       "name": {
         "zh-CN": "骷髅战士"
-      },
-      "_paths": {
-        "name": "骷髅战士长"
       }
     },
     {
@@ -136,9 +109,6 @@
       "numbers[0].number": 18,
       "name": {
         "zh-CN": "魔鬼戈登"
-      },
-      "_paths": {
-        "name": "戈耳工"
       }
     },
     {
@@ -187,9 +157,6 @@
       "numbers[0].number": 26,
       "name": {
         "zh-CN": "小哥布林"
-      },
-      "_paths": {
-        "name": "哥布林"
       }
     },
     {
@@ -232,18 +199,12 @@
       "numbers[0].number": 33,
       "name": {
         "zh-CN": "大哥布林"
-      },
-      "_paths": {
-        "name": "精英哥布林"
       }
     },
     {
       "numbers[0].number": 34,
       "name": {
         "zh-CN": "诅咒巫师"
-      },
-      "_paths": {
-        "name": "诅咒法师"
       }
     },
     {
@@ -256,27 +217,18 @@
       "numbers[0].number": 36,
       "name": {
         "zh-CN": "鬼魂"
-      },
-      "_paths": {
-        "name": "影子"
       }
     },
     {
       "numbers[0].number": 37,
       "name": {
         "zh-CN": "恶魔"
-      },
-      "_paths": {
-        "name": "恶魔"
       }
     },
     {
       "numbers[0].number": 38,
       "name": {
         "zh-CN": "魔王巴洛克"
-      },
-      "_paths": {
-        "name": "炎魔"
       }
     },
     {
@@ -307,45 +259,30 @@
       "numbers[0].number": 44,
       "name": {
         "zh-CN": "火龙王"
-      },
-      "_paths": {
-        "name": "龙"
       }
     },
     {
       "numbers[0].number": 45,
       "name": {
         "zh-CN": "小巴哈姆特"
-      },
-      "_paths": {
-        "name": "巴哈姆特"
       }
     },
     {
       "numbers[0].number": 46,
       "name": {
         "zh-CN": "死亡美人鱼"
-      },
-      "_paths": {
-        "name": "维帕"
       }
     },
     {
       "numbers[0].number": 47,
       "name": {
         "zh-CN": "蓝翼海怪"
-      },
-      "_paths": {
-        "name": "女武神"
       }
     },
     {
       "numbers[0].number": 48,
       "name": {
         "zh-CN": "巫师王"
-      },
-      "_paths": {
-        "name": "蜥蜴王"
       }
     },
     {
@@ -382,54 +319,36 @@
       "numbers[0].number": 54,
       "name": {
         "zh-CN": "黄金斗士"
-      },
-      "_paths": {
-        "name": "黄金士兵"
       }
     },
     {
       "numbers[0].number": 55,
       "name": {
         "zh-CN": "骷髅王"
-      },
-      "_paths": {
-        "name": "死亡之王"
       }
     },
     {
       "numbers[0].number": 56,
       "name": {
         "zh-CN": "强化骷髅兵"
-      },
-      "_paths": {
-        "name": "死亡之骨"
       }
     },
     {
       "numbers[0].number": 57,
       "name": {
         "zh-CN": "铁轮战士"
-      },
-      "_paths": {
-        "name": "铁轮"
       }
     },
     {
       "numbers[0].number": 58,
       "name": {
         "zh-CN": "破坏骑士"
-      },
-      "_paths": {
-        "name": "坦塔罗斯"
       }
     },
     {
       "numbers[0].number": 59,
       "name": {
         "zh-CN": "魔王扎坎"
-      },
-      "_paths": {
-        "name": "再坎"
       }
     },
     {
@@ -442,18 +361,12 @@
       "numbers[0].number": 61,
       "name": {
         "zh-CN": "黑炎魔"
-      },
-      "_paths": {
-        "name": "光束骑士"
       }
     },
     {
       "numbers[0].number": 62,
       "name": {
         "zh-CN": "铁脊怪"
-      },
-      "_paths": {
-        "name": "变异体"
       }
     },
     {
@@ -466,27 +379,18 @@
       "numbers[0].number": 64,
       "name": {
         "zh-CN": "假面弓手"
-      },
-      "_paths": {
-        "name": "食人魔弓箭手"
       }
     },
     {
       "numbers[0].number": 65,
       "name": {
         "zh-CN": "假面武士"
-      },
-      "_paths": {
-        "name": "精英食人魔"
       }
     },
     {
       "numbers[0].number": 66,
       "name": {
         "zh-CN": "诅咒之王"
-      },
-      "_paths": {
-        "name": "诅咒之王"
       }
     },
     {
@@ -517,9 +421,6 @@
       "numbers[0].number": 71,
       "name": {
         "zh-CN": "恶灵"
-      },
-      "_paths": {
-        "name": "巨型甲壳"
       }
     },
     {
@@ -532,18 +433,12 @@
       "numbers[0].number": 73,
       "name": {
         "zh-CN": "蓝魔龙"
-      },
-      "_paths": {
-        "name": "德拉坎"
       }
     },
     {
       "numbers[0].number": 74,
       "name": {
         "zh-CN": "恶灵王"
-      },
-      "_paths": {
-        "name": "阿尔法甲壳"
       }
     },
     {
@@ -556,9 +451,6 @@
       "numbers[0].number": 76,
       "name": {
         "zh-CN": "天魔菲尼斯"
-      },
-      "_paths": {
-        "name": "凤凰黑暗盾"
       }
     },
     {
@@ -571,18 +463,12 @@
       "numbers[0].number": 78,
       "name": {
         "zh-CN": "黄金哥布林"
-      },
-      "_paths": {
-        "name": "黄金哥布林"
       }
     },
     {
       "numbers[0].number": 79,
       "name": {
         "zh-CN": "黄金火龙王"
-      },
-      "_paths": {
-        "name": "黄金德肯"
       }
     },
     {
@@ -625,9 +511,6 @@
       "numbers[0].number": 102,
       "name": {
         "zh-CN": "火"
-      },
-      "_paths": {
-        "name": "火"
       }
     },
     {
@@ -694,9 +577,6 @@
       "numbers[0].number": 145,
       "name": {
         "zh-CN": "狂武士"
-      },
-      "_paths": {
-        "name": "死亡百夫长"
       }
     },
     {
@@ -739,54 +619,36 @@
       "numbers[0].number": 152,
       "name": {
         "zh-CN": "%s的卡利玛之门"
-      },
-      "_paths": {
-        "name": "卡利玛之门 1"
       }
     },
     {
       "numbers[0].number": 153,
       "name": {
         "zh-CN": "%s的卡利玛之门"
-      },
-      "_paths": {
-        "name": "卡利玛之门 2"
       }
     },
     {
       "numbers[0].number": 154,
       "name": {
         "zh-CN": "%s的卡利玛之门"
-      },
-      "_paths": {
-        "name": "卡利玛之门 3"
       }
     },
     {
       "numbers[0].number": 155,
       "name": {
         "zh-CN": "%s的卡利玛之门"
-      },
-      "_paths": {
-        "name": "卡利玛之门 4"
       }
     },
     {
       "numbers[0].number": 156,
       "name": {
         "zh-CN": "%s的卡利玛之门"
-      },
-      "_paths": {
-        "name": "卡利玛之门 5"
       }
     },
     {
       "numbers[0].number": 157,
       "name": {
         "zh-CN": "%s的卡利玛之门"
-      },
-      "_paths": {
-        "name": "卡利玛之门 6"
       }
     },
     {
@@ -799,9 +661,6 @@
       "numbers[0].number": 160,
       "name": {
         "zh-CN": "暗黑傀儡"
-      },
-      "_paths": {
-        "name": "嘶吼者"
       }
     },
     {
@@ -814,108 +673,72 @@
       "numbers[0].number": 162,
       "name": {
         "zh-CN": "赤色要塞1"
-      },
-      "_paths": {
-        "name": "混沌城堡 1"
       }
     },
     {
       "numbers[0].number": 163,
       "name": {
         "zh-CN": "赤色要塞2"
-      },
-      "_paths": {
-        "name": "混沌城堡 2"
       }
     },
     {
       "numbers[0].number": 164,
       "name": {
         "zh-CN": "赤色要塞3"
-      },
-      "_paths": {
-        "name": "混沌城堡 3"
       }
     },
     {
       "numbers[0].number": 165,
       "name": {
         "zh-CN": "赤色要塞4"
-      },
-      "_paths": {
-        "name": "混沌城堡 4"
       }
     },
     {
       "numbers[0].number": 166,
       "name": {
         "zh-CN": "赤色要塞5"
-      },
-      "_paths": {
-        "name": "混沌城堡 5"
       }
     },
     {
       "numbers[0].number": 167,
       "name": {
         "zh-CN": "赤色要塞6"
-      },
-      "_paths": {
-        "name": "混沌城堡 6"
       }
     },
     {
       "numbers[0].number": 168,
       "name": {
         "zh-CN": "赤色要塞7"
-      },
-      "_paths": {
-        "name": "混沌城堡 7"
       }
     },
     {
       "numbers[0].number": 169,
       "name": {
         "zh-CN": "赤色要塞8"
-      },
-      "_paths": {
-        "name": "混沌城堡 8"
       }
     },
     {
       "numbers[0].number": 170,
       "name": {
         "zh-CN": "赤色要塞9"
-      },
-      "_paths": {
-        "name": "混沌城堡 9"
       }
     },
     {
       "numbers[0].number": 171,
       "name": {
         "zh-CN": "赤色要塞10"
-      },
-      "_paths": {
-        "name": "混沌城堡 10"
       }
     },
     {
       "numbers[0].number": 172,
       "name": {
         "zh-CN": "赤色要塞11"
-      },
-      "_paths": {
-        "name": "混沌城堡 11"
       }
     },
     {
       "numbers[0].number": 173,
       "name": {
         "zh-CN": "赤色要塞12"
-      },
-      "_paths": {
-        "name": "混沌城堡 12"
       }
     },
     {
@@ -976,9 +799,6 @@
       "numbers[0].number": 217,
       "name": {
         "zh-CN": "皇冠开关2"
-      },
-      "_paths": {
-        "name": "王冠开关2"
       }
     },
     {
@@ -997,9 +817,6 @@
       "numbers[0].number": 220,
       "name": {
         "zh-CN": "门卫"
-      },
-      "_paths": {
-        "name": "守卫"
       }
     },
     {
@@ -1036,18 +853,12 @@
       "numbers[0].number": 229,
       "name": {
         "zh-CN": "警卫队长摩伦"
-      },
-      "_paths": {
-        "name": "马龙"
       }
     },
     {
       "numbers[0].number": 230,
       "name": {
         "zh-CN": "流浪商人阿莱斯"
-      },
-      "_paths": {
-        "name": "流浪商人亚历克斯"
       }
     },
     {
@@ -1084,9 +895,6 @@
       "numbers[0].number": 236,
       "name": {
         "zh-CN": "弓箭手洛斯"
-      },
-      "_paths": {
-        "name": "黄金弓箭手"
       }
     },
     {
@@ -1156,18 +964,12 @@
       "numbers[0].number": 247,
       "name": {
         "zh-CN": "守卫"
-      },
-      "_paths": {
-        "name": "卫兵"
       }
     },
     {
       "numbers[0].number": 248,
       "name": {
         "zh-CN": "流浪商人马丁"
-      },
-      "_paths": {
-        "name": "流浪商人马丁"
       }
     },
     {
@@ -1204,27 +1006,18 @@
       "numbers[0].number": 256,
       "name": {
         "zh-CN": "塞尔维斯"
-      },
-      "_paths": {
-        "name": "拉哈普"
       }
     },
     {
       "numbers[0].number": 257,
       "name": {
         "zh-CN": "幻影导师"
-      },
-      "_paths": {
-        "name": "暗影幻影士兵"
       }
     },
     {
       "numbers[0].number": 258,
       "name": {
         "zh-CN": "鲁克导师"
-      },
-      "_paths": {
-        "name": "助手卢克"
       }
     },
     {
@@ -1255,9 +1048,6 @@
       "numbers[0].number": 283,
       "name": {
         "zh-CN": "守护石像"
-      },
-      "_paths": {
-        "name": "守护雕像"
       }
     },
     {
@@ -1306,18 +1096,12 @@
       "numbers[0].number": 293,
       "name": {
         "zh-CN": "毒巨魔"
-      },
-      "_paths": {
-        "name": "毒石像鬼"
       }
     },
     {
       "numbers[0].number": 294,
       "name": {
         "zh-CN": "巨斧战士"
-      },
-      "_paths": {
-        "name": "斧战士"
       }
     },
     {
@@ -1330,9 +1114,6 @@
       "numbers[0].number": 296,
       "name": {
         "zh-CN": "怪物7"
-      },
-      "_paths": {
-        "name": "怪物7"
       }
     },
     {
@@ -1345,9 +1126,6 @@
       "numbers[0].number": 301,
       "name": {
         "zh-CN": "英雄恶灵王"
-      },
-      "_paths": {
-        "name": "欧米伽之翼"
       }
     },
     {
@@ -1372,9 +1150,6 @@
       "numbers[0].number": 305,
       "name": {
         "zh-CN": "丛林生命体"
-      },
-      "_paths": {
-        "name": "蓝色石像鬼"
       }
     },
     {
@@ -1405,9 +1180,6 @@
       "numbers[0].number": 310,
       "name": {
         "zh-CN": "刺锤侦察兵"
-      },
-      "_paths": {
-        "name": "锤子侦察兵"
       }
     },
     {
@@ -1426,18 +1198,12 @@
       "numbers[0].number": 313,
       "name": {
         "zh-CN": "暗黑血狼人"
-      },
-      "_paths": {
-        "name": "狼人"
       }
     },
     {
       "numbers[0].number": 314,
       "name": {
         "zh-CN": "英雄侦察兵"
-      },
-      "_paths": {
-        "name": "侦察兵（英雄）"
       }
     },
     {
@@ -1450,18 +1216,12 @@
       "numbers[0].number": 316,
       "name": {
         "zh-CN": "暗黑防御者"
-      },
-      "_paths": {
-        "name": "巴尔拉姆"
       }
     },
     {
       "numbers[0].number": 317,
       "name": {
         "zh-CN": "暗黑扫荡者"
-      },
-      "_paths": {
-        "name": "索拉姆"
       }
     },
     {
@@ -1474,9 +1234,6 @@
       "numbers[0].number": 345,
       "name": {
         "zh-CN": "暗黑咒术师"
-      },
-      "_paths": {
-        "name": "死亡幽灵"
       }
     },
     {
@@ -1513,9 +1270,6 @@
       "numbers[0].number": 353,
       "name": {
         "zh-CN": "半兽人"
-      },
-      "_paths": {
-        "name": "萨提罗斯"
       }
     },
     {
@@ -1552,9 +1306,6 @@
       "numbers[0].number": 359,
       "name": {
         "zh-CN": "毒步妖"
-      },
-      "_paths": {
-        "name": "双尾"
       }
     },
     {
@@ -1621,45 +1372,30 @@
       "numbers[0].number": 371,
       "name": {
         "zh-CN": "雷奥导师"
-      },
-      "_paths": {
-        "name": "助手里奥"
       }
     },
     {
       "numbers[0].number": 372,
       "name": {
         "zh-CN": "艾利特骷髅勇士"
-      },
-      "_paths": {
-        "name": "精英骷髅士兵"
       }
     },
     {
       "numbers[0].number": 373,
       "name": {
         "zh-CN": "杰克登"
-      },
-      "_paths": {
-        "name": "南瓜灯"
       }
     },
     {
       "numbers[0].number": 374,
       "name": {
         "zh-CN": "圣诞老人"
-      },
-      "_paths": {
-        "name": "圣诞老人"
       }
     },
     {
       "numbers[0].number": 375,
       "name": {
         "zh-CN": "玛雅使者"
-      },
-      "_paths": {
-        "name": "混沌卡大师"
       }
     },
     {
@@ -1678,9 +1414,6 @@
       "numbers[0].number": 378,
       "name": {
         "zh-CN": "GameMaster"
-      },
-      "_paths": {
-        "name": "游戏管理员"
       }
     },
     {
@@ -1693,9 +1426,6 @@
       "numbers[0].number": 380,
       "name": {
         "zh-CN": "石像"
-      },
-      "_paths": {
-        "name": "石像"
       }
     },
     {
@@ -1750,18 +1480,12 @@
       "numbers[0].number": 404,
       "name": {
         "zh-CN": "奇迹联军"
-      },
-      "_paths": {
-        "name": "MU 同盟"
       }
     },
     {
       "numbers[0].number": 405,
       "name": {
         "zh-CN": "幻影教团"
-      },
-      "_paths": {
-        "name": "幻象巫师"
       }
     },
     {
@@ -1790,7 +1514,6 @@
         "zh-CN": "休息处守卫"
       },
       "_paths": {
-        "name": "守卫",
         "onTalk[1].dialog.title": "守卫",
         "onTalk[1].dialog.lines[0]": "嗯，你是谁？我很困惑。你得到巴尔加斯的认可了吗？",
         "onTalk[1].dialog.lines[1]": "卢加德的十二使徒正在帮忙，他们蒙蔽了通往巴尔加斯安息之地路上的守卫。",
@@ -1831,9 +1554,6 @@
       "numbers[0].number": 414,
       "name": {
         "zh-CN": "艾伦导师"
-      },
-      "_paths": {
-        "name": "助手艾伦"
       }
     },
     {
@@ -1858,9 +1578,6 @@
       "numbers[0].number": 418,
       "name": {
         "zh-CN": "怪异的兔子"
-      },
-      "_paths": {
-        "name": "奇怪的兔子"
       }
     },
     {
@@ -1873,9 +1590,6 @@
       "numbers[0].number": 420,
       "name": {
         "zh-CN": "狼人"
-      },
-      "_paths": {
-        "name": "狼人"
       }
     },
     {
@@ -1960,9 +1674,6 @@
       "numbers[0].number": 447,
       "name": {
         "zh-CN": "闪电巨人"
-      },
-      "_paths": {
-        "name": "雷霆纳平"
       }
     },
     {
@@ -2029,9 +1740,6 @@
       "numbers[0].number": 458,
       "name": {
         "zh-CN": "冰铁剑魂"
-      },
-      "_paths": {
-        "name": "铁骑士"
       }
     },
     {
@@ -2068,9 +1776,6 @@
       "numbers[0].number": 464,
       "name": {
         "zh-CN": "初行者导师"
-      },
-      "_paths": {
-        "name": "重置助手"
       }
     },
     {
@@ -2215,9 +1920,6 @@
       "numbers[0].number": 492,
       "name": {
         "zh-CN": "摩斯"
-      },
-      "_paths": {
-        "name": "苔藓"
       }
     },
     {
@@ -2284,9 +1986,6 @@
       "numbers[0].number": 503,
       "name": {
         "zh-CN": "变身熊猫"
-      },
-      "_paths": {
-        "name": "变身熊猫"
       }
     },
     {
@@ -2299,9 +1998,6 @@
       "numbers[0].number": 505,
       "name": {
         "zh-CN": "凯文的辅佐官"
-      },
-      "_paths": {
-        "name": "杰林特"
       }
     },
     {
@@ -2464,54 +2160,36 @@
       "numbers[0].number": 534,
       "name": {
         "zh-CN": "生魂弓箭手"
-      },
-      "_paths": {
-        "name": "幻影精灵"
       }
     },
     {
       "numbers[0].number": 535,
       "name": {
         "zh-CN": "生魂剑士"
-      },
-      "_paths": {
-        "name": "幻影骑士"
       }
     },
     {
       "numbers[0].number": 536,
       "name": {
         "zh-CN": "生魂魔法师"
-      },
-      "_paths": {
-        "name": "幻影魔法师"
       }
     },
     {
       "numbers[0].number": 537,
       "name": {
         "zh-CN": "生魂魔剑士"
-      },
-      "_paths": {
-        "name": "幻影魔剑士"
       }
     },
     {
       "numbers[0].number": 538,
       "name": {
         "zh-CN": "生魂圣导师"
-      },
-      "_paths": {
-        "name": "幻影黑暗领主"
       }
     },
     {
       "numbers[0].number": 539,
       "name": {
         "zh-CN": "生魂召唤术师"
-      },
-      "_paths": {
-        "name": "幻影召唤师"
       }
     },
     {

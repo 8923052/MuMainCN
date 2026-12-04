@@ -218,6 +218,21 @@ jobs:
           key: zhcn-vcpkg-windows-x64-${{ steps.vcpkg.outputs.identity }}-${{ steps.upstream.outputs.upstream }}
           restore-keys: zhcn-vcpkg-windows-x64-
 
+      # 结构漂移门禁：在干净的上游树上试注入，补丁节点落不到目标、或出现只有 zh-CN
+      # 没有 en 的节点就直接失败，避免把坏数据打进发布包。S6 术语比对需要语料库，
+      # CI 里没有，自动跳过。
+      - name: Validate Chinese data patch
+        shell: pwsh
+        run: |
+          python "${env:GITHUB_WORKSPACE}/zh-cn/tools/validate_zhcn.py" `
+            --data "${env:SOURCE_DIR}/src/bin/Data" `
+            --patch-dir "${env:PATCH_DIR}" `
+            --report "${{ runner.temp }}/zhcn-validate.md"
+          if ($LASTEXITCODE -ne 0) {
+            Get-Content "${{ runner.temp }}/zhcn-validate.md" -Encoding utf8
+            throw "Chinese data patch validation failed."
+          }
+
       # Writes zh-CN fields into the temporary upstream tree. Uses --overwrite because
       # the upstream data ships older zh-CN values; the audited patch is authoritative.
       - name: Inject Chinese data texts

@@ -90,7 +90,29 @@ done
 ```bash
 python zh-cn/tools/gen_patch.py --corpus <mu-zhcn-localization 目录>
 python zh-cn/tools/gen_data_patch.py
+python zh-cn/tools/gen_skill_names.py --corpus <mu-zhcn-localization 目录>   # 技能名按 id 取语料，避免词典串名
 ```
+
+## 上游数据快照与校验
+
+`zh-cn/upstream/Data` 是上游 **最新发行版 tag** 里 `src/bin/Data` 中**可汉化的那部分**
+（只有 `*.json`，约 3.3 MB；纹理、模型、音效、`Data/Local/Eng/*.bmd` 都不入库）。
+必须按 tag 抽取而不是按分支：我们发布的是发行版构建，分支上的数据结构随时会变。
+
+```bash
+python zh-cn/tools/extract_upstream.py                       # 检出最新 v* tag 抽取，抽完自动恢复原分支
+python zh-cn/tools/extract_upstream.py --tag v1.50.0         # 指定 tag
+python zh-cn/tools/validate_zhcn.py --corpus ../mu-zhcn-localization   # 对着快照校验
+```
+
+`extract_upstream.py` 会先确认上游工作树干净，`git checkout --detach <tag>` 后复制
+`src/bin/Data/**/*.json`，写入 `zh-cn/upstream/VERSION.json`（tag / commit / 日期 / 文件数），
+**最后无论成败都会切回原来的分支**（默认 `main`）。
+
+校验项：补丁节点是否都能落到上游（上游改结构会在这里暴露）、注入后是否出现只有 `zh-CN`
+没有 `en` 的节点、物品名与 S6 `item.txt` 是否逐条一致、模板变量与汉字之间是否留空格、
+还有多少文本没翻译。结果写成 `zh-cn/audit/上游校验报告.md`；
+前两项或 S6 有差异时返回非 0，可作为 CI 的构建前置门禁。
 
 注入：
 
@@ -100,7 +122,9 @@ python zh-cn/inject_zhcn.py --overwrite # 连已有的 zh-CN 一起覆盖
 python zh-cn/inject_zhcn.py --dry-run   # 只看统计
 ```
 
-脚本是幂等的，重复执行结果一致。本地调试时默认保留已有的 `zh-CN`；但上游 `src/bin/Data` 自带一套较旧的 zh-CN，所以 **CI 构建必须带 `--overwrite`**（见 `.github/workflows/zhcn-build.yml`），让审计过的 `zh-cn/Data` 成为构建和补丁包的唯一中文来源。注入器也会为上游缺失的文本节点（如部分 Buff 的 `description`）补建容器，再写入 zh-CN。
+脚本是幂等的，重复执行结果一致。本地调试时默认保留已有的 `zh-CN`；但上游 `src/bin/Data` 自带一套较旧的 zh-CN，所以 **CI 构建必须带 `--overwrite`**（见 `.github/workflows/zhcn-build.yml`），让审计过的 `zh-cn/Data` 成为构建和补丁包的唯一中文来源。补丁只能填写上游已存在的文本节点；上游缺省的可选节点（如部分 Buff 的 `description`）不要补建，否则新节点没有 `en` 字段，客户端会拒绝加载。
+
+补丁里不要用 `_paths.name` 去覆盖镜像的 `name.zh-CN`：物品/怪物名由 `gen_patch.py` 按官方语料（S6）写入，`_paths` 在注入时排在后、会静默盖掉语料名。`tools/gen_data_patch.py` 现已内置保护（目标条目已有 `name.zh-CN` 时不再输出 `name` 覆盖），手工编辑补丁时同样适用。
 
 **注意：注入会改 `src/bin/Data/` 下的文件，让工作树变脏。** 这是构建中间态，不要提交：
 

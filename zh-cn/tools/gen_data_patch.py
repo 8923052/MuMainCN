@@ -39,11 +39,15 @@ def resolve_key(item: dict, field: str):
 
 
 def collect(node, path, found):
-    """Collect (relative path, en) for every text node that has an en and no zh-CN."""
+    """Collect (relative path, en) for every text node that has an en.
+
+    Nodes that already carry a zh-CN are collected too: the upstream data ships its own
+    (sometimes wrong) Chinese, and the audited dictionary has to win over it — the CI
+    injection runs with --overwrite for the same reason.
+    """
     if isinstance(node, dict):
         if isinstance(node.get("en"), str):
-            if not node.get("zh-CN"):
-                found.append((path, node["en"]))
+            found.append((path, node["en"]))
             return
         for key, value in node.items():
             collect(value, f"{path}.{key}" if path else key, found)
@@ -90,19 +94,31 @@ def build(doc, rel, dictionary, out_root, used):
                 marker = entry.get(key_field)
                 if marker in merged:
                     prior = merged[marker]
-                    prior.setdefault("_paths", {}).update(entry.get("_paths", {}))
+                    # gen_patch.py already wrote the display name from the official
+                    # corpus; a dictionary name here would be injected later and win,
+                    # silently replacing the corpus term. Keep the corpus name.
+                    if prior.get("name") and prior["name"].get("zh-CN"):
+                        entry.get("_paths", {}).pop("name", None)
+                        if not entry.get("_paths"):
+                            entry.pop("_paths", None)
+                    if entry.get("_paths"):
+                        prior.setdefault("_paths", {}).update(entry["_paths"])
                 else:
                     merged[marker] = entry
             existing[array_name] = list(merged.values())
             out.write_text(json.dumps(existing, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
-    # Texts outside those arrays (dictionaries such as Buffs.texts) mirror their shape.
+    # Texts outside those arrays (dictionaries such as Tooltip.texts) mirror their shape.
+    # Arrays that no anchor declares are skipped on purpose: their texts can only be
+    # addressed by index, and an index patch silently shifts when upstream inserts an
+    # entry — Buffs.json and Skills.json have their own generators.
     found: list[tuple[str, str]] = []
     for key, value in doc.items():
-        if key in ANCHORS or key == "formatVersion":
+        if key in ANCHORS or key == "formatVersion" or isinstance(value, list):
             continue
         collect(value, key, found)
     paths = {path: dictionary[en] for path, en in found if en in dictionary}
+    used.update(en for _, en in found if en in dictionary)
     if paths:
         out = out_root / rel
         out.parent.mkdir(parents=True, exist_ok=True)

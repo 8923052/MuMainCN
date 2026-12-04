@@ -1,0 +1,8 @@
+{
+  "source": "src/bin/Data",
+  "tag": "v1.51.0",
+  "commit": "87d5465d3fffad44f4e4448d0df014809019803d",
+  "commitDate": "2026-12-02 22:21:57 +0800",
+  "note": "只抽取可汉化的 *.json（注入目标）；纹理/模型/音效与 Data/Local/Eng/*.bmd 不入库。",
+  "files": 139
+}

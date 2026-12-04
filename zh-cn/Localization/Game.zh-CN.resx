@@ -205,22 +205,22 @@
     <value>生命: %d</value>
   </data>
   <data name="Durability: [%d/%d]" xml:space="preserve">
-    <value>耐久：[%d/%d]</value>
+    <value>耐久度：[%d/%d]</value>
   </data>
   <data name="Strength Requirement: %d" xml:space="preserve">
-    <value>需求力量: %d</value>
+    <value>力量要求: %d</value>
   </data>
   <data name="(lacking %d)" xml:space="preserve">
     <value>（还差 %d）</value>
   </data>
   <data name="Agility Requirement: %d" xml:space="preserve">
-    <value>需求敏捷: %d</value>
+    <value>敏捷要求: %d</value>
   </data>
   <data name="Minimum Level Requirement: %d" xml:space="preserve">
-    <value>需求等级: %d</value>
+    <value>等级要求: %d</value>
   </data>
   <data name="Energy Requirement: %d" xml:space="preserve">
-    <value>需求智力: %d</value>
+    <value>智力要求: %d</value>
   </data>
   <data name="Defend skill (Mana:%d)" xml:space="preserve">
     <value>圣盾防御 (MP:%d)</value>
@@ -2330,7 +2330,7 @@
     <value>请输入你的 WEBZEN.COM 密码</value>
   </data>
   <data name="Charisma Requirement: %d" xml:space="preserve">
-    <value>需求统率：%d</value>
+    <value>统率要求：%d</value>
   </data>
   <data name="Proceed with quest" xml:space="preserve">
     <value>任务 处理 按扭</value>
@@ -7796,7 +7796,7 @@
     <value>物品信息窗</value>
   </data>
   <data name="W Coin: %s Coins" xml:space="preserve">
-    <value>%s点</value>
+    <value>%s 点</value>
   </data>
   <data name="You can only open MU Item Shop in a town or safe zone." xml:space="preserve">
     <value>只能在安全区域打开道具商铺.</value>

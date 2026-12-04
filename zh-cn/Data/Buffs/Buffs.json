@@ -188,9 +188,6 @@
     {
       "displayName": {
         "zh-CN": "经验印章"
-      },
-      "description": {
-        "zh-CN": "经验值获得提升为 150% "
       }
     },
     {
@@ -230,57 +227,36 @@
     {
       "displayName": {
         "zh-CN": "南瓜灯的祝福"
-      },
-      "description": {
-        "zh-CN": "攻击速度上升 +10"
       }
     },
     {
       "displayName": {
         "zh-CN": "南瓜灯的愤怒"
-      },
-      "description": {
-        "zh-CN": "攻击力上升 +25"
       }
     },
     {
       "displayName": {
         "zh-CN": "南瓜灯的呐喊"
-      },
-      "description": {
-        "zh-CN": "防御力上升 +100"
       }
     },
     {
       "displayName": {
         "zh-CN": "南瓜灯的食物"
-      },
-      "description": {
-        "zh-CN": "最大生命力增加 +500"
       }
     },
     {
       "displayName": {
         "zh-CN": "南瓜灯的饮料"
-      },
-      "description": {
-        "zh-CN": "最大魔法值增加 +500"
       }
     },
     {
       "displayName": {
         "zh-CN": "经验印章"
-      },
-      "description": {
-        "zh-CN": "经验值获得提升为 150% "
       }
     },
     {
       "displayName": {
         "zh-CN": "神圣印章"
-      },
-      "description": {
-        "zh-CN": "经验值获得提升为 200% /道具获得提升150% "
       }
     },
     {
@@ -302,89 +278,56 @@
     {
       "displayName": {
         "zh-CN": "加速卷轴"
-      },
-      "description": {
-        "zh-CN": "攻击速度提升 +15"
       }
     },
     {
       "displayName": {
         "zh-CN": "防御卷轴"
-      },
-      "description": {
-        "zh-CN": "防御力提升 +60"
       }
     },
     {
       "displayName": {
         "zh-CN": "愤怒卷轴"
-      },
-      "description": {
-        "zh-CN": "攻击力提升 +30"
       }
     },
     {
       "displayName": {
         "zh-CN": "魔力卷轴"
-      },
-      "description": {
-        "zh-CN": "魔法攻击力提升 +30"
       }
     },
     {
       "displayName": {
         "zh-CN": "体力卷轴"
-      },
-      "description": {
-        "zh-CN": "体力值增加 +200"
       }
     },
     {
       "displayName": {
         "zh-CN": "魔法卷轴"
-      },
-      "description": {
-        "zh-CN": "魔法值增加 +300"
       }
     },
     {
       "displayName": {
         "zh-CN": "力量圣水"
-      },
-      "description": {
-        "zh-CN": "力量值 +50"
       }
     },
     {
       "displayName": {
         "zh-CN": "敏捷圣水"
-      },
-      "description": {
-        "zh-CN": "敏捷值 +50"
       }
     },
     {
       "displayName": {
         "zh-CN": "体力圣水"
-      },
-      "description": {
-        "zh-CN": "体力值 +50"
       }
     },
     {
       "displayName": {
         "zh-CN": "智力圣水"
-      },
-      "description": {
-        "zh-CN": "智力值 +50"
       }
     },
     {
       "displayName": {
         "zh-CN": "统率圣水"
-      },
-      "description": {
-        "zh-CN": "统率值+50"
       }
     },
     {
@@ -463,40 +406,25 @@
     {
       "displayName": {
         "zh-CN": "狼魂要塞神座保护状态"
-      },
-      "description": {
+      }
+    },
+    {
+      "displayName": {
         "zh-CN": "狼魂要塞神座保护状态"
       }
     },
     {
       "displayName": {
         "zh-CN": "狼魂要塞神座保护状态"
-      },
-      "description": {
-        "zh-CN": "狼魂要塞神座保护状态"
       }
     },
     {
       "displayName": {
         "zh-CN": "狼魂要塞神座保护状态"
-      },
-      "description": {
-        "zh-CN": "狼魂要塞神座保护状态"
       }
     },
     {
       "displayName": {
-        "zh-CN": "狼魂要塞神座保护状态"
-      },
-      "description": {
-        "zh-CN": "狼魂要塞神座保护状态"
-      }
-    },
-    {
-      "displayName": {
-        "zh-CN": "狼魂要塞神座保护状态"
-      },
-      "description": {
         "zh-CN": "狼魂要塞神座保护状态"
       }
     },
@@ -559,25 +487,16 @@
     {
       "displayName": {
         "zh-CN": "樱花酒"
-      },
-      "description": {
-        "zh-CN": "最大魔法值增加 +700"
       }
     },
     {
       "displayName": {
         "zh-CN": "樱花饼"
-      },
-      "description": {
-        "zh-CN": "最大生命力增加 +700"
       }
     },
     {
       "displayName": {
         "zh-CN": "樱花花瓣"
-      },
-      "description": {
-        "zh-CN": "攻击力提升 +40"
       }
     },
     {
@@ -622,33 +541,21 @@
     {
       "displayName": {
         "zh-CN": "大师经验印章"
-      },
-      "description": {
-        "zh-CN": "经验值获得提升为 150%/生命值自动恢复提升为 5%"
       }
     },
     {
       "displayName": {
         "zh-CN": "大师神圣印章"
-      },
-      "description": {
-        "zh-CN": "物品掉落提升为 150%/魔法值自动恢复提升为 5%"
       }
     },
     {
       "displayName": {
         "zh-CN": "幸运一击卷轴"
-      },
-      "description": {
-        "zh-CN": "提升会心一击攻击力 20% "
       }
     },
     {
       "displayName": {
         "zh-CN": "卓越一击卷轴"
-      },
-      "description": {
-        "zh-CN": "提升卓越一击攻击力 20%"
       }
     },
     {
@@ -734,17 +641,11 @@
     {
       "displayName": {
         "zh-CN": "大师等级经验印章"
-      },
-      "description": {
-        "zh-CN": "经验值获得量提升为 150%"
       }
     },
     {
       "displayName": {
         "zh-CN": "大师等级神圣印章"
-      },
-      "description": {
-        "zh-CN": "经验值获得量提升为 200%/物品获得概率提升为 150%"
       }
     },
     {
@@ -851,9 +752,6 @@
     {
       "displayName": {
         "zh-CN": "丰收印章"
-      },
-      "description": {
-        "zh-CN": "物品掉落概率提升至 150%"
       }
     },
     {
@@ -867,9 +765,6 @@
     {
       "displayName": {
         "zh-CN": "恢复卷轴"
-      },
-      "description": {
-        "zh-CN": "生命自动恢复 +3%/HP +100"
       }
     },
     {
@@ -1019,9 +914,6 @@
     {
       "displayName": {
         "zh-CN": "大地束缚"
-      },
-      "description": {
-        "zh-CN": "无法移动"
       }
     },
     {

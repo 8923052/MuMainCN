@@ -100,10 +100,10 @@
       "zh-CN": "最大 AG +{value} 增加"
     },
     "wingMaxHp": {
-      "zh-CN": "最大生命力+{value}增加"
+      "zh-CN": "最大生命力 +{value} 增加"
     },
     "wingMaxMana": {
-      "zh-CN": "最大魔法值+{value}增加"
+      "zh-CN": "最大魔法值 +{value} 增加"
     },
     "zenAfterKill": {
       "zh-CN": "杀怪时，获得金币提高 +{value}%"

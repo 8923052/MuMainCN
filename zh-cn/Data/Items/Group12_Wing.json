@@ -75,13 +75,13 @@
         "zh-CN": "召唤之石"
       },
       "_paths": {
-        "nameLines[0].text": "{skill} 宝石",
-        "nameLines[1].text": "{skill} 宝石",
-        "nameLines[2].text": "{skill} 宝石",
-        "nameLines[3].text": "{skill} 宝石",
-        "nameLines[4].text": "{skill} 宝石",
-        "nameLines[5].text": "{skill} 宝石",
-        "nameLines[6].text": "{skill} 宝石"
+        "nameLines[0].text": "{skill} 召唤之石",
+        "nameLines[1].text": "{skill} 召唤之石",
+        "nameLines[2].text": "{skill} 召唤之石",
+        "nameLines[3].text": "{skill} 召唤之石",
+        "nameLines[4].text": "{skill} 召唤之石",
+        "nameLines[5].text": "{skill} 召唤之石",
+        "nameLines[6].text": "{skill} 召唤之石"
       }
     },
     {
@@ -348,18 +348,6 @@
       "number": 72,
       "name": {
         "zh-CN": "光之石（三）"
-      }
-    },
-    {
-      "number": 73,
-      "name": {
-        "zh-CN": "光之石（四）"
-      }
-    },
-    {
-      "number": 74,
-      "name": {
-        "zh-CN": "光之石（五）"
       }
     },
     {

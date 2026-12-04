@@ -1,7 +1,7 @@
 {
   "texts": {
     "durability": {
-      "zh-CN": "耐久：[{durability}/{maxDurability}]"
+      "zh-CN": "耐久度：[{durability}/{maxDurability}]"
     },
     "numberOfItems": {
       "zh-CN": "数量：{durability}"
@@ -58,28 +58,28 @@
       "zh-CN": "水属性抵抗力：{waterResistance}"
     },
     "requiredLevel": {
-      "zh-CN": "需求等级：{requiredLevel}"
+      "zh-CN": "等级要求：{requiredLevel}"
     },
     "requiredStrength": {
-      "zh-CN": "需求力量：{requiredStrength}"
+      "zh-CN": "力量要求：{requiredStrength}"
     },
     "requiredDexterity": {
-      "zh-CN": "需求敏捷：{requiredDexterity}"
+      "zh-CN": "敏捷要求：{requiredDexterity}"
     },
     "requiredVitality": {
-      "zh-CN": "需求体力：{requiredVitality}"
+      "zh-CN": "体力要求：{requiredVitality}"
     },
     "requiredEnergy": {
-      "zh-CN": "需求智力：{requiredEnergy}"
+      "zh-CN": "智力要求：{requiredEnergy}"
     },
     "requiredLeadership": {
-      "zh-CN": "需求统率：{requiredLeadership}"
+      "zh-CN": "统率要求：{requiredLeadership}"
     },
     "lacking": {
       "zh-CN": "（还差 {missing}）"
     },
     "wizardryDamageIncrease": {
-      "zh-CN": "魔力提高 {magicPower}%"
+      "zh-CN": "魔法攻击力提高 {magicPower}%"
     },
     "curseDamageIncrease": {
       "zh-CN": "诅咒提高 {magicPower}%"
@@ -280,7 +280,7 @@
       "zh-CN": "附加伤害+1"
     },
     "canBeEquippedBy": {
-      "zh-CN": "{className}可以使用"
+      "zh-CN": "{className} 可以使用"
     },
     "increasesMovingSpeed": {
       "zh-CN": "移动速度提高"

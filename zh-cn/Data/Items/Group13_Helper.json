@@ -165,9 +165,9 @@
         "description[27].text": "卓越伤害率 +10%",
         "description[28].text": "攻击（魔法）速度 +7",
         "description[29].text": "猎杀怪物后生命获取率 +life/8",
-        "nameLines[0].text": "大天使绝对权杖",
-        "nameLines[1].text": "大天使绝对之剑",
-        "nameLines[2].text": "大天使绝对弩"
+        "nameLines[0].text": "大天使之杖",
+        "nameLines[1].text": "大天使之剑",
+        "nameLines[2].text": "大天使之弩"
       }
     },
     {
@@ -178,7 +178,7 @@
       "_paths": {
         "description[1].text": "40 级后可掉落",
         "description[2].text": "80 级后可掉落",
-        "nameLines[1].text": "战士之戒",
+        "nameLines[1].text": "战士戒指",
         "nameLines[2].text": "荣耀之戒"
       }
     },
@@ -248,10 +248,10 @@
         "zh-CN": "兽之灵魂"
       },
       "_paths": {
-        "description[0].text": "用于复活黑马",
-        "description[1].text": "用于复活黑渡鸦",
-        "nameLines[0].text": "黑马之 {name}",
-        "nameLines[1].text": "黑渡鸦之 {name}"
+        "description[0].text": "复活黑王马时使用",
+        "description[1].text": "复活天鹰时使用",
+        "nameLines[0].text": "黑王马 之 {name}",
+        "nameLines[1].text": "天鹰 之 {name}"
       }
     },
     {
@@ -303,8 +303,8 @@
       },
       "_paths": {
         "nameLines[0].text": "{name} +破坏",
-        "nameLines[1].text": "{name} +保护",
-        "nameLines[2].text": "{name} +幻象"
+        "nameLines[1].text": "{name} +守护",
+        "nameLines[2].text": "{name} +幻影"
       }
     },
     {

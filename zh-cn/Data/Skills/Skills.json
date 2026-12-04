@@ -1,0 +1,2401 @@
+{
+  "_key": {
+    "skills": "number"
+  },
+  "skills": [
+    {
+      "number": 1,
+      "displayName": {
+        "zh-CN": "毒咒"
+      }
+    },
+    {
+      "number": 2,
+      "displayName": {
+        "zh-CN": "陨石"
+      }
+    },
+    {
+      "number": 3,
+      "displayName": {
+        "zh-CN": "掌心雷"
+      }
+    },
+    {
+      "number": 4,
+      "displayName": {
+        "zh-CN": "火球"
+      }
+    },
+    {
+      "number": 5,
+      "displayName": {
+        "zh-CN": "火龙"
+      }
+    },
+    {
+      "number": 6,
+      "displayName": {
+        "zh-CN": "瞬间移动"
+      }
+    },
+    {
+      "number": 7,
+      "displayName": {
+        "zh-CN": "冰封"
+      }
+    },
+    {
+      "number": 8,
+      "displayName": {
+        "zh-CN": "龙卷风"
+      }
+    },
+    {
+      "number": 9,
+      "displayName": {
+        "zh-CN": "黑龙波"
+      }
+    },
+    {
+      "number": 10,
+      "displayName": {
+        "zh-CN": "地狱火"
+      }
+    },
+    {
+      "number": 11,
+      "displayName": {
+        "zh-CN": "真空波"
+      }
+    },
+    {
+      "number": 12,
+      "displayName": {
+        "zh-CN": "极光"
+      }
+    },
+    {
+      "number": 13,
+      "displayName": {
+        "zh-CN": "爆炎"
+      }
+    },
+    {
+      "number": 14,
+      "displayName": {
+        "zh-CN": "毁灭烈焰"
+      }
+    },
+    {
+      "number": 15,
+      "displayName": {
+        "zh-CN": "小挪移"
+      }
+    },
+    {
+      "number": 16,
+      "displayName": {
+        "zh-CN": "守护之魂"
+      }
+    },
+    {
+      "number": 17,
+      "displayName": {
+        "zh-CN": "能量球"
+      }
+    },
+    {
+      "number": 18,
+      "displayName": {
+        "zh-CN": "圣盾防御"
+      }
+    },
+    {
+      "number": 19,
+      "displayName": {
+        "zh-CN": "地裂斩"
+      }
+    },
+    {
+      "number": 20,
+      "displayName": {
+        "zh-CN": "牙突刺"
+      }
+    },
+    {
+      "number": 21,
+      "displayName": {
+        "zh-CN": "升龙击"
+      }
+    },
+    {
+      "number": 22,
+      "displayName": {
+        "zh-CN": "旋风斩"
+      }
+    },
+    {
+      "number": 23,
+      "displayName": {
+        "zh-CN": "天地十字剑"
+      }
+    },
+    {
+      "number": 24,
+      "displayName": {
+        "zh-CN": "多重箭"
+      }
+    },
+    {
+      "number": 26,
+      "displayName": {
+        "zh-CN": "治疗"
+      }
+    },
+    {
+      "number": 27,
+      "displayName": {
+        "zh-CN": "守护之光"
+      }
+    },
+    {
+      "number": 28,
+      "displayName": {
+        "zh-CN": "战神之力"
+      }
+    },
+    {
+      "number": 30,
+      "displayName": {
+        "zh-CN": "召唤 哥布林"
+      }
+    },
+    {
+      "number": 31,
+      "displayName": {
+        "zh-CN": "召唤 石巨人"
+      }
+    },
+    {
+      "number": 32,
+      "displayName": {
+        "zh-CN": "召唤 暗杀者"
+      }
+    },
+    {
+      "number": 33,
+      "displayName": {
+        "zh-CN": "召唤 雪人王"
+      }
+    },
+    {
+      "number": 34,
+      "displayName": {
+        "zh-CN": "召唤 暗黑骑士"
+      }
+    },
+    {
+      "number": 35,
+      "displayName": {
+        "zh-CN": "召唤 守护兽巴里"
+      }
+    },
+    {
+      "number": 36,
+      "displayName": {
+        "zh-CN": "召唤 黄金斗士"
+      }
+    },
+    {
+      "number": 38,
+      "displayName": {
+        "zh-CN": "毒炎"
+      }
+    },
+    {
+      "number": 39,
+      "displayName": {
+        "zh-CN": "暴风雪"
+      }
+    },
+    {
+      "number": 40,
+      "displayName": {
+        "zh-CN": "星晨一怒"
+      }
+    },
+    {
+      "number": 41,
+      "displayName": {
+        "zh-CN": "霹雳回旋斩"
+      }
+    },
+    {
+      "number": 42,
+      "displayName": {
+        "zh-CN": "雷霆裂闪"
+      }
+    },
+    {
+      "number": 43,
+      "displayName": {
+        "zh-CN": "袭风刺"
+      }
+    },
+    {
+      "number": 44,
+      "displayName": {
+        "zh-CN": "半月斩"
+      }
+    },
+    {
+      "number": 45,
+      "displayName": {
+        "zh-CN": "回旋刃"
+      }
+    },
+    {
+      "number": 46,
+      "displayName": {
+        "zh-CN": "天堂之箭"
+      }
+    },
+    {
+      "number": 47,
+      "displayName": {
+        "zh-CN": "钻云枪"
+      }
+    },
+    {
+      "number": 48,
+      "displayName": {
+        "zh-CN": "生命之光"
+      }
+    },
+    {
+      "number": 49,
+      "displayName": {
+        "zh-CN": "流星焰"
+      }
+    },
+    {
+      "number": 50,
+      "displayName": {
+        "zh-CN": "恶魔的咆哮(怪物)"
+      }
+    },
+    {
+      "number": 51,
+      "displayName": {
+        "zh-CN": "冰封箭"
+      }
+    },
+    {
+      "number": 52,
+      "displayName": {
+        "zh-CN": "穿透箭"
+      }
+    },
+    {
+      "number": 55,
+      "displayName": {
+        "zh-CN": "玄月斩"
+      }
+    },
+    {
+      "number": 56,
+      "displayName": {
+        "zh-CN": "天雷闪"
+      }
+    },
+    {
+      "number": 57,
+      "displayName": {
+        "zh-CN": "风舞回旋斩"
+      }
+    },
+    {
+      "number": 60,
+      "displayName": {
+        "zh-CN": "冲击"
+      }
+    },
+    {
+      "number": 61,
+      "displayName": {
+        "zh-CN": "星云火链"
+      }
+    },
+    {
+      "number": 62,
+      "displayName": {
+        "zh-CN": "地裂"
+      }
+    },
+    {
+      "number": 63,
+      "displayName": {
+        "zh-CN": "星云召唤"
+      }
+    },
+    {
+      "number": 64,
+      "displayName": {
+        "zh-CN": "致命圣印"
+      }
+    },
+    {
+      "number": 65,
+      "displayName": {
+        "zh-CN": "圣极光"
+      }
+    },
+    {
+      "number": 66,
+      "displayName": {
+        "zh-CN": "冲击波"
+      }
+    },
+    {
+      "number": 67,
+      "displayName": {
+        "zh-CN": "束缚术"
+      }
+    },
+    {
+      "number": 68,
+      "displayName": {
+        "zh-CN": "解除束缚"
+      }
+    },
+    {
+      "number": 69,
+      "displayName": {
+        "zh-CN": "增益魔法"
+      }
+    },
+    {
+      "number": 70,
+      "displayName": {
+        "zh-CN": "透明术"
+      }
+    },
+    {
+      "number": 71,
+      "displayName": {
+        "zh-CN": "解除透明"
+      }
+    },
+    {
+      "number": 72,
+      "displayName": {
+        "zh-CN": "解除魔法"
+      }
+    },
+    {
+      "number": 73,
+      "displayName": {
+        "zh-CN": "幻魔光束"
+      }
+    },
+    {
+      "number": 74,
+      "displayName": {
+        "zh-CN": "神圣火焰"
+      }
+    },
+    {
+      "number": 76,
+      "displayName": {
+        "zh-CN": "炎狼闪电链"
+      }
+    },
+    {
+      "number": 77,
+      "displayName": {
+        "zh-CN": "无影箭"
+      }
+    },
+    {
+      "number": 78,
+      "displayName": {
+        "zh-CN": "火舞旋风"
+      }
+    },
+    {
+      "number": 79,
+      "displayName": {
+        "zh-CN": "星爆"
+      }
+    },
+    {
+      "number": 200,
+      "displayName": {
+        "zh-CN": "怪物召唤"
+      }
+    },
+    {
+      "number": 201,
+      "displayName": {
+        "zh-CN": "魔法攻击免疫"
+      }
+    },
+    {
+      "number": 202,
+      "displayName": {
+        "zh-CN": "物理攻击免疫"
+      }
+    },
+    {
+      "number": 203,
+      "displayName": {
+        "zh-CN": "祝福药水"
+      }
+    },
+    {
+      "number": 204,
+      "displayName": {
+        "zh-CN": "灵魂药水"
+      }
+    },
+    {
+      "number": 210,
+      "displayName": {
+        "zh-CN": "保护咒语"
+      }
+    },
+    {
+      "number": 211,
+      "displayName": {
+        "zh-CN": "束缚咒语"
+      }
+    },
+    {
+      "number": 212,
+      "displayName": {
+        "zh-CN": "追踪咒语"
+      }
+    },
+    {
+      "number": 213,
+      "displayName": {
+        "zh-CN": "腐蚀咒语"
+      }
+    },
+    {
+      "number": 214,
+      "displayName": {
+        "zh-CN": "摄魂咒"
+      }
+    },
+    {
+      "number": 215,
+      "displayName": {
+        "zh-CN": "链雷咒"
+      }
+    },
+    {
+      "number": 217,
+      "displayName": {
+        "zh-CN": "伤害反射"
+      }
+    },
+    {
+      "number": 218,
+      "displayName": {
+        "zh-CN": "狂暴术"
+      }
+    },
+    {
+      "number": 219,
+      "displayName": {
+        "zh-CN": "昏睡术"
+      }
+    },
+    {
+      "number": 221,
+      "displayName": {
+        "zh-CN": "虚弱阵"
+      }
+    },
+    {
+      "number": 222,
+      "displayName": {
+        "zh-CN": "破御阵"
+      }
+    },
+    {
+      "number": 223,
+      "displayName": {
+        "zh-CN": "爆裂击"
+      }
+    },
+    {
+      "number": 224,
+      "displayName": {
+        "zh-CN": "安魂弥撒"
+      }
+    },
+    {
+      "number": 225,
+      "displayName": {
+        "zh-CN": "污染"
+      }
+    },
+    {
+      "number": 230,
+      "displayName": {
+        "zh-CN": "烈光闪"
+      }
+    },
+    {
+      "number": 232,
+      "displayName": {
+        "zh-CN": "致命一击"
+      }
+    },
+    {
+      "number": 233,
+      "displayName": {
+        "zh-CN": "法神附体"
+      }
+    },
+    {
+      "number": 234,
+      "displayName": {
+        "zh-CN": "防护值恢复"
+      }
+    },
+    {
+      "number": 235,
+      "displayName": {
+        "zh-CN": "五重箭"
+      }
+    },
+    {
+      "number": 236,
+      "displayName": {
+        "zh-CN": "火剑袭"
+      }
+    },
+    {
+      "number": 237,
+      "displayName": {
+        "zh-CN": "闪电轰顶"
+      }
+    },
+    {
+      "number": 238,
+      "displayName": {
+        "zh-CN": "黑暗之力"
+      }
+    },
+    {
+      "number": 239,
+      "displayName": {
+        "zh-CN": "生魂广场自爆技能"
+      }
+    },
+    {
+      "number": 260,
+      "displayName": {
+        "zh-CN": "幽冥青狼拳"
+      }
+    },
+    {
+      "number": 261,
+      "displayName": {
+        "zh-CN": "斗气爆裂拳"
+      }
+    },
+    {
+      "number": 262,
+      "displayName": {
+        "zh-CN": "回旋踢"
+      }
+    },
+    {
+      "number": 263,
+      "displayName": {
+        "zh-CN": "幽冥光速拳"
+      }
+    },
+    {
+      "number": 264,
+      "displayName": {
+        "zh-CN": "炎龙拳"
+      }
+    },
+    {
+      "number": 265,
+      "displayName": {
+        "zh-CN": "嗜血之龙"
+      }
+    },
+    {
+      "number": 266,
+      "displayName": {
+        "zh-CN": "斗神-破"
+      }
+    },
+    {
+      "number": 267,
+      "displayName": {
+        "zh-CN": "斗神-命"
+      }
+    },
+    {
+      "number": 268,
+      "displayName": {
+        "zh-CN": "斗神-御"
+      }
+    },
+    {
+      "number": 269,
+      "displayName": {
+        "zh-CN": "冲锋"
+      }
+    },
+    {
+      "number": 270,
+      "displayName": {
+        "zh-CN": "神圣气旋"
+      }
+    },
+    {
+      "number": 300,
+      "displayName": {
+        "zh-CN": "减少耐久 (1)"
+      }
+    },
+    {
+      "number": 301,
+      "displayName": {
+        "zh-CN": "PVP防御率提高"
+      }
+    },
+    {
+      "number": 302,
+      "displayName": {
+        "zh-CN": "提高最大SD"
+      }
+    },
+    {
+      "number": 303,
+      "displayName": {
+        "zh-CN": "魔法值自动恢复力提高"
+      }
+    },
+    {
+      "number": 304,
+      "displayName": {
+        "zh-CN": "毒抵抗力提高"
+      }
+    },
+    {
+      "number": 305,
+      "displayName": {
+        "zh-CN": "减少耐久 (2)"
+      }
+    },
+    {
+      "number": 306,
+      "displayName": {
+        "zh-CN": "SD自动恢复力提高"
+      }
+    },
+    {
+      "number": 307,
+      "displayName": {
+        "zh-CN": "生命值自动恢复力提高"
+      }
+    },
+    {
+      "number": 308,
+      "displayName": {
+        "zh-CN": "雷抵抗力提高"
+      }
+    },
+    {
+      "number": 309,
+      "displayName": {
+        "zh-CN": "防御力增加"
+      }
+    },
+    {
+      "number": 310,
+      "displayName": {
+        "zh-CN": "AG值自动恢复力提高"
+      }
+    },
+    {
+      "number": 311,
+      "displayName": {
+        "zh-CN": "冰抵抗力提高"
+      }
+    },
+    {
+      "number": 312,
+      "displayName": {
+        "zh-CN": "减少耐久 (3)"
+      }
+    },
+    {
+      "number": 313,
+      "displayName": {
+        "zh-CN": "防御成功率提高"
+      }
+    },
+    {
+      "number": 314,
+      "displayName": {
+        "zh-CN": "施展无敌"
+      }
+    },
+    {
+      "number": 315,
+      "displayName": {
+        "zh-CN": "套装防御力增加"
+      }
+    },
+    {
+      "number": 316,
+      "displayName": {
+        "zh-CN": "复仇"
+      }
+    },
+    {
+      "number": 317,
+      "displayName": {
+        "zh-CN": "智力属性增加"
+      }
+    },
+    {
+      "number": 318,
+      "displayName": {
+        "zh-CN": "体力属性增加"
+      }
+    },
+    {
+      "number": 319,
+      "displayName": {
+        "zh-CN": "敏捷属性增加"
+      }
+    },
+    {
+      "number": 320,
+      "displayName": {
+        "zh-CN": "力量属性增加"
+      }
+    },
+    {
+      "number": 321,
+      "displayName": {
+        "zh-CN": "暴风之翼吸收强化"
+      }
+    },
+    {
+      "number": 322,
+      "displayName": {
+        "zh-CN": "暴风之翼防御强化"
+      }
+    },
+    {
+      "number": 323,
+      "displayName": {
+        "zh-CN": "施展无敌"
+      }
+    },
+    {
+      "number": 324,
+      "displayName": {
+        "zh-CN": "暴风之翼攻击强化"
+      }
+    },
+    {
+      "number": 325,
+      "displayName": {
+        "zh-CN": "攻击成功率提高"
+      }
+    },
+    {
+      "number": 326,
+      "displayName": {
+        "zh-CN": "旋风斩强化"
+      }
+    },
+    {
+      "number": 327,
+      "displayName": {
+        "zh-CN": "天地十字剑强化"
+      }
+    },
+    {
+      "number": 328,
+      "displayName": {
+        "zh-CN": "地裂斩强化"
+      }
+    },
+    {
+      "number": 329,
+      "displayName": {
+        "zh-CN": "牙突刺强化"
+      }
+    },
+    {
+      "number": 330,
+      "displayName": {
+        "zh-CN": "霹雳回旋斩强化"
+      }
+    },
+    {
+      "number": 331,
+      "displayName": {
+        "zh-CN": "雷霆裂闪强化"
+      }
+    },
+    {
+      "number": 332,
+      "displayName": {
+        "zh-CN": "霹雳回旋斩精通"
+      }
+    },
+    {
+      "number": 333,
+      "displayName": {
+        "zh-CN": "雷霆裂闪精通"
+      }
+    },
+    {
+      "number": 334,
+      "displayName": {
+        "zh-CN": "最大生命力 增加"
+      }
+    },
+    {
+      "number": 335,
+      "displayName": {
+        "zh-CN": "武器精通"
+      }
+    },
+    {
+      "number": 336,
+      "displayName": {
+        "zh-CN": "袭风刺强化"
+      }
+    },
+    {
+      "number": 337,
+      "displayName": {
+        "zh-CN": "致命一击强化"
+      }
+    },
+    {
+      "number": 338,
+      "displayName": {
+        "zh-CN": "最大魔法值增加"
+      }
+    },
+    {
+      "number": 339,
+      "displayName": {
+        "zh-CN": "袭风刺熟练"
+      }
+    },
+    {
+      "number": 340,
+      "displayName": {
+        "zh-CN": "致命一击熟练"
+      }
+    },
+    {
+      "number": 341,
+      "displayName": {
+        "zh-CN": "最大AG 增加"
+      }
+    },
+    {
+      "number": 342,
+      "displayName": {
+        "zh-CN": "袭风刺精通"
+      }
+    },
+    {
+      "number": 343,
+      "displayName": {
+        "zh-CN": "致命一击精通"
+      }
+    },
+    {
+      "number": 344,
+      "displayName": {
+        "zh-CN": "血腥风暴"
+      }
+    },
+    {
+      "number": 345,
+      "displayName": {
+        "zh-CN": "连击强化"
+      }
+    },
+    {
+      "number": 346,
+      "displayName": {
+        "zh-CN": "血腥风暴强化"
+      }
+    },
+    {
+      "number": 347,
+      "displayName": {
+        "zh-CN": "PVP攻击率提高"
+      }
+    },
+    {
+      "number": 348,
+      "displayName": {
+        "zh-CN": "双手剑强化"
+      }
+    },
+    {
+      "number": 349,
+      "displayName": {
+        "zh-CN": "单手剑强化"
+      }
+    },
+    {
+      "number": 350,
+      "displayName": {
+        "zh-CN": "钝器类强化"
+      }
+    },
+    {
+      "number": 351,
+      "displayName": {
+        "zh-CN": "枪类强化"
+      }
+    },
+    {
+      "number": 352,
+      "displayName": {
+        "zh-CN": "双手剑精通"
+      }
+    },
+    {
+      "number": 353,
+      "displayName": {
+        "zh-CN": "单手剑精通"
+      }
+    },
+    {
+      "number": 354,
+      "displayName": {
+        "zh-CN": "钝器类精通"
+      }
+    },
+    {
+      "number": 355,
+      "displayName": {
+        "zh-CN": "枪类精通"
+      }
+    },
+    {
+      "number": 356,
+      "displayName": {
+        "zh-CN": "生命之光强化"
+      }
+    },
+    {
+      "number": 357,
+      "displayName": {
+        "zh-CN": "魔法值减少"
+      }
+    },
+    {
+      "number": 358,
+      "displayName": {
+        "zh-CN": "杀怪时SD恢复"
+      }
+    },
+    {
+      "number": 359,
+      "displayName": {
+        "zh-CN": "杀怪时生命力恢复"
+      }
+    },
+    {
+      "number": 360,
+      "displayName": {
+        "zh-CN": "生命之光熟练"
+      }
+    },
+    {
+      "number": 361,
+      "displayName": {
+        "zh-CN": "最小攻击力提高"
+      }
+    },
+    {
+      "number": 362,
+      "displayName": {
+        "zh-CN": "杀怪时魔法值恢复"
+      }
+    },
+    {
+      "number": 363,
+      "displayName": {
+        "zh-CN": "生命之光精通"
+      }
+    },
+    {
+      "number": 364,
+      "displayName": {
+        "zh-CN": "最大攻击力提高"
+      }
+    },
+    {
+      "number": 366,
+      "displayName": {
+        "zh-CN": "致命一击几率提高"
+      }
+    },
+    {
+      "number": 367,
+      "displayName": {
+        "zh-CN": "魔法值完全恢复"
+      }
+    },
+    {
+      "number": 368,
+      "displayName": {
+        "zh-CN": "生命力完全恢复"
+      }
+    },
+    {
+      "number": 369,
+      "displayName": {
+        "zh-CN": "卓越一击几率提高"
+      }
+    },
+    {
+      "number": 370,
+      "displayName": {
+        "zh-CN": "双倍攻击几率提高"
+      }
+    },
+    {
+      "number": 371,
+      "displayName": {
+        "zh-CN": "无视防御几率提高"
+      }
+    },
+    {
+      "number": 372,
+      "displayName": {
+        "zh-CN": "SD完全恢复"
+      }
+    },
+    {
+      "number": 373,
+      "displayName": {
+        "zh-CN": "三倍攻击几率提高"
+      }
+    },
+    {
+      "number": 374,
+      "displayName": {
+        "zh-CN": "时空之翼吸收强化"
+      }
+    },
+    {
+      "number": 375,
+      "displayName": {
+        "zh-CN": "时空之翼防御强化"
+      }
+    },
+    {
+      "number": 377,
+      "displayName": {
+        "zh-CN": "时空之翼攻击强化"
+      }
+    },
+    {
+      "number": 378,
+      "displayName": {
+        "zh-CN": "火龙强化"
+      }
+    },
+    {
+      "number": 379,
+      "displayName": {
+        "zh-CN": "掌心雷强化"
+      }
+    },
+    {
+      "number": 380,
+      "displayName": {
+        "zh-CN": "法神附体强化"
+      }
+    },
+    {
+      "number": 381,
+      "displayName": {
+        "zh-CN": "毁灭烈焰强化"
+      }
+    },
+    {
+      "number": 382,
+      "displayName": {
+        "zh-CN": "爆炎强化"
+      }
+    },
+    {
+      "number": 383,
+      "displayName": {
+        "zh-CN": "法神附体精通"
+      }
+    },
+    {
+      "number": 384,
+      "displayName": {
+        "zh-CN": "毒咒强化"
+      }
+    },
+    {
+      "number": 385,
+      "displayName": {
+        "zh-CN": "黑龙波强化"
+      }
+    },
+    {
+      "number": 386,
+      "displayName": {
+        "zh-CN": "魔法精通"
+      }
+    },
+    {
+      "number": 387,
+      "displayName": {
+        "zh-CN": "毒炎强化"
+      }
+    },
+    {
+      "number": 388,
+      "displayName": {
+        "zh-CN": "地狱火强化"
+      }
+    },
+    {
+      "number": 389,
+      "displayName": {
+        "zh-CN": "冰封术强化"
+      }
+    },
+    {
+      "number": 390,
+      "displayName": {
+        "zh-CN": "陨石强化"
+      }
+    },
+    {
+      "number": 391,
+      "displayName": {
+        "zh-CN": "暴风雪强化"
+      }
+    },
+    {
+      "number": 392,
+      "displayName": {
+        "zh-CN": "毁灭烈焰强化"
+      }
+    },
+    {
+      "number": 393,
+      "displayName": {
+        "zh-CN": "暴风雪精通"
+      }
+    },
+    {
+      "number": 394,
+      "displayName": {
+        "zh-CN": "陨石精通"
+      }
+    },
+    {
+      "number": 395,
+      "displayName": {
+        "zh-CN": "毁灭烈焰强化施展开始"
+      }
+    },
+    {
+      "number": 397,
+      "displayName": {
+        "zh-CN": "单手杖强化"
+      }
+    },
+    {
+      "number": 398,
+      "displayName": {
+        "zh-CN": "双手杖强化"
+      }
+    },
+    {
+      "number": 399,
+      "displayName": {
+        "zh-CN": "盾牌强化"
+      }
+    },
+    {
+      "number": 400,
+      "displayName": {
+        "zh-CN": "单手杖精通"
+      }
+    },
+    {
+      "number": 401,
+      "displayName": {
+        "zh-CN": "双手杖精通"
+      }
+    },
+    {
+      "number": 402,
+      "displayName": {
+        "zh-CN": "盾牌精通"
+      }
+    },
+    {
+      "number": 403,
+      "displayName": {
+        "zh-CN": "守护之魂强化"
+      }
+    },
+    {
+      "number": 404,
+      "displayName": {
+        "zh-CN": "守护之魂熟练"
+      }
+    },
+    {
+      "number": 405,
+      "displayName": {
+        "zh-CN": "最小魔法攻击力提高"
+      }
+    },
+    {
+      "number": 406,
+      "displayName": {
+        "zh-CN": "守护之魂精通"
+      }
+    },
+    {
+      "number": 407,
+      "displayName": {
+        "zh-CN": "最大魔法值提高"
+      }
+    },
+    {
+      "number": 409,
+      "displayName": {
+        "zh-CN": "幻影之翼吸收强化"
+      }
+    },
+    {
+      "number": 410,
+      "displayName": {
+        "zh-CN": "幻影之翼防御强化"
+      }
+    },
+    {
+      "number": 411,
+      "displayName": {
+        "zh-CN": "五重箭强化"
+      }
+    },
+    {
+      "number": 412,
+      "displayName": {
+        "zh-CN": "幻影之翼攻击强化"
+      }
+    },
+    {
+      "number": 413,
+      "displayName": {
+        "zh-CN": "治疗强化"
+      }
+    },
+    {
+      "number": 414,
+      "displayName": {
+        "zh-CN": "多重箭强化"
+      }
+    },
+    {
+      "number": 415,
+      "displayName": {
+        "zh-CN": "召唤兽强化 (1)"
+      }
+    },
+    {
+      "number": 416,
+      "displayName": {
+        "zh-CN": "穿透箭强化"
+      }
+    },
+    {
+      "number": 417,
+      "displayName": {
+        "zh-CN": "防御力提高强化"
+      }
+    },
+    {
+      "number": 418,
+      "displayName": {
+        "zh-CN": "多重箭精通"
+      }
+    },
+    {
+      "number": 419,
+      "displayName": {
+        "zh-CN": "召唤兽强化 (2)"
+      }
+    },
+    {
+      "number": 420,
+      "displayName": {
+        "zh-CN": "攻击力提高强化"
+      }
+    },
+    {
+      "number": 421,
+      "displayName": {
+        "zh-CN": "武器精通"
+      }
+    },
+    {
+      "number": 422,
+      "displayName": {
+        "zh-CN": "攻击力提高精通"
+      }
+    },
+    {
+      "number": 423,
+      "displayName": {
+        "zh-CN": "防御力提高精通"
+      }
+    },
+    {
+      "number": 424,
+      "displayName": {
+        "zh-CN": "冰箭强化"
+      }
+    },
+    {
+      "number": 425,
+      "displayName": {
+        "zh-CN": "驱散"
+      }
+    },
+    {
+      "number": 426,
+      "displayName": {
+        "zh-CN": "组队治疗"
+      }
+    },
+    {
+      "number": 427,
+      "displayName": {
+        "zh-CN": "毒箭"
+      }
+    },
+    {
+      "number": 428,
+      "displayName": {
+        "zh-CN": "召唤兽强化 (3)"
+      }
+    },
+    {
+      "number": 429,
+      "displayName": {
+        "zh-CN": "组队治疗强化"
+      }
+    },
+    {
+      "number": 430,
+      "displayName": {
+        "zh-CN": "祝福"
+      }
+    },
+    {
+      "number": 431,
+      "displayName": {
+        "zh-CN": "五重箭精通"
+      }
+    },
+    {
+      "number": 432,
+      "displayName": {
+        "zh-CN": "萨迪洛斯召唤"
+      }
+    },
+    {
+      "number": 433,
+      "displayName": {
+        "zh-CN": "祝福强化"
+      }
+    },
+    {
+      "number": 434,
+      "displayName": {
+        "zh-CN": "毒箭强化"
+      }
+    },
+    {
+      "number": 435,
+      "displayName": {
+        "zh-CN": "弓类强化"
+      }
+    },
+    {
+      "number": 436,
+      "displayName": {
+        "zh-CN": "弩类强化"
+      }
+    },
+    {
+      "number": 437,
+      "displayName": {
+        "zh-CN": "盾牌类强化"
+      }
+    },
+    {
+      "number": 438,
+      "displayName": {
+        "zh-CN": "弓类精通"
+      }
+    },
+    {
+      "number": 439,
+      "displayName": {
+        "zh-CN": "弩类强化"
+      }
+    },
+    {
+      "number": 440,
+      "displayName": {
+        "zh-CN": "盾牌类精通"
+      }
+    },
+    {
+      "number": 441,
+      "displayName": {
+        "zh-CN": "无影箭强化"
+      }
+    },
+    {
+      "number": 442,
+      "displayName": {
+        "zh-CN": "最小攻击力提高"
+      }
+    },
+    {
+      "number": 443,
+      "displayName": {
+        "zh-CN": "最大攻击力提高"
+      }
+    },
+    {
+      "number": 445,
+      "displayName": {
+        "zh-CN": "次元之翼吸收强化"
+      }
+    },
+    {
+      "number": 446,
+      "displayName": {
+        "zh-CN": "次元之翼防御强化"
+      }
+    },
+    {
+      "number": 447,
+      "displayName": {
+        "zh-CN": "次元之翼攻击强化"
+      }
+    },
+    {
+      "number": 448,
+      "displayName": {
+        "zh-CN": "火属性之书强化"
+      }
+    },
+    {
+      "number": 449,
+      "displayName": {
+        "zh-CN": "风属性之书强化"
+      }
+    },
+    {
+      "number": 450,
+      "displayName": {
+        "zh-CN": "雷属性之书强化"
+      }
+    },
+    {
+      "number": 451,
+      "displayName": {
+        "zh-CN": "火属性之书精通"
+      }
+    },
+    {
+      "number": 452,
+      "displayName": {
+        "zh-CN": "风属性之书精通"
+      }
+    },
+    {
+      "number": 453,
+      "displayName": {
+        "zh-CN": "雷属性之书精通"
+      }
+    },
+    {
+      "number": 454,
+      "displayName": {
+        "zh-CN": "昏睡术强化"
+      }
+    },
+    {
+      "number": 455,
+      "displayName": {
+        "zh-CN": "链雷咒强化"
+      }
+    },
+    {
+      "number": 456,
+      "displayName": {
+        "zh-CN": "烈光闪强化"
+      }
+    },
+    {
+      "number": 457,
+      "displayName": {
+        "zh-CN": "魔法精通"
+      }
+    },
+    {
+      "number": 458,
+      "displayName": {
+        "zh-CN": "摄魂咒强化"
+      }
+    },
+    {
+      "number": 459,
+      "displayName": {
+        "zh-CN": "虚弱阵强化"
+      }
+    },
+    {
+      "number": 460,
+      "displayName": {
+        "zh-CN": "破御阵强化"
+      }
+    },
+    {
+      "number": 461,
+      "displayName": {
+        "zh-CN": "蒙眼煞"
+      }
+    },
+    {
+      "number": 462,
+      "displayName": {
+        "zh-CN": "摄魂咒精通"
+      }
+    },
+    {
+      "number": 463,
+      "displayName": {
+        "zh-CN": "蒙眼煞强化"
+      }
+    },
+    {
+      "number": 465,
+      "displayName": {
+        "zh-CN": "法杖强化"
+      }
+    },
+    {
+      "number": 466,
+      "displayName": {
+        "zh-CN": "异界之书强化"
+      }
+    },
+    {
+      "number": 467,
+      "displayName": {
+        "zh-CN": "法杖精通"
+      }
+    },
+    {
+      "number": 468,
+      "displayName": {
+        "zh-CN": "异界之书精通"
+      }
+    },
+    {
+      "number": 469,
+      "displayName": {
+        "zh-CN": "狂暴术强化"
+      }
+    },
+    {
+      "number": 470,
+      "displayName": {
+        "zh-CN": "狂暴术熟练"
+      }
+    },
+    {
+      "number": 471,
+      "displayName": {
+        "zh-CN": "最小魔法攻击力/诅咒力提高"
+      }
+    },
+    {
+      "number": 472,
+      "displayName": {
+        "zh-CN": "狂暴术精通"
+      }
+    },
+    {
+      "number": 473,
+      "displayName": {
+        "zh-CN": "最大魔法攻击力/诅咒力提高"
+      }
+    },
+    {
+      "number": 475,
+      "displayName": {
+        "zh-CN": "毁灭之翼吸收强化"
+      }
+    },
+    {
+      "number": 476,
+      "displayName": {
+        "zh-CN": "毁灭之翼防御强化"
+      }
+    },
+    {
+      "number": 478,
+      "displayName": {
+        "zh-CN": "毁灭之翼攻击强化"
+      }
+    },
+    {
+      "number": 479,
+      "displayName": {
+        "zh-CN": "旋风斩强化"
+      }
+    },
+    {
+      "number": 480,
+      "displayName": {
+        "zh-CN": "掌心雷强化"
+      }
+    },
+    {
+      "number": 481,
+      "displayName": {
+        "zh-CN": "霹雳回旋斩强化"
+      }
+    },
+    {
+      "number": 482,
+      "displayName": {
+        "zh-CN": "天雷闪强化"
+      }
+    },
+    {
+      "number": 483,
+      "displayName": {
+        "zh-CN": "火龙强化"
+      }
+    },
+    {
+      "number": 484,
+      "displayName": {
+        "zh-CN": "爆炎强化"
+      }
+    },
+    {
+      "number": 485,
+      "displayName": {
+        "zh-CN": "武器精通"
+      }
+    },
+    {
+      "number": 486,
+      "displayName": {
+        "zh-CN": "毁灭烈焰强化"
+      }
+    },
+    {
+      "number": 487,
+      "displayName": {
+        "zh-CN": "黑龙波强化"
+      }
+    },
+    {
+      "number": 488,
+      "displayName": {
+        "zh-CN": "魔法精通"
+      }
+    },
+    {
+      "number": 489,
+      "displayName": {
+        "zh-CN": "冰封强化"
+      }
+    },
+    {
+      "number": 490,
+      "displayName": {
+        "zh-CN": "玄月斩强化"
+      }
+    },
+    {
+      "number": 491,
+      "displayName": {
+        "zh-CN": "冰封精通"
+      }
+    },
+    {
+      "number": 492,
+      "displayName": {
+        "zh-CN": "火剑袭强化"
+      }
+    },
+    {
+      "number": 493,
+      "displayName": {
+        "zh-CN": "玄月斩精通"
+      }
+    },
+    {
+      "number": 494,
+      "displayName": {
+        "zh-CN": "火剑袭精通"
+      }
+    },
+    {
+      "number": 495,
+      "displayName": {
+        "zh-CN": "地牢术"
+      }
+    },
+    {
+      "number": 496,
+      "displayName": {
+        "zh-CN": "闪电轰顶强化"
+      }
+    },
+    {
+      "number": 497,
+      "displayName": {
+        "zh-CN": "地牢术强化"
+      }
+    },
+    {
+      "number": 504,
+      "displayName": {
+        "zh-CN": "帝王披风吸收强化"
+      }
+    },
+    {
+      "number": 505,
+      "displayName": {
+        "zh-CN": "帝王披风防御强化"
+      }
+    },
+    {
+      "number": 506,
+      "displayName": {
+        "zh-CN": "统率属性提高"
+      }
+    },
+    {
+      "number": 507,
+      "displayName": {
+        "zh-CN": "帝王披风攻击强化"
+      }
+    },
+    {
+      "number": 508,
+      "displayName": {
+        "zh-CN": "星云火链强化"
+      }
+    },
+    {
+      "number": 509,
+      "displayName": {
+        "zh-CN": "冲击波强化"
+      }
+    },
+    {
+      "number": 510,
+      "displayName": {
+        "zh-CN": "黑王马强化"
+      }
+    },
+    {
+      "number": 511,
+      "displayName": {
+        "zh-CN": "致命圣印强化"
+      }
+    },
+    {
+      "number": 512,
+      "displayName": {
+        "zh-CN": "地裂强化"
+      }
+    },
+    {
+      "number": 513,
+      "displayName": {
+        "zh-CN": "武器精通"
+      }
+    },
+    {
+      "number": 514,
+      "displayName": {
+        "zh-CN": "星云火链精通"
+      }
+    },
+    {
+      "number": 515,
+      "displayName": {
+        "zh-CN": "致命一击增加强化 (2)"
+      }
+    },
+    {
+      "number": 516,
+      "displayName": {
+        "zh-CN": "地裂精通"
+      }
+    },
+    {
+      "number": 517,
+      "displayName": {
+        "zh-CN": "致命一击增加强化 (3)"
+      }
+    },
+    {
+      "number": 518,
+      "displayName": {
+        "zh-CN": "火舞旋风强化"
+      }
+    },
+    {
+      "number": 519,
+      "displayName": {
+        "zh-CN": "闪电之舞强化"
+      }
+    },
+    {
+      "number": 520,
+      "displayName": {
+        "zh-CN": "火舞旋风精通"
+      }
+    },
+    {
+      "number": 521,
+      "displayName": {
+        "zh-CN": "钢铁防御"
+      }
+    },
+    {
+      "number": 522,
+      "displayName": {
+        "zh-CN": "致命圣印精通"
+      }
+    },
+    {
+      "number": 523,
+      "displayName": {
+        "zh-CN": "黑暗之力强化"
+      }
+    },
+    {
+      "number": 524,
+      "displayName": {
+        "zh-CN": "钢铁防御强化"
+      }
+    },
+    {
+      "number": 526,
+      "displayName": {
+        "zh-CN": "天鹰强化"
+      }
+    },
+    {
+      "number": 527,
+      "displayName": {
+        "zh-CN": "权杖强化"
+      }
+    },
+    {
+      "number": 528,
+      "displayName": {
+        "zh-CN": "盾牌强化"
+      }
+    },
+    {
+      "number": 529,
+      "displayName": {
+        "zh-CN": "权杖强化 : 宠物强化"
+      }
+    },
+    {
+      "number": 530,
+      "displayName": {
+        "zh-CN": "天鹰强化 (2)"
+      }
+    },
+    {
+      "number": 531,
+      "displayName": {
+        "zh-CN": "权杖精通"
+      }
+    },
+    {
+      "number": 532,
+      "displayName": {
+        "zh-CN": "盾牌精通"
+      }
+    },
+    {
+      "number": 533,
+      "displayName": {
+        "zh-CN": "统帅攻击力 增加"
+      }
+    },
+    {
+      "number": 534,
+      "displayName": {
+        "zh-CN": "天鹰强化 (3)"
+      }
+    },
+    {
+      "number": 535,
+      "displayName": {
+        "zh-CN": "宠物生命值强化"
+      }
+    },
+    {
+      "number": 536,
+      "displayName": {
+        "zh-CN": "天鹰强化 (4)"
+      }
+    },
+    {
+      "number": 538,
+      "displayName": {
+        "zh-CN": "天鹰强化 (5)"
+      }
+    },
+    {
+      "number": 539,
+      "displayName": {
+        "zh-CN": "精神之王"
+      }
+    },
+    {
+      "number": 548,
+      "displayName": {
+        "zh-CN": "武者披风吸收强化"
+      }
+    },
+    {
+      "number": 549,
+      "displayName": {
+        "zh-CN": "武者披风防御强化"
+      }
+    },
+    {
+      "number": 550,
+      "displayName": {
+        "zh-CN": "武者披风攻击强化"
+      }
+    },
+    {
+      "number": 551,
+      "displayName": {
+        "zh-CN": "幽冥青狼拳强化"
+      }
+    },
+    {
+      "number": 552,
+      "displayName": {
+        "zh-CN": "斗气爆裂拳强化"
+      }
+    },
+    {
+      "number": 554,
+      "displayName": {
+        "zh-CN": "幽冥青狼拳精通"
+      }
+    },
+    {
+      "number": 555,
+      "displayName": {
+        "zh-CN": "斗气爆裂拳精通"
+      }
+    },
+    {
+      "number": 556,
+      "displayName": {
+        "zh-CN": "防御成功率增加"
+      }
+    },
+    {
+      "number": 557,
+      "displayName": {
+        "zh-CN": "武器精通"
+      }
+    },
+    {
+      "number": 558,
+      "displayName": {
+        "zh-CN": "回旋踢强化"
+      }
+    },
+    {
+      "number": 559,
+      "displayName": {
+        "zh-CN": "幽冥光速拳强化"
+      }
+    },
+    {
+      "number": 560,
+      "displayName": {
+        "zh-CN": "炎龙拳强化"
+      }
+    },
+    {
+      "number": 561,
+      "displayName": {
+        "zh-CN": "炎龙拳精通"
+      }
+    },
+    {
+      "number": 562,
+      "displayName": {
+        "zh-CN": "回旋踢精通"
+      }
+    },
+    {
+      "number": 563,
+      "displayName": {
+        "zh-CN": "幽冥光速拳精通"
+      }
+    },
+    {
+      "number": 564,
+      "displayName": {
+        "zh-CN": "嗜血之龙强化"
+      }
+    },
+    {
+      "number": 565,
+      "displayName": {
+        "zh-CN": "鲜血咆哮"
+      }
+    },
+    {
+      "number": 566,
+      "displayName": {
+        "zh-CN": "嗜血之龙精通"
+      }
+    },
+    {
+      "number": 567,
+      "displayName": {
+        "zh-CN": "鲜血咆哮强化"
+      }
+    },
+    {
+      "number": 568,
+      "displayName": {
+        "zh-CN": "装备武器强化"
+      }
+    },
+    {
+      "number": 569,
+      "displayName": {
+        "zh-CN": "斗神-御 强化"
+      }
+    },
+    {
+      "number": 571,
+      "displayName": {
+        "zh-CN": "装备武器精通"
+      }
+    },
+    {
+      "number": 572,
+      "displayName": {
+        "zh-CN": "斗神-御 精通"
+      }
+    },
+    {
+      "number": 573,
+      "displayName": {
+        "zh-CN": "斗神-命 强化"
+      }
+    },
+    {
+      "number": 574,
+      "displayName": {
+        "zh-CN": "防御力转换"
+      }
+    },
+    {
+      "number": 578,
+      "displayName": {
+        "zh-CN": "减少耐久 (1)"
+      }
+    },
+    {
+      "number": 579,
+      "displayName": {
+        "zh-CN": "PVP防御率提高"
+      }
+    },
+    {
+      "number": 580,
+      "displayName": {
+        "zh-CN": "提高最大SD"
+      }
+    },
+    {
+      "number": 581,
+      "displayName": {
+        "zh-CN": "魔法值自动恢复力增加"
+      }
+    },
+    {
+      "number": 582,
+      "displayName": {
+        "zh-CN": "毒抵抗力提高"
+      }
+    },
+    {
+      "number": 583,
+      "displayName": {
+        "zh-CN": "减少耐久 (2)"
+      }
+    },
+    {
+      "number": 584,
+      "displayName": {
+        "zh-CN": "SD恢复速度提高"
+      }
+    },
+    {
+      "number": 585,
+      "displayName": {
+        "zh-CN": "生命力自动恢复力增加"
+      }
+    },
+    {
+      "number": 586,
+      "displayName": {
+        "zh-CN": "雷抵抗力提高"
+      }
+    },
+    {
+      "number": 587,
+      "displayName": {
+        "zh-CN": "防御力增加"
+      }
+    },
+    {
+      "number": 588,
+      "displayName": {
+        "zh-CN": "自动AG 恢复力增加"
+      }
+    },
+    {
+      "number": 589,
+      "displayName": {
+        "zh-CN": "冰抵抗力提高"
+      }
+    },
+    {
+      "number": 590,
+      "displayName": {
+        "zh-CN": "减少耐久 (3)"
+      }
+    },
+    {
+      "number": 591,
+      "displayName": {
+        "zh-CN": "防御成功率提高"
+      }
+    },
+    {
+      "number": 592,
+      "displayName": {
+        "zh-CN": "施展无敌"
+      }
+    },
+    {
+      "number": 593,
+      "displayName": {
+        "zh-CN": "套装防御力增加"
+      }
+    },
+    {
+      "number": 594,
+      "displayName": {
+        "zh-CN": "复仇"
+      }
+    },
+    {
+      "number": 595,
+      "displayName": {
+        "zh-CN": "智力属性增加"
+      }
+    },
+    {
+      "number": 596,
+      "displayName": {
+        "zh-CN": "体力属性增加"
+      }
+    },
+    {
+      "number": 597,
+      "displayName": {
+        "zh-CN": "敏捷属性增加"
+      }
+    },
+    {
+      "number": 598,
+      "displayName": {
+        "zh-CN": "力量属性增加"
+      }
+    },
+    {
+      "number": 599,
+      "displayName": {
+        "zh-CN": "攻击成功率提高"
+      }
+    },
+    {
+      "number": 600,
+      "displayName": {
+        "zh-CN": "最大生命力 增加"
+      }
+    },
+    {
+      "number": 601,
+      "displayName": {
+        "zh-CN": "最大魔法值增加"
+      }
+    },
+    {
+      "number": 602,
+      "displayName": {
+        "zh-CN": "最大AG 增加"
+      }
+    },
+    {
+      "number": 603,
+      "displayName": {
+        "zh-CN": "PVP攻击率提高"
+      }
+    },
+    {
+      "number": 604,
+      "displayName": {
+        "zh-CN": "魔法值减少"
+      }
+    },
+    {
+      "number": 605,
+      "displayName": {
+        "zh-CN": "杀怪时SD恢复"
+      }
+    },
+    {
+      "number": 606,
+      "displayName": {
+        "zh-CN": "杀怪时生命力恢复"
+      }
+    },
+    {
+      "number": 607,
+      "displayName": {
+        "zh-CN": "最小攻击力提高"
+      }
+    },
+    {
+      "number": 608,
+      "displayName": {
+        "zh-CN": "杀怪时魔力恢复"
+      }
+    },
+    {
+      "number": 609,
+      "displayName": {
+        "zh-CN": "最大攻击力提高"
+      }
+    },
+    {
+      "number": 610,
+      "displayName": {
+        "zh-CN": "致命一击几率提高"
+      }
+    },
+    {
+      "number": 611,
+      "displayName": {
+        "zh-CN": "魔法值完全恢复"
+      }
+    },
+    {
+      "number": 612,
+      "displayName": {
+        "zh-CN": "生命力完全恢复"
+      }
+    },
+    {
+      "number": 613,
+      "displayName": {
+        "zh-CN": "卓越一击几率提高"
+      }
+    },
+    {
+      "number": 614,
+      "displayName": {
+        "zh-CN": "双倍攻击几率提高"
+      }
+    },
+    {
+      "number": 615,
+      "displayName": {
+        "zh-CN": "无视防御几率提高"
+      }
+    },
+    {
+      "number": 616,
+      "displayName": {
+        "zh-CN": "SD完全恢复"
+      }
+    },
+    {
+      "number": 617,
+      "displayName": {
+        "zh-CN": "三倍攻击几率提高"
+      }
+    }
+  ]
+}
